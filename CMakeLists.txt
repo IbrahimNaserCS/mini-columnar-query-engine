@@ -6,11 +6,12 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Compile the storage, CSV loader, and query implementations into a library.
+# Compile the storage and query engine implementations into a library.
 add_library(storage
     src/storage.cpp
     src/csv_loader.cpp
     src/query.cpp
+    src/batch.cpp
 )
 
 # Allow files to include "storage.hpp".
@@ -43,3 +44,19 @@ add_executable(query_tests
 target_link_libraries(query_tests PRIVATE storage)
 
 add_test(NAME QueryTests COMMAND query_tests)
+
+add_executable(vectorized_query_tests
+    tests/vectorized_query_test.cpp
+)
+
+target_link_libraries(vectorized_query_tests PRIVATE storage)
+
+add_test(NAME VectorizedQueryTests COMMAND vectorized_query_tests)
+
+add_executable(batch_tests
+    tests/batch_test.cpp
+)
+
+target_link_libraries(batch_tests PRIVATE storage)
+
+add_test(NAME BatchTests COMMAND batch_tests)

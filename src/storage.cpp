@@ -71,3 +71,13 @@ double ColumnStore::get_salary(std::size_t index) const
 {
     return salaries.at(index);
 }
+
+std::span<const int32_t> ColumnStore::get_ages_span() const
+{
+    return std::span<const int32_t>{ages};
+}
+
+std::span<const double> ColumnStore::get_salaries_span() const
+{
+    return std::span<const double>{salaries};
+}

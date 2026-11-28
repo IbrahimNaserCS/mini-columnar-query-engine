@@ -3,6 +3,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <vector>
+#include <span>
 
 struct Employee
 {
@@ -32,6 +33,8 @@ public:
     int32_t get_id(size_t index) const;
     int32_t get_age(size_t index) const;
     double get_salary(size_t index) const;
+    std::span<const int32_t> get_ages_span() const;
+    std::span<const double> get_salaries_span() const;
 
 private:
     std::vector<int32_t> ids;

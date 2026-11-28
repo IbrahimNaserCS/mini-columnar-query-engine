@@ -32,3 +32,21 @@ std::optional<double> average_salary_col(const ColumnStore& col_store)
     if (over_30) return total_salaries / over_30;
     return std::nullopt;
 }
+
+std::optional<double> execute_pipeline(const ColumnStore& col_store, const std::size_t batch_size)
+{
+    if (batch_size == 0) throw std::invalid_argument("Batch size must be > 0");
+    Batch batch{};
+    double salary_sum{};
+    std::size_t count{};
+    std::size_t i{};
+    while (i < col_store.size())
+    {
+        column_store_batch(batch, col_store, i, batch_size);
+        i += batch.ages.size();
+        populate_indices(batch);
+        vectorized_aggregate(batch, salary_sum, count);
+    }
+    if (count == 0) return std::nullopt;
+    return salary_sum / count;
+}

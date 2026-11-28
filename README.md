@@ -30,6 +30,10 @@ The loader parses the CSV, and after validating it, returns an `std::vector<Empl
 
 A simple query is currently supported in `query.hpp`, which calculates the average salary for employees older than 30. Both functions return a `std::optional<double>` which is useful in case there are no employees over the age of 30. The `average_salary_row` function requires pulling in all three columns. On the other hand, `average_salary_col` only requires two columns, id and age. 
 
+## Vectorized Query Execution
+
+Another way queries can be executed is by vectorized execution. Vectorized execution involves splitting the data into batches, and for each batch, computing an individual operator accross the entire batch. Each batch contains an `std::span` which provides a view into the columns. The execution pipeline which works for each batch is as follows: create the batch from the underlying `ColumnStore`, find the valid indices of the employees over 30, then add onto a running sum and count of valid employees. Finally, the averaging is done outside of that loop. The selection vector containing valid indices is reused in order to reduce memory usage. 
+
 ## Building and Testing
 
 To build and test:
