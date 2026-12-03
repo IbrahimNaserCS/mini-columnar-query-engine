@@ -21,10 +21,12 @@ void test_query(
 
     auto row_result = average_salary_row(rs);
     auto col_result = average_salary_col(cs);
+    auto branchless_result = average_salary_col_branchless(cs);
 
     assert(row_result == expected);
     assert(col_result == expected);
     assert(row_result == col_result);
+    assert(branchless_result == expected);
 }
 
 int main()
@@ -56,6 +58,12 @@ int main()
         {1, 22, 60000},
         {2, 45, 110000}
     }, 110000.0);
+
+    // All employees qualify, and the average has a fractional part.
+    test_query({
+        {1, 31, 60'000},
+        {2, 45, 90'001}
+    }, 75'000.5);
 
     return 0;
 }

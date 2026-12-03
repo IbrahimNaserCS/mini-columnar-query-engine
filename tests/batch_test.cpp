@@ -78,6 +78,24 @@ void test_batch_reuse(const ColumnStore& columns)
     assert(batch.indices.capacity() == selection_capacity);
 }
 
+void test_vectorized_aggregate(const ColumnStore& columns)
+{
+    Batch batch;
+    column_store_batch(batch, columns, 1, 4);
+    batch.indices = {1, 3};
+
+    double salary_sum = 10'000.0;
+    std::size_t count = 1;
+    vectorized_aggregate(batch, salary_sum, count);
+    assert(salary_sum == 185'000.0);
+    assert(count == 3);
+
+    batch.indices.clear();
+    vectorized_aggregate(batch, salary_sum, count);
+    assert(salary_sum == 185'000.0);
+    assert(count == 3);
+}
+
 int main()
 {
     ColumnStore columns;
@@ -92,6 +110,7 @@ int main()
     test_column_store_batch(columns);
     test_populate_indices(columns);
     test_batch_reuse(columns);
+    test_vectorized_aggregate(columns);
 
     return 0;
 }

@@ -1,8 +1,35 @@
 #include "storage.hpp"
 
 #include <cassert>
+#include <cstddef>
 #include <iostream>
 #include <stdexcept>
+
+template <typename Accessor>
+void assert_out_of_range(Accessor access)
+{
+    bool exception_thrown = false;
+    try
+    {
+        access();
+    }
+    catch (const std::out_of_range&)
+    {
+        exception_thrown = true;
+    }
+    assert(exception_thrown);
+}
+
+void test_out_of_range_access(const RowStore& rows, const ColumnStore& columns)
+{
+    const std::size_t row_end = rows.size();
+    const std::size_t column_end = columns.size();
+    assert_out_of_range([&] { rows.get(row_end); });
+    assert_out_of_range([&] { columns.get(column_end); });
+    assert_out_of_range([&] { columns.get_id(column_end); });
+    assert_out_of_range([&] { columns.get_age(column_end); });
+    assert_out_of_range([&] { columns.get_salary(column_end); });
+}
 
 int main()
 {
@@ -12,6 +39,7 @@ int main()
     // Test 1: Empty stores
     assert(rows.size() == 0);
     assert(columns.size() == 0);
+    test_out_of_range_access(rows, columns);
 
     // TODO: Test 2 - Insert three employees
     std::vector<Employee> employees;
@@ -45,18 +73,8 @@ int main()
         assert(col.salary == employees[i].salary);
     }
 
-    // TODO: Test 5 - Verify out-of-range access throws
-    auto exception_thrown = false;
-    try
-    {
-        rows.get(3);
-        columns.get(3);
-    }
-    catch(const std::out_of_range&)
-    {
-        exception_thrown = true;
-    }
-    assert(exception_thrown);
+    // Test 5: Index size() is out of range for each accessor.
+    test_out_of_range_access(rows, columns);
 
     std::cout << "All storage tests passed!\n";
 }

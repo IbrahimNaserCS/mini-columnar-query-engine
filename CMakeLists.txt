@@ -67,3 +67,13 @@ add_executable(batch_tests
 target_link_libraries(batch_tests PRIVATE storage)
 
 add_test(NAME BatchTests COMMAND batch_tests)
+
+add_executable(csv_loader_tests
+    tests/csv_loader_test.cpp
+)
+
+target_link_libraries(csv_loader_tests PRIVATE storage)
+
+add_test(NAME CsvLoaderTests COMMAND csv_loader_tests
+    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+)

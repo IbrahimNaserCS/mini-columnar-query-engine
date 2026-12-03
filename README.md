@@ -48,3 +48,17 @@ cmake --build build
 ctest --test-dir build --output-on-failure
 ```
 
+To build and run the benchmark with Release optimizations:
+
+```
+cmake -S . -B build/release -DCMAKE_BUILD_TYPE=Release
+cmake --build build/release --target benchmark
+./build/release/benchmark
+```
+
+After editing the code, rebuild and run:
+
+```
+cmake --build build/release --target benchmark && ./build/release/benchmark
+```
+

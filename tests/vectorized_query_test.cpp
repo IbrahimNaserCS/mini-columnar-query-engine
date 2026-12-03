@@ -68,6 +68,18 @@ int main()
         {3, 33, 100000}
     }, 80000.0);
 
+    // A rejected middle batch must not hide the qualifying partial final batch.
+    {
+        ColumnStore cs;
+        cs.insert({1, 35, 60'000});
+        cs.insert({2, 40, 90'000});
+        cs.insert({3, 25, 70'000});
+        cs.insert({4, 30, 80'000});
+        cs.insert({5, 45, 150'000});
+
+        assert(execute_pipeline(cs, 2) == 100'000.0);
+    }
+
     // 130 rows: tests multiple batches and partial final batches.
     {
         ColumnStore cs;
