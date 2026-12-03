@@ -16,7 +16,7 @@ std::optional<double> average_salary_row(const RowStore& row_store)
     if (over_30) return total_salaries / over_30;
     return std::nullopt;
 }
-
+/*
 std::optional<double> average_salary_col(const ColumnStore& col_store)
 {
     double total_salaries{};
@@ -28,6 +28,40 @@ std::optional<double> average_salary_col(const ColumnStore& col_store)
             total_salaries += col_store.get_salary(i);
             over_30++;
         }
+    }
+    if (over_30) return total_salaries / over_30;
+    return std::nullopt;
+}
+*/
+std::optional<double> average_salary_col(const ColumnStore& col_store)
+{
+    auto ages_span = col_store.get_ages_span();
+    auto salaries_span = col_store.get_salaries_span();
+    double total_salaries{};
+    std::size_t over_30{};
+    for (std::size_t i{}; i != col_store.size(); ++i)
+    {
+        if (ages_span[i] > 30)
+        {
+            total_salaries += salaries_span[i];
+            over_30++;
+        }
+    }
+    if (over_30) return total_salaries / over_30;
+    return std::nullopt;
+}
+
+std::optional<double> average_salary_col_branchless(const ColumnStore& col_store)
+{
+    auto ages_span = col_store.get_ages_span();
+    auto salaries_span = col_store.get_salaries_span();
+    double total_salaries{};
+    std::size_t over_30{};
+    for (std::size_t i{}; i != col_store.size(); ++i)
+    {
+        double to_add = ages_span[i] > 30 ? salaries_span[i] : 0;
+        over_30 += (ages_span[i] > 30);
+        total_salaries += to_add;
     }
     if (over_30) return total_salaries / over_30;
     return std::nullopt;

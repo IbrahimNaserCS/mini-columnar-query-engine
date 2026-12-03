@@ -27,6 +27,13 @@ add_executable(mini_query_engine
 # Link the storage library into the executable.
 target_link_libraries(mini_query_engine PRIVATE storage)
 
+add_executable(benchmark
+    benchmarks/benchmark.cpp
+    benchmarks/data_generator.hpp
+)
+
+target_link_libraries(benchmark PRIVATE storage)
+
 enable_testing()
 
 add_executable(storage_tests

@@ -1,0 +1,3248 @@
+
+build/release/benchmark:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000100004838 <median(std::__1::vector<double, std::__1::allocator<double>>&)>:
+100004838: d100c3ff    	sub	sp, sp, #0x30
+10000483c: a9014ff4    	stp	x20, x19, [sp, #0x10]
+100004840: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100004844: 910083fd    	add	x29, sp, #0x20
+100004848: aa0003f3    	mov	x19, x0
+10000484c: f9400000    	ldr	x0, [x0]
+100004850: f9400661    	ldr	x1, [x19, #0x8]
+100004854: 91003fe2    	add	x2, sp, #0xf
+100004858: 94000c1e    	bl	0x1000078d0 <_memset+0x1000078d0>
+10000485c: a9402668    	ldp	x8, x9, [x19]
+100004860: cb080129    	sub	x9, x9, x8
+100004864: f101c13f    	cmp	x9, #0x70
+100004868: 54000169    	b.ls	0x100004894 <median(std::__1::vector<double, std::__1::allocator<double>>&)+0x5c>
+10000486c: f101e13f    	cmp	x9, #0x78
+100004870: 54000129    	b.ls	0x100004894 <median(std::__1::vector<double, std::__1::allocator<double>>&)+0x5c>
+100004874: 6d470500    	ldp	d0, d1, [x8, #0x70]
+100004878: 1e612800    	fadd	d0, d0, d1
+10000487c: 1e6c1001    	fmov	d1, #0.50000000
+100004880: 1e610800    	fmul	d0, d0, d1
+100004884: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100004888: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+10000488c: 9100c3ff    	add	sp, sp, #0x30
+100004890: d65f03c0    	ret
+100004894: aa1303e0    	mov	x0, x19
+100004898: 9400052d    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+
+000000010000489c <display_result(double, std::__1::optional<double> const&)>:
+10000489c: d10143ff    	sub	sp, sp, #0x50
+1000048a0: 6d0123e9    	stp	d9, d8, [sp, #0x10]
+1000048a4: a90257f6    	stp	x22, x21, [sp, #0x20]
+1000048a8: a9034ff4    	stp	x20, x19, [sp, #0x30]
+1000048ac: a9047bfd    	stp	x29, x30, [sp, #0x40]
+1000048b0: 910103fd    	add	x29, sp, #0x40
+1000048b4: aa0003f3    	mov	x19, x0
+1000048b8: 1e604008    	fmov	d8, d0
+1000048bc: 90000020    	adrp	x0, 0x100008000 <_memset+0x100008000>
+1000048c0: f9404400    	ldr	x0, [x0, #0x88]
+1000048c4: f0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000048c8: 91338021    	add	x1, x1, #0xce0
+1000048cc: 528002c2    	mov	w2, #0x16               ; =22
+1000048d0: 940006f8    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+1000048d4: 1e604100    	fmov	d0, d8
+1000048d8: 94000bf8    	bl	0x1000078b8 <_memset+0x1000078b8>
+1000048dc: f0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000048e0: 9133dc21    	add	x1, x1, #0xcf7
+1000048e4: 528001a2    	mov	w2, #0xd                ; =13
+1000048e8: 940006f2    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+1000048ec: aa0003f4    	mov	x20, x0
+1000048f0: f9400008    	ldr	x8, [x0]
+1000048f4: f85e8108    	ldur	x8, [x8, #-0x18]
+1000048f8: 8b080000    	add	x0, x0, x8
+1000048fc: 910023e8    	add	x8, sp, #0x8
+100004900: 94000bd6    	bl	0x100007858 <_memset+0x100007858>
+100004904: 90000021    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100004908: f9404821    	ldr	x1, [x1, #0x90]
+10000490c: 910023e0    	add	x0, sp, #0x8
+100004910: 94000bcf    	bl	0x10000784c <_memset+0x10000784c>
+100004914: f9400008    	ldr	x8, [x0]
+100004918: f9401d08    	ldr	x8, [x8, #0x38]
+10000491c: 52800141    	mov	w1, #0xa                ; =10
+100004920: d63f0100    	blr	x8
+100004924: aa0003f5    	mov	x21, x0
+100004928: 910023e0    	add	x0, sp, #0x8
+10000492c: 94000bef    	bl	0x1000078e8 <_memset+0x1000078e8>
+100004930: aa1403e0    	mov	x0, x20
+100004934: aa1503e1    	mov	x1, x21
+100004938: 94000bd1    	bl	0x10000787c <_memset+0x10000787c>
+10000493c: aa1403e0    	mov	x0, x20
+100004940: 94000bd2    	bl	0x100007888 <_memset+0x100007888>
+100004944: 39402268    	ldrb	w8, [x19, #0x8]
+100004948: 34000348    	cbz	w8, 0x1000049b0 <display_result(double, std::__1::optional<double> const&)+0x114>
+10000494c: 90000020    	adrp	x0, 0x100008000 <_memset+0x100008000>
+100004950: f9404400    	ldr	x0, [x0, #0x88]
+100004954: f0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100004958: 9134a421    	add	x1, x1, #0xd29
+10000495c: 52800122    	mov	w2, #0x9                ; =9
+100004960: 940006d4    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100004964: 39402268    	ldrb	w8, [x19, #0x8]
+100004968: 34000688    	cbz	w8, 0x100004a38 <display_result(double, std::__1::optional<double> const&)+0x19c>
+10000496c: fd400260    	ldr	d0, [x19]
+100004970: 94000bd2    	bl	0x1000078b8 <_memset+0x1000078b8>
+100004974: aa0003f3    	mov	x19, x0
+100004978: f9400008    	ldr	x8, [x0]
+10000497c: f85e8108    	ldur	x8, [x8, #-0x18]
+100004980: 8b080000    	add	x0, x0, x8
+100004984: 910023e8    	add	x8, sp, #0x8
+100004988: 94000bb4    	bl	0x100007858 <_memset+0x100007858>
+10000498c: 90000021    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100004990: f9404821    	ldr	x1, [x1, #0x90]
+100004994: 910023e0    	add	x0, sp, #0x8
+100004998: 94000bad    	bl	0x10000784c <_memset+0x10000784c>
+10000499c: f9400008    	ldr	x8, [x0]
+1000049a0: f9401d08    	ldr	x8, [x8, #0x38]
+1000049a4: 52800141    	mov	w1, #0xa                ; =10
+1000049a8: d63f0100    	blr	x8
+1000049ac: 14000015    	b	0x100004a00 <display_result(double, std::__1::optional<double> const&)+0x164>
+1000049b0: 90000020    	adrp	x0, 0x100008000 <_memset+0x100008000>
+1000049b4: f9404400    	ldr	x0, [x0, #0x88]
+1000049b8: f0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000049bc: 91341421    	add	x1, x1, #0xd05
+1000049c0: 52800462    	mov	w2, #0x23               ; =35
+1000049c4: 940006bb    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+1000049c8: aa0003f3    	mov	x19, x0
+1000049cc: f9400008    	ldr	x8, [x0]
+1000049d0: f85e8108    	ldur	x8, [x8, #-0x18]
+1000049d4: 8b080000    	add	x0, x0, x8
+1000049d8: 910023e8    	add	x8, sp, #0x8
+1000049dc: 94000b9f    	bl	0x100007858 <_memset+0x100007858>
+1000049e0: 90000021    	adrp	x1, 0x100008000 <_memset+0x100008000>
+1000049e4: f9404821    	ldr	x1, [x1, #0x90]
+1000049e8: 910023e0    	add	x0, sp, #0x8
+1000049ec: 94000b98    	bl	0x10000784c <_memset+0x10000784c>
+1000049f0: f9400008    	ldr	x8, [x0]
+1000049f4: f9401d08    	ldr	x8, [x8, #0x38]
+1000049f8: 52800141    	mov	w1, #0xa                ; =10
+1000049fc: d63f0100    	blr	x8
+100004a00: aa0003f4    	mov	x20, x0
+100004a04: 910023e0    	add	x0, sp, #0x8
+100004a08: 94000bb8    	bl	0x1000078e8 <_memset+0x1000078e8>
+100004a0c: aa1303e0    	mov	x0, x19
+100004a10: aa1403e1    	mov	x1, x20
+100004a14: 94000b9a    	bl	0x10000787c <_memset+0x10000787c>
+100004a18: aa1303e0    	mov	x0, x19
+100004a1c: 94000b9b    	bl	0x100007888 <_memset+0x100007888>
+100004a20: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+100004a24: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+100004a28: a94257f6    	ldp	x22, x21, [sp, #0x20]
+100004a2c: 6d4123e9    	ldp	d9, d8, [sp, #0x10]
+100004a30: 910143ff    	add	sp, sp, #0x50
+100004a34: d65f03c0    	ret
+100004a38: 940004e7    	bl	0x100005dd4 <std::__1::__throw_bad_optional_access[abi:ne180100]()>
+100004a3c: aa0003f3    	mov	x19, x0
+100004a40: 910023e0    	add	x0, sp, #0x8
+100004a44: 94000ba9    	bl	0x1000078e8 <_memset+0x1000078e8>
+100004a48: aa1303e0    	mov	x0, x19
+100004a4c: 94000b7d    	bl	0x100007840 <_memset+0x100007840>
+100004a50: aa0003f3    	mov	x19, x0
+100004a54: 910023e0    	add	x0, sp, #0x8
+100004a58: 94000ba4    	bl	0x1000078e8 <_memset+0x1000078e8>
+100004a5c: aa1303e0    	mov	x0, x19
+100004a60: 94000b78    	bl	0x100007840 <_memset+0x100007840>
+100004a64: aa0003f3    	mov	x19, x0
+100004a68: 910023e0    	add	x0, sp, #0x8
+100004a6c: 94000b9f    	bl	0x1000078e8 <_memset+0x1000078e8>
+100004a70: aa1303e0    	mov	x0, x19
+100004a74: 94000b73    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100004a78 <_main>:
+100004a78: d107c3ff    	sub	sp, sp, #0x1f0
+100004a7c: 6d153bef    	stp	d15, d14, [sp, #0x150]
+100004a80: 6d1633ed    	stp	d13, d12, [sp, #0x160]
+100004a84: 6d172beb    	stp	d11, d10, [sp, #0x170]
+100004a88: 6d1823e9    	stp	d9, d8, [sp, #0x180]
+100004a8c: a9196ffc    	stp	x28, x27, [sp, #0x190]
+100004a90: a91a67fa    	stp	x26, x25, [sp, #0x1a0]
+100004a94: a91b5ff8    	stp	x24, x23, [sp, #0x1b0]
+100004a98: a91c57f6    	stp	x22, x21, [sp, #0x1c0]
+100004a9c: a91d4ff4    	stp	x20, x19, [sp, #0x1d0]
+100004aa0: a91e7bfd    	stp	x29, x30, [sp, #0x1e0]
+100004aa4: 910783fd    	add	x29, sp, #0x1e0
+100004aa8: 910343e8    	add	x8, sp, #0xd0
+100004aac: 52884800    	mov	w0, #0x4240             ; =16960
+100004ab0: 72a001e0    	movk	w0, #0xf, lsl #16
+100004ab4: 52800641    	mov	w1, #0x32               ; =50
+100004ab8: 52800022    	mov	w2, #0x1                ; =1
+100004abc: 940003e6    	bl	0x100005a54 <generate_employee_dataset(unsigned long, int, MatchOrder)>
+100004ac0: 910343e0    	add	x0, sp, #0xd0
+100004ac4: 940009b8    	bl	0x1000071a4 <average_salary_row(RowStore const&)>
+100004ac8: 910343e0    	add	x0, sp, #0xd0
+100004acc: 940009b6    	bl	0x1000071a4 <average_salary_row(RowStore const&)>
+100004ad0: 910343e0    	add	x0, sp, #0xd0
+100004ad4: 940009b4    	bl	0x1000071a4 <average_salary_row(RowStore const&)>
+100004ad8: 910343e0    	add	x0, sp, #0xd0
+100004adc: 940009b2    	bl	0x1000071a4 <average_salary_row(RowStore const&)>
+100004ae0: 910343e0    	add	x0, sp, #0xd0
+100004ae4: 940009b0    	bl	0x1000071a4 <average_salary_row(RowStore const&)>
+100004ae8: 52801e00    	mov	w0, #0xf0               ; =240
+100004aec: 94000b8e    	bl	0x100007924 <_memset+0x100007924>
+100004af0: aa0003f3    	mov	x19, x0
+100004af4: 9103c019    	add	x25, x0, #0xf0
+100004af8: 528003a8    	mov	w8, #0x1d               ; =29
+100004afc: a90803e0    	stp	x0, x0, [sp, #0x80]
+100004b00: f9004bf9    	str	x25, [sp, #0x90]
+100004b04: d2d09014    	mov	x20, #0x848000000000    ; =145685290680320
+100004b08: f2e825d4    	movk	x20, #0x412e, lsl #48
+100004b0c: aa0003fb    	mov	x27, x0
+100004b10: 14000005    	b	0x100004b24 <_main+0xac>
+100004b14: fc008768    	str	d8, [x27], #0x8
+100004b18: f90047fb    	str	x27, [sp, #0x88]
+100004b1c: 51000748    	sub	w8, w26, #0x1
+100004b20: 34000dfa    	cbz	w26, 0x100004cdc <_main+0x264>
+100004b24: aa0803fa    	mov	x26, x8
+100004b28: 94000b6d    	bl	0x1000078dc <_memset+0x1000078dc>
+100004b2c: aa0003f6    	mov	x22, x0
+100004b30: 910343e0    	add	x0, sp, #0xd0
+100004b34: 9400099c    	bl	0x1000071a4 <average_salary_row(RowStore const&)>
+100004b38: aa0003f8    	mov	x24, x0
+100004b3c: aa0103f5    	mov	x21, x1
+100004b40: 94000b67    	bl	0x1000078dc <_memset+0x1000078dc>
+100004b44: cb160008    	sub	x8, x0, x22
+100004b48: 9e620100    	scvtf	d0, x8
+100004b4c: 9e670281    	fmov	d1, x20
+100004b50: 1e611808    	fdiv	d8, d0, d1
+100004b54: eb19037f    	cmp	x27, x25
+100004b58: 54fffde3    	b.lo	0x100004b14 <_main+0x9c>
+100004b5c: cb130374    	sub	x20, x27, x19
+100004b60: 9343fe97    	asr	x23, x20, #3
+100004b64: 910006e8    	add	x8, x23, #0x1
+100004b68: d37dfd09    	lsr	x9, x8, #61
+100004b6c: b5006509    	cbnz	x9, 0x10000580c <_main+0xd94>
+100004b70: cb130329    	sub	x9, x25, x19
+100004b74: 9342fd2a    	asr	x10, x9, #2
+100004b78: eb08015f    	cmp	x10, x8
+100004b7c: 9a888148    	csel	x8, x10, x8, hi
+100004b80: b27defea    	mov	x10, #0x7ffffffffffffff8 ; =9223372036854775800
+100004b84: eb0a013f    	cmp	x9, x10
+100004b88: 92fc0009    	mov	x9, #0x1fffffffffffffff ; =2305843009213693951
+100004b8c: 9a893116    	csel	x22, x8, x9, lo
+100004b90: f90017f8    	str	x24, [sp, #0x28]
+100004b94: b4000176    	cbz	x22, 0x100004bc0 <_main+0x148>
+100004b98: d37dfec8    	lsr	x8, x22, #61
+100004b9c: b5006508    	cbnz	x8, 0x10000583c <_main+0xdc4>
+100004ba0: d37df2c0    	lsl	x0, x22, #3
+100004ba4: 94000b60    	bl	0x100007924 <_memset+0x100007924>
+100004ba8: 8b170c1c    	add	x28, x0, x23, lsl #3
+100004bac: aa1c03f8    	mov	x24, x28
+100004bb0: fc008708    	str	d8, [x24], #0x8
+100004bb4: eb13037f    	cmp	x27, x19
+100004bb8: 54000101    	b.ne	0x100004bd8 <_main+0x160>
+100004bbc: 14000010    	b	0x100004bfc <_main+0x184>
+100004bc0: d2800000    	mov	x0, #0x0                ; =0
+100004bc4: 8b170c1c    	add	x28, x0, x23, lsl #3
+100004bc8: aa1c03f8    	mov	x24, x28
+100004bcc: fc008708    	str	d8, [x24], #0x8
+100004bd0: eb13037f    	cmp	x27, x19
+100004bd4: 54000140    	b.eq	0x100004bfc <_main+0x184>
+100004bd8: d1002369    	sub	x9, x27, #0x8
+100004bdc: cb130128    	sub	x8, x9, x19
+100004be0: f105a11f    	cmp	x8, #0x168
+100004be4: 540002a2    	b.hs	0x100004c38 <_main+0x1c0>
+100004be8: aa1b03e8    	mov	x8, x27
+100004bec: fc5f8d00    	ldr	d0, [x8, #-0x8]!
+100004bf0: fc1f8f80    	str	d0, [x28, #-0x8]!
+100004bf4: eb13011f    	cmp	x8, x19
+100004bf8: 54ffffa1    	b.ne	0x100004bec <_main+0x174>
+100004bfc: 8b160c19    	add	x25, x0, x22, lsl #3
+100004c00: f90043fc    	str	x28, [sp, #0x80]
+100004c04: f9004bf9    	str	x25, [sp, #0x90]
+100004c08: b4000073    	cbz	x19, 0x100004c14 <_main+0x19c>
+100004c0c: aa1303e0    	mov	x0, x19
+100004c10: 94000b42    	bl	0x100007918 <_memset+0x100007918>
+100004c14: aa1c03f3    	mov	x19, x28
+100004c18: aa1803fb    	mov	x27, x24
+100004c1c: f94017f8    	ldr	x24, [sp, #0x28]
+100004c20: d2d09014    	mov	x20, #0x848000000000    ; =145685290680320
+100004c24: f2e825d4    	movk	x20, #0x412e, lsl #48
+100004c28: f90047fb    	str	x27, [sp, #0x88]
+100004c2c: 51000748    	sub	w8, w26, #0x1
+100004c30: 35fff7ba    	cbnz	w26, 0x100004b24 <_main+0xac>
+100004c34: 1400002a    	b	0x100004cdc <_main+0x264>
+100004c38: 927df10a    	and	x10, x8, #0xfffffffffffffff8
+100004c3c: 8b14000b    	add	x11, x0, x20
+100004c40: d100216b    	sub	x11, x11, #0x8
+100004c44: cb0a016c    	sub	x12, x11, x10
+100004c48: eb0b019f    	cmp	x12, x11
+100004c4c: 540001a8    	b.hi	0x100004c80 <_main+0x208>
+100004c50: cb0a012a    	sub	x10, x9, x10
+100004c54: eb09015f    	cmp	x10, x9
+100004c58: 54000108    	b.hi	0x100004c78 <_main+0x200>
+100004c5c: 8b14000a    	add	x10, x0, x20
+100004c60: cb0a0129    	sub	x9, x9, x10
+100004c64: 91002129    	add	x9, x9, #0x8
+100004c68: f101013f    	cmp	x9, #0x40
+100004c6c: 540000e2    	b.hs	0x100004c88 <_main+0x210>
+100004c70: aa1b03e8    	mov	x8, x27
+100004c74: 17ffffde    	b	0x100004bec <_main+0x174>
+100004c78: aa1b03e8    	mov	x8, x27
+100004c7c: 17ffffdc    	b	0x100004bec <_main+0x174>
+100004c80: aa1b03e8    	mov	x8, x27
+100004c84: 17ffffda    	b	0x100004bec <_main+0x174>
+100004c88: d343fd08    	lsr	x8, x8, #3
+100004c8c: 91000509    	add	x9, x8, #0x1
+100004c90: 927de92a    	and	x10, x9, #0x3ffffffffffffff8
+100004c94: d37df14b    	lsl	x11, x10, #3
+100004c98: cb0b0368    	sub	x8, x27, x11
+100004c9c: cb0b039c    	sub	x28, x28, x11
+100004ca0: d100836b    	sub	x11, x27, #0x20
+100004ca4: 8b170c0c    	add	x12, x0, x23, lsl #3
+100004ca8: d100818c    	sub	x12, x12, #0x20
+100004cac: aa0a03ed    	mov	x13, x10
+100004cb0: ad400161    	ldp	q1, q0, [x11]
+100004cb4: ad7f0963    	ldp	q3, q2, [x11, #-0x20]
+100004cb8: ad000181    	stp	q1, q0, [x12]
+100004cbc: ad3f0983    	stp	q3, q2, [x12, #-0x20]
+100004cc0: d101016b    	sub	x11, x11, #0x40
+100004cc4: d101018c    	sub	x12, x12, #0x40
+100004cc8: d10021ad    	sub	x13, x13, #0x8
+100004ccc: b5ffff2d    	cbnz	x13, 0x100004cb0 <_main+0x238>
+100004cd0: eb0a013f    	cmp	x9, x10
+100004cd4: 54fff8c1    	b.ne	0x100004bec <_main+0x174>
+100004cd8: 17ffffc9    	b	0x100004bfc <_main+0x184>
+100004cdc: a90affff    	stp	xzr, xzr, [sp, #0xa8]
+100004ce0: f9005fff    	str	xzr, [sp, #0xb8]
+100004ce4: eb130376    	subs	x22, x27, x19
+100004ce8: 54000180    	b.eq	0x100004d18 <_main+0x2a0>
+100004cec: b7f85d16    	tbnz	x22, #0x3f, 0x10000588c <_main+0xe14>
+100004cf0: aa1603e0    	mov	x0, x22
+100004cf4: 94000b0c    	bl	0x100007924 <_memset+0x100007924>
+100004cf8: 9343fec8    	asr	x8, x22, #3
+100004cfc: 8b080c14    	add	x20, x0, x8, lsl #3
+100004d00: f90057e0    	str	x0, [sp, #0xa8]
+100004d04: f9005ff4    	str	x20, [sp, #0xb8]
+100004d08: aa1303e1    	mov	x1, x19
+100004d0c: aa1603e2    	mov	x2, x22
+100004d10: 94000b1a    	bl	0x100007978 <_memset+0x100007978>
+100004d14: f9005bf4    	str	x20, [sp, #0xb0]
+100004d18: f90063f8    	str	x24, [sp, #0xc0]
+100004d1c: 390323f5    	strb	w21, [sp, #0xc8]
+100004d20: b4000073    	cbz	x19, 0x100004d2c <_main+0x2b4>
+100004d24: aa1303e0    	mov	x0, x19
+100004d28: 94000afc    	bl	0x100007918 <_memset+0x100007918>
+100004d2c: 910343e8    	add	x8, sp, #0xd0
+100004d30: 91006114    	add	x20, x8, #0x18
+100004d34: aa1403e0    	mov	x0, x20
+100004d38: 9400094d    	bl	0x10000726c <average_salary_col(ColumnStore const&)>
+100004d3c: aa1403e0    	mov	x0, x20
+100004d40: 9400094b    	bl	0x10000726c <average_salary_col(ColumnStore const&)>
+100004d44: aa1403e0    	mov	x0, x20
+100004d48: 94000949    	bl	0x10000726c <average_salary_col(ColumnStore const&)>
+100004d4c: aa1403e0    	mov	x0, x20
+100004d50: 94000947    	bl	0x10000726c <average_salary_col(ColumnStore const&)>
+100004d54: aa1403e0    	mov	x0, x20
+100004d58: 94000945    	bl	0x10000726c <average_salary_col(ColumnStore const&)>
+100004d5c: 52801e00    	mov	w0, #0xf0               ; =240
+100004d60: 94000af1    	bl	0x100007924 <_memset+0x100007924>
+100004d64: aa0003f5    	mov	x21, x0
+100004d68: 9102a3e8    	add	x8, sp, #0xa8
+100004d6c: 91006108    	add	x8, x8, #0x18
+100004d70: f9000fe8    	str	x8, [sp, #0x18]
+100004d74: 9103c019    	add	x25, x0, #0xf0
+100004d78: 528003a8    	mov	w8, #0x1d               ; =29
+100004d7c: a90583e0    	stp	x0, x0, [sp, #0x58]
+100004d80: f90037f9    	str	x25, [sp, #0x68]
+100004d84: d2d09013    	mov	x19, #0x848000000000    ; =145685290680320
+100004d88: f2e825d3    	movk	x19, #0x412e, lsl #48
+100004d8c: aa0003fc    	mov	x28, x0
+100004d90: f90017f4    	str	x20, [sp, #0x28]
+100004d94: 14000005    	b	0x100004da8 <_main+0x330>
+100004d98: fc008788    	str	d8, [x28], #0x8
+100004d9c: f90033fc    	str	x28, [sp, #0x60]
+100004da0: 51000768    	sub	w8, w27, #0x1
+100004da4: 34000e1b    	cbz	w27, 0x100004f64 <_main+0x4ec>
+100004da8: aa0803fb    	mov	x27, x8
+100004dac: 94000acc    	bl	0x1000078dc <_memset+0x1000078dc>
+100004db0: aa0003f8    	mov	x24, x0
+100004db4: aa1403e0    	mov	x0, x20
+100004db8: 9400092d    	bl	0x10000726c <average_salary_col(ColumnStore const&)>
+100004dbc: aa0003fa    	mov	x26, x0
+100004dc0: aa0103f7    	mov	x23, x1
+100004dc4: 94000ac6    	bl	0x1000078dc <_memset+0x1000078dc>
+100004dc8: cb180008    	sub	x8, x0, x24
+100004dcc: 9e620100    	scvtf	d0, x8
+100004dd0: 9e670261    	fmov	d1, x19
+100004dd4: 1e611808    	fdiv	d8, d0, d1
+100004dd8: eb19039f    	cmp	x28, x25
+100004ddc: 54fffde3    	b.lo	0x100004d98 <_main+0x320>
+100004de0: cb150396    	sub	x22, x28, x21
+100004de4: 9343fed4    	asr	x20, x22, #3
+100004de8: 91000688    	add	x8, x20, #0x1
+100004dec: d37dfd09    	lsr	x9, x8, #61
+100004df0: b5005149    	cbnz	x9, 0x100005818 <_main+0xda0>
+100004df4: cb150329    	sub	x9, x25, x21
+100004df8: 9342fd2a    	asr	x10, x9, #2
+100004dfc: eb08015f    	cmp	x10, x8
+100004e00: 9a888148    	csel	x8, x10, x8, hi
+100004e04: b27defea    	mov	x10, #0x7ffffffffffffff8 ; =9223372036854775800
+100004e08: eb0a013f    	cmp	x9, x10
+100004e0c: 92fc0009    	mov	x9, #0x1fffffffffffffff ; =2305843009213693951
+100004e10: 9a893118    	csel	x24, x8, x9, lo
+100004e14: f90013fa    	str	x26, [sp, #0x20]
+100004e18: b4000478    	cbz	x24, 0x100004ea4 <_main+0x42c>
+100004e1c: d37dff08    	lsr	x8, x24, #61
+100004e20: b5005128    	cbnz	x8, 0x100005844 <_main+0xdcc>
+100004e24: d37df300    	lsl	x0, x24, #3
+100004e28: 94000abf    	bl	0x100007924 <_memset+0x100007924>
+100004e2c: 8b140c1a    	add	x26, x0, x20, lsl #3
+100004e30: aa1a03f3    	mov	x19, x26
+100004e34: fc008668    	str	d8, [x19], #0x8
+100004e38: eb15039f    	cmp	x28, x21
+100004e3c: 54000400    	b.eq	0x100004ebc <_main+0x444>
+100004e40: d1002389    	sub	x9, x28, #0x8
+100004e44: cb150128    	sub	x8, x9, x21
+100004e48: f105a11f    	cmp	x8, #0x168
+100004e4c: 54000442    	b.hs	0x100004ed4 <_main+0x45c>
+100004e50: aa1c03e8    	mov	x8, x28
+100004e54: f94017f4    	ldr	x20, [sp, #0x28]
+100004e58: fc5f8d00    	ldr	d0, [x8, #-0x8]!
+100004e5c: fc1f8f40    	str	d0, [x26, #-0x8]!
+100004e60: eb15011f    	cmp	x8, x21
+100004e64: 54ffffa1    	b.ne	0x100004e58 <_main+0x3e0>
+100004e68: 8b180c19    	add	x25, x0, x24, lsl #3
+100004e6c: f9002ffa    	str	x26, [sp, #0x58]
+100004e70: f90037f9    	str	x25, [sp, #0x68]
+100004e74: b4000075    	cbz	x21, 0x100004e80 <_main+0x408>
+100004e78: aa1503e0    	mov	x0, x21
+100004e7c: 94000aa7    	bl	0x100007918 <_memset+0x100007918>
+100004e80: aa1a03f5    	mov	x21, x26
+100004e84: aa1303fc    	mov	x28, x19
+100004e88: f94013fa    	ldr	x26, [sp, #0x20]
+100004e8c: d2d09013    	mov	x19, #0x848000000000    ; =145685290680320
+100004e90: f2e825d3    	movk	x19, #0x412e, lsl #48
+100004e94: f90033fc    	str	x28, [sp, #0x60]
+100004e98: 51000768    	sub	w8, w27, #0x1
+100004e9c: 35fff87b    	cbnz	w27, 0x100004da8 <_main+0x330>
+100004ea0: 14000031    	b	0x100004f64 <_main+0x4ec>
+100004ea4: d2800000    	mov	x0, #0x0                ; =0
+100004ea8: 8b140c1a    	add	x26, x0, x20, lsl #3
+100004eac: aa1a03f3    	mov	x19, x26
+100004eb0: fc008668    	str	d8, [x19], #0x8
+100004eb4: eb15039f    	cmp	x28, x21
+100004eb8: 54fffc41    	b.ne	0x100004e40 <_main+0x3c8>
+100004ebc: f94017f4    	ldr	x20, [sp, #0x28]
+100004ec0: 8b180c19    	add	x25, x0, x24, lsl #3
+100004ec4: f9002ffa    	str	x26, [sp, #0x58]
+100004ec8: f90037f9    	str	x25, [sp, #0x68]
+100004ecc: b5fffd75    	cbnz	x21, 0x100004e78 <_main+0x400>
+100004ed0: 17ffffec    	b	0x100004e80 <_main+0x408>
+100004ed4: 927df10a    	and	x10, x8, #0xfffffffffffffff8
+100004ed8: 8b16000b    	add	x11, x0, x22
+100004edc: d100216b    	sub	x11, x11, #0x8
+100004ee0: cb0a016c    	sub	x12, x11, x10
+100004ee4: eb0b019f    	cmp	x12, x11
+100004ee8: 54fffb48    	b.hi	0x100004e50 <_main+0x3d8>
+100004eec: cb0a012a    	sub	x10, x9, x10
+100004ef0: eb09015f    	cmp	x10, x9
+100004ef4: 54fffae8    	b.hi	0x100004e50 <_main+0x3d8>
+100004ef8: 8b16000a    	add	x10, x0, x22
+100004efc: cb0a0129    	sub	x9, x9, x10
+100004f00: 91002129    	add	x9, x9, #0x8
+100004f04: f101013f    	cmp	x9, #0x40
+100004f08: 54fffa43    	b.lo	0x100004e50 <_main+0x3d8>
+100004f0c: d343fd08    	lsr	x8, x8, #3
+100004f10: 91000509    	add	x9, x8, #0x1
+100004f14: 927de92a    	and	x10, x9, #0x3ffffffffffffff8
+100004f18: d37df14b    	lsl	x11, x10, #3
+100004f1c: cb0b0388    	sub	x8, x28, x11
+100004f20: cb0b035a    	sub	x26, x26, x11
+100004f24: d100838b    	sub	x11, x28, #0x20
+100004f28: 8b140c0c    	add	x12, x0, x20, lsl #3
+100004f2c: d100818c    	sub	x12, x12, #0x20
+100004f30: aa0a03ed    	mov	x13, x10
+100004f34: ad400161    	ldp	q1, q0, [x11]
+100004f38: ad7f0963    	ldp	q3, q2, [x11, #-0x20]
+100004f3c: ad000181    	stp	q1, q0, [x12]
+100004f40: ad3f0983    	stp	q3, q2, [x12, #-0x20]
+100004f44: d101016b    	sub	x11, x11, #0x40
+100004f48: d101018c    	sub	x12, x12, #0x40
+100004f4c: d10021ad    	sub	x13, x13, #0x8
+100004f50: b5ffff2d    	cbnz	x13, 0x100004f34 <_main+0x4bc>
+100004f54: eb0a013f    	cmp	x9, x10
+100004f58: f94017f4    	ldr	x20, [sp, #0x28]
+100004f5c: 54fff7e1    	b.ne	0x100004e58 <_main+0x3e0>
+100004f60: 17ffffc2    	b	0x100004e68 <_main+0x3f0>
+100004f64: a9087fff    	stp	xzr, xzr, [sp, #0x80]
+100004f68: f9004bff    	str	xzr, [sp, #0x90]
+100004f6c: eb150398    	subs	x24, x28, x21
+100004f70: 54000180    	b.eq	0x100004fa0 <_main+0x528>
+100004f74: b7f84938    	tbnz	x24, #0x3f, 0x100005898 <_main+0xe20>
+100004f78: aa1803e0    	mov	x0, x24
+100004f7c: 94000a6a    	bl	0x100007924 <_memset+0x100007924>
+100004f80: 9343ff08    	asr	x8, x24, #3
+100004f84: 8b080c13    	add	x19, x0, x8, lsl #3
+100004f88: f90043e0    	str	x0, [sp, #0x80]
+100004f8c: f9004bf3    	str	x19, [sp, #0x90]
+100004f90: aa1503e1    	mov	x1, x21
+100004f94: aa1803e2    	mov	x2, x24
+100004f98: 94000a78    	bl	0x100007978 <_memset+0x100007978>
+100004f9c: f90047f3    	str	x19, [sp, #0x88]
+100004fa0: f9004ffa    	str	x26, [sp, #0x98]
+100004fa4: 390283f7    	strb	w23, [sp, #0xa0]
+100004fa8: b4000075    	cbz	x21, 0x100004fb4 <_main+0x53c>
+100004fac: aa1503e0    	mov	x0, x21
+100004fb0: 94000a5a    	bl	0x100007918 <_memset+0x100007918>
+100004fb4: aa1403e0    	mov	x0, x20
+100004fb8: 940008df    	bl	0x100007334 <average_salary_col_branchless(ColumnStore const&)>
+100004fbc: aa1403e0    	mov	x0, x20
+100004fc0: 940008dd    	bl	0x100007334 <average_salary_col_branchless(ColumnStore const&)>
+100004fc4: aa1403e0    	mov	x0, x20
+100004fc8: 940008db    	bl	0x100007334 <average_salary_col_branchless(ColumnStore const&)>
+100004fcc: aa1403e0    	mov	x0, x20
+100004fd0: 940008d9    	bl	0x100007334 <average_salary_col_branchless(ColumnStore const&)>
+100004fd4: aa1403e0    	mov	x0, x20
+100004fd8: 940008d7    	bl	0x100007334 <average_salary_col_branchless(ColumnStore const&)>
+100004fdc: 52801e00    	mov	w0, #0xf0               ; =240
+100004fe0: 94000a51    	bl	0x100007924 <_memset+0x100007924>
+100004fe4: aa0003f6    	mov	x22, x0
+100004fe8: 910203e8    	add	x8, sp, #0x80
+100004fec: 91006108    	add	x8, x8, #0x18
+100004ff0: f9000be8    	str	x8, [sp, #0x10]
+100004ff4: 9103c01a    	add	x26, x0, #0xf0
+100004ff8: 528003a8    	mov	w8, #0x1d               ; =29
+100004ffc: a90303e0    	stp	x0, x0, [sp, #0x30]
+100005000: f90023fa    	str	x26, [sp, #0x40]
+100005004: d2d09013    	mov	x19, #0x848000000000    ; =145685290680320
+100005008: f2e825d3    	movk	x19, #0x412e, lsl #48
+10000500c: aa0003fc    	mov	x28, x0
+100005010: 14000005    	b	0x100005024 <_main+0x5ac>
+100005014: fc008788    	str	d8, [x28], #0x8
+100005018: f9001ffc    	str	x28, [sp, #0x38]
+10000501c: 510006a8    	sub	w8, w21, #0x1
+100005020: 34000e15    	cbz	w21, 0x1000051e0 <_main+0x768>
+100005024: aa0803f5    	mov	x21, x8
+100005028: 94000a2d    	bl	0x1000078dc <_memset+0x1000078dc>
+10000502c: aa0003f9    	mov	x25, x0
+100005030: aa1403e0    	mov	x0, x20
+100005034: 940008c0    	bl	0x100007334 <average_salary_col_branchless(ColumnStore const&)>
+100005038: aa0003fb    	mov	x27, x0
+10000503c: aa0103f8    	mov	x24, x1
+100005040: 94000a27    	bl	0x1000078dc <_memset+0x1000078dc>
+100005044: cb190008    	sub	x8, x0, x25
+100005048: 9e620100    	scvtf	d0, x8
+10000504c: 9e670261    	fmov	d1, x19
+100005050: 1e611808    	fdiv	d8, d0, d1
+100005054: eb1a039f    	cmp	x28, x26
+100005058: 54fffde3    	b.lo	0x100005014 <_main+0x59c>
+10000505c: cb160397    	sub	x23, x28, x22
+100005060: 9343fef4    	asr	x20, x23, #3
+100005064: 91000688    	add	x8, x20, #0x1
+100005068: d37dfd09    	lsr	x9, x8, #61
+10000506c: b5003dc9    	cbnz	x9, 0x100005824 <_main+0xdac>
+100005070: cb160349    	sub	x9, x26, x22
+100005074: 9342fd2a    	asr	x10, x9, #2
+100005078: eb08015f    	cmp	x10, x8
+10000507c: 9a888148    	csel	x8, x10, x8, hi
+100005080: b27defea    	mov	x10, #0x7ffffffffffffff8 ; =9223372036854775800
+100005084: eb0a013f    	cmp	x9, x10
+100005088: 92fc0009    	mov	x9, #0x1fffffffffffffff ; =2305843009213693951
+10000508c: 9a893119    	csel	x25, x8, x9, lo
+100005090: f90013fb    	str	x27, [sp, #0x20]
+100005094: b4000479    	cbz	x25, 0x100005120 <_main+0x6a8>
+100005098: d37dff28    	lsr	x8, x25, #61
+10000509c: b5003d88    	cbnz	x8, 0x10000584c <_main+0xdd4>
+1000050a0: d37df320    	lsl	x0, x25, #3
+1000050a4: 94000a20    	bl	0x100007924 <_memset+0x100007924>
+1000050a8: 8b140c1b    	add	x27, x0, x20, lsl #3
+1000050ac: aa1b03f3    	mov	x19, x27
+1000050b0: fc008668    	str	d8, [x19], #0x8
+1000050b4: eb16039f    	cmp	x28, x22
+1000050b8: 54000400    	b.eq	0x100005138 <_main+0x6c0>
+1000050bc: d1002389    	sub	x9, x28, #0x8
+1000050c0: cb160128    	sub	x8, x9, x22
+1000050c4: f105a11f    	cmp	x8, #0x168
+1000050c8: 54000442    	b.hs	0x100005150 <_main+0x6d8>
+1000050cc: aa1c03e8    	mov	x8, x28
+1000050d0: f94017f4    	ldr	x20, [sp, #0x28]
+1000050d4: fc5f8d00    	ldr	d0, [x8, #-0x8]!
+1000050d8: fc1f8f60    	str	d0, [x27, #-0x8]!
+1000050dc: eb16011f    	cmp	x8, x22
+1000050e0: 54ffffa1    	b.ne	0x1000050d4 <_main+0x65c>
+1000050e4: 8b190c1a    	add	x26, x0, x25, lsl #3
+1000050e8: f9001bfb    	str	x27, [sp, #0x30]
+1000050ec: f90023fa    	str	x26, [sp, #0x40]
+1000050f0: b4000076    	cbz	x22, 0x1000050fc <_main+0x684>
+1000050f4: aa1603e0    	mov	x0, x22
+1000050f8: 94000a08    	bl	0x100007918 <_memset+0x100007918>
+1000050fc: aa1b03f6    	mov	x22, x27
+100005100: aa1303fc    	mov	x28, x19
+100005104: f94013fb    	ldr	x27, [sp, #0x20]
+100005108: d2d09013    	mov	x19, #0x848000000000    ; =145685290680320
+10000510c: f2e825d3    	movk	x19, #0x412e, lsl #48
+100005110: f9001ffc    	str	x28, [sp, #0x38]
+100005114: 510006a8    	sub	w8, w21, #0x1
+100005118: 35fff875    	cbnz	w21, 0x100005024 <_main+0x5ac>
+10000511c: 14000031    	b	0x1000051e0 <_main+0x768>
+100005120: d2800000    	mov	x0, #0x0                ; =0
+100005124: 8b140c1b    	add	x27, x0, x20, lsl #3
+100005128: aa1b03f3    	mov	x19, x27
+10000512c: fc008668    	str	d8, [x19], #0x8
+100005130: eb16039f    	cmp	x28, x22
+100005134: 54fffc41    	b.ne	0x1000050bc <_main+0x644>
+100005138: f94017f4    	ldr	x20, [sp, #0x28]
+10000513c: 8b190c1a    	add	x26, x0, x25, lsl #3
+100005140: f9001bfb    	str	x27, [sp, #0x30]
+100005144: f90023fa    	str	x26, [sp, #0x40]
+100005148: b5fffd76    	cbnz	x22, 0x1000050f4 <_main+0x67c>
+10000514c: 17ffffec    	b	0x1000050fc <_main+0x684>
+100005150: 927df10a    	and	x10, x8, #0xfffffffffffffff8
+100005154: 8b17000b    	add	x11, x0, x23
+100005158: d100216b    	sub	x11, x11, #0x8
+10000515c: cb0a016c    	sub	x12, x11, x10
+100005160: eb0b019f    	cmp	x12, x11
+100005164: 54fffb48    	b.hi	0x1000050cc <_main+0x654>
+100005168: cb0a012a    	sub	x10, x9, x10
+10000516c: eb09015f    	cmp	x10, x9
+100005170: 54fffae8    	b.hi	0x1000050cc <_main+0x654>
+100005174: 8b17000a    	add	x10, x0, x23
+100005178: cb0a0129    	sub	x9, x9, x10
+10000517c: 91002129    	add	x9, x9, #0x8
+100005180: f101013f    	cmp	x9, #0x40
+100005184: 54fffa43    	b.lo	0x1000050cc <_main+0x654>
+100005188: d343fd08    	lsr	x8, x8, #3
+10000518c: 91000509    	add	x9, x8, #0x1
+100005190: 927de92a    	and	x10, x9, #0x3ffffffffffffff8
+100005194: d37df14b    	lsl	x11, x10, #3
+100005198: cb0b0388    	sub	x8, x28, x11
+10000519c: cb0b037b    	sub	x27, x27, x11
+1000051a0: d100838b    	sub	x11, x28, #0x20
+1000051a4: 8b140c0c    	add	x12, x0, x20, lsl #3
+1000051a8: d100818c    	sub	x12, x12, #0x20
+1000051ac: aa0a03ed    	mov	x13, x10
+1000051b0: ad400161    	ldp	q1, q0, [x11]
+1000051b4: ad7f0963    	ldp	q3, q2, [x11, #-0x20]
+1000051b8: ad000181    	stp	q1, q0, [x12]
+1000051bc: ad3f0983    	stp	q3, q2, [x12, #-0x20]
+1000051c0: d101016b    	sub	x11, x11, #0x40
+1000051c4: d101018c    	sub	x12, x12, #0x40
+1000051c8: d10021ad    	sub	x13, x13, #0x8
+1000051cc: b5ffff2d    	cbnz	x13, 0x1000051b0 <_main+0x738>
+1000051d0: eb0a013f    	cmp	x9, x10
+1000051d4: f94017f4    	ldr	x20, [sp, #0x28]
+1000051d8: 54fff7e1    	b.ne	0x1000050d4 <_main+0x65c>
+1000051dc: 17ffffc2    	b	0x1000050e4 <_main+0x66c>
+1000051e0: a905ffff    	stp	xzr, xzr, [sp, #0x58]
+1000051e4: f90037ff    	str	xzr, [sp, #0x68]
+1000051e8: eb160399    	subs	x25, x28, x22
+1000051ec: 54000180    	b.eq	0x10000521c <_main+0x7a4>
+1000051f0: b7f835b9    	tbnz	x25, #0x3f, 0x1000058a4 <_main+0xe2c>
+1000051f4: aa1903e0    	mov	x0, x25
+1000051f8: 940009cb    	bl	0x100007924 <_memset+0x100007924>
+1000051fc: 9343ff28    	asr	x8, x25, #3
+100005200: 8b080c13    	add	x19, x0, x8, lsl #3
+100005204: f9002fe0    	str	x0, [sp, #0x58]
+100005208: f90037f3    	str	x19, [sp, #0x68]
+10000520c: aa1603e1    	mov	x1, x22
+100005210: aa1903e2    	mov	x2, x25
+100005214: 940009d9    	bl	0x100007978 <_memset+0x100007978>
+100005218: f90033f3    	str	x19, [sp, #0x60]
+10000521c: f9003bfb    	str	x27, [sp, #0x70]
+100005220: 3901e3f8    	strb	w24, [sp, #0x78]
+100005224: b4000076    	cbz	x22, 0x100005230 <_main+0x7b8>
+100005228: aa1603e0    	mov	x0, x22
+10000522c: 940009bb    	bl	0x100007918 <_memset+0x100007918>
+100005230: aa1403e0    	mov	x0, x20
+100005234: 52808001    	mov	w1, #0x400              ; =1024
+100005238: 94000873    	bl	0x100007404 <execute_pipeline(ColumnStore const&, unsigned long)>
+10000523c: aa1403e0    	mov	x0, x20
+100005240: 52808001    	mov	w1, #0x400              ; =1024
+100005244: 94000870    	bl	0x100007404 <execute_pipeline(ColumnStore const&, unsigned long)>
+100005248: aa1403e0    	mov	x0, x20
+10000524c: 52808001    	mov	w1, #0x400              ; =1024
+100005250: 9400086d    	bl	0x100007404 <execute_pipeline(ColumnStore const&, unsigned long)>
+100005254: aa1403e0    	mov	x0, x20
+100005258: 52808001    	mov	w1, #0x400              ; =1024
+10000525c: 9400086a    	bl	0x100007404 <execute_pipeline(ColumnStore const&, unsigned long)>
+100005260: aa1403e0    	mov	x0, x20
+100005264: 52808001    	mov	w1, #0x400              ; =1024
+100005268: 94000867    	bl	0x100007404 <execute_pipeline(ColumnStore const&, unsigned long)>
+10000526c: 52801e00    	mov	w0, #0xf0               ; =240
+100005270: 940009ad    	bl	0x100007924 <_memset+0x100007924>
+100005274: aa0003f6    	mov	x22, x0
+100005278: 910163e8    	add	x8, sp, #0x58
+10000527c: 91006108    	add	x8, x8, #0x18
+100005280: f90007e8    	str	x8, [sp, #0x8]
+100005284: 9103c01b    	add	x27, x0, #0xf0
+100005288: 528003a8    	mov	w8, #0x1d               ; =29
+10000528c: a93503a0    	stp	x0, x0, [x29, #-0xb0]
+100005290: f81603bb    	stur	x27, [x29, #-0xa0]
+100005294: d2d09013    	mov	x19, #0x848000000000    ; =145685290680320
+100005298: f2e825d3    	movk	x19, #0x412e, lsl #48
+10000529c: aa0003fc    	mov	x28, x0
+1000052a0: 14000005    	b	0x1000052b4 <_main+0x83c>
+1000052a4: fc008788    	str	d8, [x28], #0x8
+1000052a8: f81583bc    	stur	x28, [x29, #-0xa8]
+1000052ac: 510006a8    	sub	w8, w21, #0x1
+1000052b0: 34000e35    	cbz	w21, 0x100005474 <_main+0x9fc>
+1000052b4: aa0803f5    	mov	x21, x8
+1000052b8: 94000989    	bl	0x1000078dc <_memset+0x1000078dc>
+1000052bc: aa0003fa    	mov	x26, x0
+1000052c0: aa1403e0    	mov	x0, x20
+1000052c4: 52808001    	mov	w1, #0x400              ; =1024
+1000052c8: 9400084f    	bl	0x100007404 <execute_pipeline(ColumnStore const&, unsigned long)>
+1000052cc: aa0003f7    	mov	x23, x0
+1000052d0: aa0103f9    	mov	x25, x1
+1000052d4: 94000982    	bl	0x1000078dc <_memset+0x1000078dc>
+1000052d8: cb1a0008    	sub	x8, x0, x26
+1000052dc: 9e620100    	scvtf	d0, x8
+1000052e0: 9e670261    	fmov	d1, x19
+1000052e4: 1e611808    	fdiv	d8, d0, d1
+1000052e8: eb1b039f    	cmp	x28, x27
+1000052ec: 54fffdc3    	b.lo	0x1000052a4 <_main+0x82c>
+1000052f0: cb160398    	sub	x24, x28, x22
+1000052f4: 9343ff14    	asr	x20, x24, #3
+1000052f8: 91000688    	add	x8, x20, #0x1
+1000052fc: d37dfd09    	lsr	x9, x8, #61
+100005300: b5002989    	cbnz	x9, 0x100005830 <_main+0xdb8>
+100005304: cb160369    	sub	x9, x27, x22
+100005308: 9342fd2a    	asr	x10, x9, #2
+10000530c: eb08015f    	cmp	x10, x8
+100005310: 9a888148    	csel	x8, x10, x8, hi
+100005314: b27defea    	mov	x10, #0x7ffffffffffffff8 ; =9223372036854775800
+100005318: eb0a013f    	cmp	x9, x10
+10000531c: 92fc0009    	mov	x9, #0x1fffffffffffffff ; =2305843009213693951
+100005320: 9a89311a    	csel	x26, x8, x9, lo
+100005324: f90013f7    	str	x23, [sp, #0x20]
+100005328: b400047a    	cbz	x26, 0x1000053b4 <_main+0x93c>
+10000532c: d37dff48    	lsr	x8, x26, #61
+100005330: b5002928    	cbnz	x8, 0x100005854 <_main+0xddc>
+100005334: d37df340    	lsl	x0, x26, #3
+100005338: 9400097b    	bl	0x100007924 <_memset+0x100007924>
+10000533c: 8b140c17    	add	x23, x0, x20, lsl #3
+100005340: aa1703f3    	mov	x19, x23
+100005344: fc008668    	str	d8, [x19], #0x8
+100005348: eb16039f    	cmp	x28, x22
+10000534c: 54000400    	b.eq	0x1000053cc <_main+0x954>
+100005350: d1002389    	sub	x9, x28, #0x8
+100005354: cb160128    	sub	x8, x9, x22
+100005358: f105a11f    	cmp	x8, #0x168
+10000535c: 54000442    	b.hs	0x1000053e4 <_main+0x96c>
+100005360: aa1c03e8    	mov	x8, x28
+100005364: f94017f4    	ldr	x20, [sp, #0x28]
+100005368: fc5f8d00    	ldr	d0, [x8, #-0x8]!
+10000536c: fc1f8ee0    	str	d0, [x23, #-0x8]!
+100005370: eb16011f    	cmp	x8, x22
+100005374: 54ffffa1    	b.ne	0x100005368 <_main+0x8f0>
+100005378: 8b1a0c1b    	add	x27, x0, x26, lsl #3
+10000537c: f81503b7    	stur	x23, [x29, #-0xb0]
+100005380: f81603bb    	stur	x27, [x29, #-0xa0]
+100005384: b4000076    	cbz	x22, 0x100005390 <_main+0x918>
+100005388: aa1603e0    	mov	x0, x22
+10000538c: 94000963    	bl	0x100007918 <_memset+0x100007918>
+100005390: aa1703f6    	mov	x22, x23
+100005394: aa1303fc    	mov	x28, x19
+100005398: f94013f7    	ldr	x23, [sp, #0x20]
+10000539c: d2d09013    	mov	x19, #0x848000000000    ; =145685290680320
+1000053a0: f2e825d3    	movk	x19, #0x412e, lsl #48
+1000053a4: f81583bc    	stur	x28, [x29, #-0xa8]
+1000053a8: 510006a8    	sub	w8, w21, #0x1
+1000053ac: 35fff855    	cbnz	w21, 0x1000052b4 <_main+0x83c>
+1000053b0: 14000031    	b	0x100005474 <_main+0x9fc>
+1000053b4: d2800000    	mov	x0, #0x0                ; =0
+1000053b8: 8b140c17    	add	x23, x0, x20, lsl #3
+1000053bc: aa1703f3    	mov	x19, x23
+1000053c0: fc008668    	str	d8, [x19], #0x8
+1000053c4: eb16039f    	cmp	x28, x22
+1000053c8: 54fffc41    	b.ne	0x100005350 <_main+0x8d8>
+1000053cc: f94017f4    	ldr	x20, [sp, #0x28]
+1000053d0: 8b1a0c1b    	add	x27, x0, x26, lsl #3
+1000053d4: f81503b7    	stur	x23, [x29, #-0xb0]
+1000053d8: f81603bb    	stur	x27, [x29, #-0xa0]
+1000053dc: b5fffd76    	cbnz	x22, 0x100005388 <_main+0x910>
+1000053e0: 17ffffec    	b	0x100005390 <_main+0x918>
+1000053e4: 927df10a    	and	x10, x8, #0xfffffffffffffff8
+1000053e8: 8b18000b    	add	x11, x0, x24
+1000053ec: d100216b    	sub	x11, x11, #0x8
+1000053f0: cb0a016c    	sub	x12, x11, x10
+1000053f4: eb0b019f    	cmp	x12, x11
+1000053f8: 54fffb48    	b.hi	0x100005360 <_main+0x8e8>
+1000053fc: cb0a012a    	sub	x10, x9, x10
+100005400: eb09015f    	cmp	x10, x9
+100005404: 54fffae8    	b.hi	0x100005360 <_main+0x8e8>
+100005408: 8b18000a    	add	x10, x0, x24
+10000540c: cb0a0129    	sub	x9, x9, x10
+100005410: 91002129    	add	x9, x9, #0x8
+100005414: f101013f    	cmp	x9, #0x40
+100005418: 54fffa43    	b.lo	0x100005360 <_main+0x8e8>
+10000541c: d343fd08    	lsr	x8, x8, #3
+100005420: 91000509    	add	x9, x8, #0x1
+100005424: 927de92a    	and	x10, x9, #0x3ffffffffffffff8
+100005428: d37df14b    	lsl	x11, x10, #3
+10000542c: cb0b0388    	sub	x8, x28, x11
+100005430: cb0b02f7    	sub	x23, x23, x11
+100005434: d100838b    	sub	x11, x28, #0x20
+100005438: 8b140c0c    	add	x12, x0, x20, lsl #3
+10000543c: d100818c    	sub	x12, x12, #0x20
+100005440: aa0a03ed    	mov	x13, x10
+100005444: ad400161    	ldp	q1, q0, [x11]
+100005448: ad7f0963    	ldp	q3, q2, [x11, #-0x20]
+10000544c: ad000181    	stp	q1, q0, [x12]
+100005450: ad3f0983    	stp	q3, q2, [x12, #-0x20]
+100005454: d101016b    	sub	x11, x11, #0x40
+100005458: d101018c    	sub	x12, x12, #0x40
+10000545c: d10021ad    	sub	x13, x13, #0x8
+100005460: b5ffff2d    	cbnz	x13, 0x100005444 <_main+0x9cc>
+100005464: eb0a013f    	cmp	x9, x10
+100005468: f94017f4    	ldr	x20, [sp, #0x28]
+10000546c: 54fff7e1    	b.ne	0x100005368 <_main+0x8f0>
+100005470: 17ffffc2    	b	0x100005378 <_main+0x900>
+100005474: a9037fff    	stp	xzr, xzr, [sp, #0x30]
+100005478: f90023ff    	str	xzr, [sp, #0x40]
+10000547c: eb160394    	subs	x20, x28, x22
+100005480: 54000180    	b.eq	0x1000054b0 <_main+0xa38>
+100005484: b7f82174    	tbnz	x20, #0x3f, 0x1000058b0 <_main+0xe38>
+100005488: aa1403e0    	mov	x0, x20
+10000548c: 94000926    	bl	0x100007924 <_memset+0x100007924>
+100005490: 9343fe88    	asr	x8, x20, #3
+100005494: 8b080c13    	add	x19, x0, x8, lsl #3
+100005498: f9001be0    	str	x0, [sp, #0x30]
+10000549c: f90023f3    	str	x19, [sp, #0x40]
+1000054a0: aa1603e1    	mov	x1, x22
+1000054a4: aa1403e2    	mov	x2, x20
+1000054a8: 94000934    	bl	0x100007978 <_memset+0x100007978>
+1000054ac: f9001ff3    	str	x19, [sp, #0x38]
+1000054b0: f90027f7    	str	x23, [sp, #0x48]
+1000054b4: 390143f9    	strb	w25, [sp, #0x50]
+1000054b8: b4000076    	cbz	x22, 0x1000054c4 <_main+0xa4c>
+1000054bc: aa1603e0    	mov	x0, x22
+1000054c0: 94000916    	bl	0x100007918 <_memset+0x100007918>
+1000054c4: a94a87e0    	ldp	x0, x1, [sp, #0xa8]
+1000054c8: d102c3a2    	sub	x2, x29, #0xb0
+1000054cc: 94000901    	bl	0x1000078d0 <_memset+0x1000078d0>
+1000054d0: a94aa7e8    	ldp	x8, x9, [sp, #0xa8]
+1000054d4: cb080129    	sub	x9, x9, x8
+1000054d8: f101e13f    	cmp	x9, #0x78
+1000054dc: 54001c09    	b.ls	0x10000585c <_main+0xde4>
+1000054e0: 6d473d0e    	ldp	d14, d15, [x8, #0x70]
+1000054e4: a94807e0    	ldp	x0, x1, [sp, #0x80]
+1000054e8: d102c3a2    	sub	x2, x29, #0xb0
+1000054ec: 940008f9    	bl	0x1000078d0 <_memset+0x1000078d0>
+1000054f0: a94827e8    	ldp	x8, x9, [sp, #0x80]
+1000054f4: cb080129    	sub	x9, x9, x8
+1000054f8: f101e13f    	cmp	x9, #0x78
+1000054fc: 54001b69    	b.ls	0x100005868 <_main+0xdf0>
+100005500: 6d47350c    	ldp	d12, d13, [x8, #0x70]
+100005504: a94587e0    	ldp	x0, x1, [sp, #0x58]
+100005508: d102c3a2    	sub	x2, x29, #0xb0
+10000550c: 940008f1    	bl	0x1000078d0 <_memset+0x1000078d0>
+100005510: a945a7e8    	ldp	x8, x9, [sp, #0x58]
+100005514: cb080129    	sub	x9, x9, x8
+100005518: f101e13f    	cmp	x9, #0x78
+10000551c: 54001ac9    	b.ls	0x100005874 <_main+0xdfc>
+100005520: 6d472d0a    	ldp	d10, d11, [x8, #0x70]
+100005524: a94307e0    	ldp	x0, x1, [sp, #0x30]
+100005528: d102c3a2    	sub	x2, x29, #0xb0
+10000552c: 940008e9    	bl	0x1000078d0 <_memset+0x1000078d0>
+100005530: a94327e8    	ldp	x8, x9, [sp, #0x30]
+100005534: cb080129    	sub	x9, x9, x8
+100005538: f101e13f    	cmp	x9, #0x78
+10000553c: 54001a29    	b.ls	0x100005880 <_main+0xe08>
+100005540: 6d472508    	ldp	d8, d9, [x8, #0x70]
+100005544: f0000000    	adrp	x0, 0x100008000 <_memset+0x100008000>
+100005548: f9404400    	ldr	x0, [x0, #0x88]
+10000554c: d0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005550: 9134cc21    	add	x1, x1, #0xd33
+100005554: 528003e2    	mov	w2, #0x1f               ; =31
+100005558: 940003d6    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+10000555c: aa0003f4    	mov	x20, x0
+100005560: f9400008    	ldr	x8, [x0]
+100005564: f85e8108    	ldur	x8, [x8, #-0x18]
+100005568: 8b080000    	add	x0, x0, x8
+10000556c: d102c3a8    	sub	x8, x29, #0xb0
+100005570: 940008ba    	bl	0x100007858 <_memset+0x100007858>
+100005574: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100005578: f9404821    	ldr	x1, [x1, #0x90]
+10000557c: d102c3a0    	sub	x0, x29, #0xb0
+100005580: 940008b3    	bl	0x10000784c <_memset+0x10000784c>
+100005584: f9400008    	ldr	x8, [x0]
+100005588: f9401d08    	ldr	x8, [x8, #0x38]
+10000558c: 52800141    	mov	w1, #0xa                ; =10
+100005590: d63f0100    	blr	x8
+100005594: aa0003f7    	mov	x23, x0
+100005598: d102c3a0    	sub	x0, x29, #0xb0
+10000559c: 940008d3    	bl	0x1000078e8 <_memset+0x1000078e8>
+1000055a0: aa1403e0    	mov	x0, x20
+1000055a4: aa1703e1    	mov	x1, x23
+1000055a8: 940008b5    	bl	0x10000787c <_memset+0x10000787c>
+1000055ac: aa1403e0    	mov	x0, x20
+1000055b0: 940008b6    	bl	0x100007888 <_memset+0x100007888>
+1000055b4: 1e6f29c0    	fadd	d0, d14, d15
+1000055b8: 1e6c1001    	fmov	d1, #0.50000000
+1000055bc: 1e610800    	fmul	d0, d0, d1
+1000055c0: f9400fe0    	ldr	x0, [sp, #0x18]
+1000055c4: 97fffcb6    	bl	0x10000489c <display_result(double, std::__1::optional<double> const&)>
+1000055c8: f0000000    	adrp	x0, 0x100008000 <_memset+0x100008000>
+1000055cc: f9404400    	ldr	x0, [x0, #0x88]
+1000055d0: d0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000055d4: 91354c21    	add	x1, x1, #0xd53
+1000055d8: 528003e2    	mov	w2, #0x1f               ; =31
+1000055dc: 940003b5    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+1000055e0: aa0003f3    	mov	x19, x0
+1000055e4: f9400008    	ldr	x8, [x0]
+1000055e8: f85e8108    	ldur	x8, [x8, #-0x18]
+1000055ec: 8b080000    	add	x0, x0, x8
+1000055f0: d102c3a8    	sub	x8, x29, #0xb0
+1000055f4: 94000899    	bl	0x100007858 <_memset+0x100007858>
+1000055f8: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+1000055fc: f9404821    	ldr	x1, [x1, #0x90]
+100005600: d102c3a0    	sub	x0, x29, #0xb0
+100005604: 94000892    	bl	0x10000784c <_memset+0x10000784c>
+100005608: f9400008    	ldr	x8, [x0]
+10000560c: f9401d08    	ldr	x8, [x8, #0x38]
+100005610: 52800141    	mov	w1, #0xa                ; =10
+100005614: d63f0100    	blr	x8
+100005618: aa0003f4    	mov	x20, x0
+10000561c: d102c3a0    	sub	x0, x29, #0xb0
+100005620: 940008b2    	bl	0x1000078e8 <_memset+0x1000078e8>
+100005624: aa1303e0    	mov	x0, x19
+100005628: aa1403e1    	mov	x1, x20
+10000562c: 94000894    	bl	0x10000787c <_memset+0x10000787c>
+100005630: aa1303e0    	mov	x0, x19
+100005634: 94000895    	bl	0x100007888 <_memset+0x100007888>
+100005638: 1e6d2980    	fadd	d0, d12, d13
+10000563c: 1e6c1001    	fmov	d1, #0.50000000
+100005640: 1e610800    	fmul	d0, d0, d1
+100005644: f9400be0    	ldr	x0, [sp, #0x10]
+100005648: 97fffc95    	bl	0x10000489c <display_result(double, std::__1::optional<double> const&)>
+10000564c: f0000000    	adrp	x0, 0x100008000 <_memset+0x100008000>
+100005650: f9404400    	ldr	x0, [x0, #0x88]
+100005654: d0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005658: 9135cc21    	add	x1, x1, #0xd73
+10000565c: 52800542    	mov	w2, #0x2a               ; =42
+100005660: 94000394    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100005664: aa0003f3    	mov	x19, x0
+100005668: f9400008    	ldr	x8, [x0]
+10000566c: f85e8108    	ldur	x8, [x8, #-0x18]
+100005670: 8b080000    	add	x0, x0, x8
+100005674: d102c3a8    	sub	x8, x29, #0xb0
+100005678: 94000878    	bl	0x100007858 <_memset+0x100007858>
+10000567c: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100005680: f9404821    	ldr	x1, [x1, #0x90]
+100005684: d102c3a0    	sub	x0, x29, #0xb0
+100005688: 94000871    	bl	0x10000784c <_memset+0x10000784c>
+10000568c: f9400008    	ldr	x8, [x0]
+100005690: f9401d08    	ldr	x8, [x8, #0x38]
+100005694: 52800141    	mov	w1, #0xa                ; =10
+100005698: d63f0100    	blr	x8
+10000569c: aa0003f4    	mov	x20, x0
+1000056a0: d102c3a0    	sub	x0, x29, #0xb0
+1000056a4: 94000891    	bl	0x1000078e8 <_memset+0x1000078e8>
+1000056a8: aa1303e0    	mov	x0, x19
+1000056ac: aa1403e1    	mov	x1, x20
+1000056b0: 94000873    	bl	0x10000787c <_memset+0x10000787c>
+1000056b4: aa1303e0    	mov	x0, x19
+1000056b8: 94000874    	bl	0x100007888 <_memset+0x100007888>
+1000056bc: 1e6b2940    	fadd	d0, d10, d11
+1000056c0: 1e6c1001    	fmov	d1, #0.50000000
+1000056c4: 1e610800    	fmul	d0, d0, d1
+1000056c8: f94007e0    	ldr	x0, [sp, #0x8]
+1000056cc: 97fffc74    	bl	0x10000489c <display_result(double, std::__1::optional<double> const&)>
+1000056d0: f0000000    	adrp	x0, 0x100008000 <_memset+0x100008000>
+1000056d4: f9404400    	ldr	x0, [x0, #0x88]
+1000056d8: d0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000056dc: 91367821    	add	x1, x1, #0xd9e
+1000056e0: 528003a2    	mov	w2, #0x1d               ; =29
+1000056e4: 94000373    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+1000056e8: aa0003f3    	mov	x19, x0
+1000056ec: f9400008    	ldr	x8, [x0]
+1000056f0: f85e8108    	ldur	x8, [x8, #-0x18]
+1000056f4: 8b080000    	add	x0, x0, x8
+1000056f8: d102c3a8    	sub	x8, x29, #0xb0
+1000056fc: 94000857    	bl	0x100007858 <_memset+0x100007858>
+100005700: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100005704: f9404821    	ldr	x1, [x1, #0x90]
+100005708: d102c3a0    	sub	x0, x29, #0xb0
+10000570c: 94000850    	bl	0x10000784c <_memset+0x10000784c>
+100005710: f9400008    	ldr	x8, [x0]
+100005714: f9401d08    	ldr	x8, [x8, #0x38]
+100005718: 52800141    	mov	w1, #0xa                ; =10
+10000571c: d63f0100    	blr	x8
+100005720: aa0003f4    	mov	x20, x0
+100005724: d102c3a0    	sub	x0, x29, #0xb0
+100005728: 94000870    	bl	0x1000078e8 <_memset+0x1000078e8>
+10000572c: aa1303e0    	mov	x0, x19
+100005730: aa1403e1    	mov	x1, x20
+100005734: 94000852    	bl	0x10000787c <_memset+0x10000787c>
+100005738: aa1303e0    	mov	x0, x19
+10000573c: 94000853    	bl	0x100007888 <_memset+0x100007888>
+100005740: 9100c3e8    	add	x8, sp, #0x30
+100005744: 91006100    	add	x0, x8, #0x18
+100005748: 1e692900    	fadd	d0, d8, d9
+10000574c: 1e6c1001    	fmov	d1, #0.50000000
+100005750: 1e610800    	fmul	d0, d0, d1
+100005754: 97fffc52    	bl	0x10000489c <display_result(double, std::__1::optional<double> const&)>
+100005758: f9401be0    	ldr	x0, [sp, #0x30]
+10000575c: b4000060    	cbz	x0, 0x100005768 <_main+0xcf0>
+100005760: f9001fe0    	str	x0, [sp, #0x38]
+100005764: 9400086d    	bl	0x100007918 <_memset+0x100007918>
+100005768: f9402fe0    	ldr	x0, [sp, #0x58]
+10000576c: b4000060    	cbz	x0, 0x100005778 <_main+0xd00>
+100005770: f90033e0    	str	x0, [sp, #0x60]
+100005774: 94000869    	bl	0x100007918 <_memset+0x100007918>
+100005778: f94043e0    	ldr	x0, [sp, #0x80]
+10000577c: b4000060    	cbz	x0, 0x100005788 <_main+0xd10>
+100005780: f90047e0    	str	x0, [sp, #0x88]
+100005784: 94000865    	bl	0x100007918 <_memset+0x100007918>
+100005788: f94057e0    	ldr	x0, [sp, #0xa8]
+10000578c: b4000060    	cbz	x0, 0x100005798 <_main+0xd20>
+100005790: f9005be0    	str	x0, [sp, #0xb0]
+100005794: 94000861    	bl	0x100007918 <_memset+0x100007918>
+100005798: f9408fe0    	ldr	x0, [sp, #0x118]
+10000579c: b4000060    	cbz	x0, 0x1000057a8 <_main+0xd30>
+1000057a0: f90093e0    	str	x0, [sp, #0x120]
+1000057a4: 9400085d    	bl	0x100007918 <_memset+0x100007918>
+1000057a8: f94083e0    	ldr	x0, [sp, #0x100]
+1000057ac: b4000060    	cbz	x0, 0x1000057b8 <_main+0xd40>
+1000057b0: f90087e0    	str	x0, [sp, #0x108]
+1000057b4: 94000859    	bl	0x100007918 <_memset+0x100007918>
+1000057b8: f94077e0    	ldr	x0, [sp, #0xe8]
+1000057bc: b4000060    	cbz	x0, 0x1000057c8 <_main+0xd50>
+1000057c0: f9007be0    	str	x0, [sp, #0xf0]
+1000057c4: 94000855    	bl	0x100007918 <_memset+0x100007918>
+1000057c8: f9406be0    	ldr	x0, [sp, #0xd0]
+1000057cc: b4000060    	cbz	x0, 0x1000057d8 <_main+0xd60>
+1000057d0: f9006fe0    	str	x0, [sp, #0xd8]
+1000057d4: 94000851    	bl	0x100007918 <_memset+0x100007918>
+1000057d8: 52800000    	mov	w0, #0x0                ; =0
+1000057dc: a95e7bfd    	ldp	x29, x30, [sp, #0x1e0]
+1000057e0: a95d4ff4    	ldp	x20, x19, [sp, #0x1d0]
+1000057e4: a95c57f6    	ldp	x22, x21, [sp, #0x1c0]
+1000057e8: a95b5ff8    	ldp	x24, x23, [sp, #0x1b0]
+1000057ec: a95a67fa    	ldp	x26, x25, [sp, #0x1a0]
+1000057f0: a9596ffc    	ldp	x28, x27, [sp, #0x190]
+1000057f4: 6d5823e9    	ldp	d9, d8, [sp, #0x180]
+1000057f8: 6d572beb    	ldp	d11, d10, [sp, #0x170]
+1000057fc: 6d5633ed    	ldp	d13, d12, [sp, #0x160]
+100005800: 6d553bef    	ldp	d15, d14, [sp, #0x150]
+100005804: 9107c3ff    	add	sp, sp, #0x1f0
+100005808: d65f03c0    	ret
+10000580c: 910203e0    	add	x0, sp, #0x80
+100005810: 94000416    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+100005814: 14000029    	b	0x1000058b8 <_main+0xe40>
+100005818: 910163e0    	add	x0, sp, #0x58
+10000581c: 94000413    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+100005820: 14000026    	b	0x1000058b8 <_main+0xe40>
+100005824: 9100c3e0    	add	x0, sp, #0x30
+100005828: 94000410    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+10000582c: 14000023    	b	0x1000058b8 <_main+0xe40>
+100005830: d102c3a0    	sub	x0, x29, #0xb0
+100005834: 9400040d    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+100005838: 14000020    	b	0x1000058b8 <_main+0xe40>
+10000583c: 94000401    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+100005840: 1400001e    	b	0x1000058b8 <_main+0xe40>
+100005844: 940003ff    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+100005848: 1400001c    	b	0x1000058b8 <_main+0xe40>
+10000584c: 940003fd    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+100005850: 1400001a    	b	0x1000058b8 <_main+0xe40>
+100005854: 940003fb    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+100005858: 14000018    	b	0x1000058b8 <_main+0xe40>
+10000585c: 9102a3e0    	add	x0, sp, #0xa8
+100005860: 9400013b    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+100005864: 14000015    	b	0x1000058b8 <_main+0xe40>
+100005868: 910203e0    	add	x0, sp, #0x80
+10000586c: 94000138    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+100005870: 14000012    	b	0x1000058b8 <_main+0xe40>
+100005874: 910163e0    	add	x0, sp, #0x58
+100005878: 94000135    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+10000587c: 1400000f    	b	0x1000058b8 <_main+0xe40>
+100005880: 9100c3e0    	add	x0, sp, #0x30
+100005884: 94000132    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+100005888: 1400000c    	b	0x1000058b8 <_main+0xe40>
+10000588c: 9102a3e0    	add	x0, sp, #0xa8
+100005890: 940003f6    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+100005894: 14000009    	b	0x1000058b8 <_main+0xe40>
+100005898: 910203e0    	add	x0, sp, #0x80
+10000589c: 940003f3    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+1000058a0: 14000006    	b	0x1000058b8 <_main+0xe40>
+1000058a4: 910163e0    	add	x0, sp, #0x58
+1000058a8: 940003f0    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+1000058ac: 14000003    	b	0x1000058b8 <_main+0xe40>
+1000058b0: 9100c3e0    	add	x0, sp, #0x30
+1000058b4: 940003ed    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+1000058b8: d4200020    	brk	#0x1
+1000058bc: aa0003f4    	mov	x20, x0
+1000058c0: f9401be0    	ldr	x0, [sp, #0x30]
+1000058c4: b4000820    	cbz	x0, 0x1000059c8 <_main+0xf50>
+1000058c8: f9001fe0    	str	x0, [sp, #0x38]
+1000058cc: 94000813    	bl	0x100007918 <_memset+0x100007918>
+1000058d0: 1400003e    	b	0x1000059c8 <_main+0xf50>
+1000058d4: aa0003f4    	mov	x20, x0
+1000058d8: f9402fe0    	ldr	x0, [sp, #0x58]
+1000058dc: b4000880    	cbz	x0, 0x1000059ec <_main+0xf74>
+1000058e0: f90033e0    	str	x0, [sp, #0x60]
+1000058e4: 9400080d    	bl	0x100007918 <_memset+0x100007918>
+1000058e8: 14000041    	b	0x1000059ec <_main+0xf74>
+1000058ec: aa0003f4    	mov	x20, x0
+1000058f0: f94043e0    	ldr	x0, [sp, #0x80]
+1000058f4: b40008e0    	cbz	x0, 0x100005a10 <_main+0xf98>
+1000058f8: f90047e0    	str	x0, [sp, #0x88]
+1000058fc: 94000807    	bl	0x100007918 <_memset+0x100007918>
+100005900: 14000044    	b	0x100005a10 <_main+0xf98>
+100005904: aa0003f4    	mov	x20, x0
+100005908: f94057e0    	ldr	x0, [sp, #0xa8]
+10000590c: b4000940    	cbz	x0, 0x100005a34 <_main+0xfbc>
+100005910: f9005be0    	str	x0, [sp, #0xb0]
+100005914: 94000801    	bl	0x100007918 <_memset+0x100007918>
+100005918: 14000047    	b	0x100005a34 <_main+0xfbc>
+10000591c: 14000003    	b	0x100005928 <_main+0xeb0>
+100005920: 14000002    	b	0x100005928 <_main+0xeb0>
+100005924: 14000001    	b	0x100005928 <_main+0xeb0>
+100005928: aa0003f4    	mov	x20, x0
+10000592c: d102c3a0    	sub	x0, x29, #0xb0
+100005930: 940007ee    	bl	0x1000078e8 <_memset+0x1000078e8>
+100005934: 14000014    	b	0x100005984 <_main+0xf0c>
+100005938: 14000012    	b	0x100005980 <_main+0xf08>
+10000593c: 14000011    	b	0x100005980 <_main+0xf08>
+100005940: 14000010    	b	0x100005980 <_main+0xf08>
+100005944: aa0003f4    	mov	x20, x0
+100005948: 14000024    	b	0x1000059d8 <_main+0xf60>
+10000594c: aa0003f4    	mov	x20, x0
+100005950: 1400002b    	b	0x1000059fc <_main+0xf84>
+100005954: aa0003f4    	mov	x20, x0
+100005958: 14000032    	b	0x100005a20 <_main+0xfa8>
+10000595c: aa0003f4    	mov	x20, x0
+100005960: 910343e0    	add	x0, sp, #0xd0
+100005964: 940000e2    	bl	0x100005cec <EmployeeDataset::~EmployeeDataset()>
+100005968: aa1403e0    	mov	x0, x20
+10000596c: 940007b5    	bl	0x100007840 <_memset+0x100007840>
+100005970: 14000015    	b	0x1000059c4 <_main+0xf4c>
+100005974: 1400001d    	b	0x1000059e8 <_main+0xf70>
+100005978: 14000025    	b	0x100005a0c <_main+0xf94>
+10000597c: 1400002d    	b	0x100005a30 <_main+0xfb8>
+100005980: aa0003f4    	mov	x20, x0
+100005984: f9401be0    	ldr	x0, [sp, #0x30]
+100005988: b4000280    	cbz	x0, 0x1000059d8 <_main+0xf60>
+10000598c: f9001fe0    	str	x0, [sp, #0x38]
+100005990: 14000011    	b	0x1000059d4 <_main+0xf5c>
+100005994: aa0003f4    	mov	x20, x0
+100005998: f85503b6    	ldur	x22, [x29, #-0xb0]
+10000599c: 1400000b    	b	0x1000059c8 <_main+0xf50>
+1000059a0: aa0003f4    	mov	x20, x0
+1000059a4: f9401bf6    	ldr	x22, [sp, #0x30]
+1000059a8: 14000011    	b	0x1000059ec <_main+0xf74>
+1000059ac: aa0003f4    	mov	x20, x0
+1000059b0: f9402ff5    	ldr	x21, [sp, #0x58]
+1000059b4: 14000017    	b	0x100005a10 <_main+0xf98>
+1000059b8: aa0003f4    	mov	x20, x0
+1000059bc: f94043f3    	ldr	x19, [sp, #0x80]
+1000059c0: 1400001d    	b	0x100005a34 <_main+0xfbc>
+1000059c4: aa0003f4    	mov	x20, x0
+1000059c8: b4000096    	cbz	x22, 0x1000059d8 <_main+0xf60>
+1000059cc: f81583b6    	stur	x22, [x29, #-0xa8]
+1000059d0: aa1603e0    	mov	x0, x22
+1000059d4: 940007d1    	bl	0x100007918 <_memset+0x100007918>
+1000059d8: f9402fe0    	ldr	x0, [sp, #0x58]
+1000059dc: b4000100    	cbz	x0, 0x1000059fc <_main+0xf84>
+1000059e0: f90033e0    	str	x0, [sp, #0x60]
+1000059e4: 14000005    	b	0x1000059f8 <_main+0xf80>
+1000059e8: aa0003f4    	mov	x20, x0
+1000059ec: b4000096    	cbz	x22, 0x1000059fc <_main+0xf84>
+1000059f0: f9001ff6    	str	x22, [sp, #0x38]
+1000059f4: aa1603e0    	mov	x0, x22
+1000059f8: 940007c8    	bl	0x100007918 <_memset+0x100007918>
+1000059fc: f94043e0    	ldr	x0, [sp, #0x80]
+100005a00: b4000100    	cbz	x0, 0x100005a20 <_main+0xfa8>
+100005a04: f90047e0    	str	x0, [sp, #0x88]
+100005a08: 14000005    	b	0x100005a1c <_main+0xfa4>
+100005a0c: aa0003f4    	mov	x20, x0
+100005a10: b4000095    	cbz	x21, 0x100005a20 <_main+0xfa8>
+100005a14: f90033f5    	str	x21, [sp, #0x60]
+100005a18: aa1503e0    	mov	x0, x21
+100005a1c: 940007bf    	bl	0x100007918 <_memset+0x100007918>
+100005a20: f94057e0    	ldr	x0, [sp, #0xa8]
+100005a24: b4000100    	cbz	x0, 0x100005a44 <_main+0xfcc>
+100005a28: f9005be0    	str	x0, [sp, #0xb0]
+100005a2c: 14000005    	b	0x100005a40 <_main+0xfc8>
+100005a30: aa0003f4    	mov	x20, x0
+100005a34: b4000093    	cbz	x19, 0x100005a44 <_main+0xfcc>
+100005a38: f90047f3    	str	x19, [sp, #0x88]
+100005a3c: aa1303e0    	mov	x0, x19
+100005a40: 940007b6    	bl	0x100007918 <_memset+0x100007918>
+100005a44: 910343e0    	add	x0, sp, #0xd0
+100005a48: 940000a9    	bl	0x100005cec <EmployeeDataset::~EmployeeDataset()>
+100005a4c: aa1403e0    	mov	x0, x20
+100005a50: 9400077c    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100005a54 <generate_employee_dataset(unsigned long, int, MatchOrder)>:
+100005a54: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+100005a58: a90167fa    	stp	x26, x25, [sp, #0x10]
+100005a5c: a9025ff8    	stp	x24, x23, [sp, #0x20]
+100005a60: a90357f6    	stp	x22, x21, [sp, #0x30]
+100005a64: a9044ff4    	stp	x20, x19, [sp, #0x40]
+100005a68: a9057bfd    	stp	x29, x30, [sp, #0x50]
+100005a6c: 910143fd    	add	x29, sp, #0x50
+100005a70: d12803ff    	sub	sp, sp, #0xa00
+100005a74: 7101943f    	cmp	w1, #0x65
+100005a78: 54000e22    	b.hs	0x100005c3c <generate_employee_dataset(unsigned long, int, MatchOrder)+0x1e8>
+100005a7c: aa0003f5    	mov	x21, x0
+100005a80: aa0803f3    	mov	x19, x8
+100005a84: d35ffc08    	lsr	x8, x0, #31
+100005a88: b5000e88    	cbnz	x8, 0x100005c58 <generate_employee_dataset(unsigned long, int, MatchOrder)+0x204>
+100005a8c: 2a0103e8    	mov	w8, w1
+100005a90: 9b157d08    	mul	x8, x8, x21
+100005a94: 52800549    	mov	w9, #0x2a               ; =42
+100005a98: b9003be9    	str	w9, [sp, #0x38]
+100005a9c: 5280002a    	mov	w10, #0x1               ; =1
+100005aa0: 52912cab    	mov	w11, #0x8965            ; =35173
+100005aa4: 72ad80eb    	movk	w11, #0x6c07, lsl #16
+100005aa8: 9100e3ec    	add	x12, sp, #0x38
+100005aac: 4a497929    	eor	w9, w9, w9, lsr #30
+100005ab0: 1b0b2929    	madd	w9, w9, w11, w10
+100005ab4: b82a7989    	str	w9, [x12, x10, lsl #2]
+100005ab8: 9100054a    	add	x10, x10, #0x1
+100005abc: f109c15f    	cmp	x10, #0x270
+100005ac0: 54ffff61    	b.ne	0x100005aac <generate_employee_dataset(unsigned long, int, MatchOrder)+0x58>
+100005ac4: f904ffff    	str	xzr, [sp, #0x9f8]
+100005ac8: d0000009    	adrp	x9, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005acc: fd465121    	ldr	d1, [x9, #0xca0]
+100005ad0: d0000009    	adrp	x9, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005ad4: fd465520    	ldr	d0, [x9, #0xca8]
+100005ad8: 6d0287e0    	stp	d0, d1, [sp, #0x28]
+100005adc: d0000009    	adrp	x9, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005ae0: fd465920    	ldr	d0, [x9, #0xcb0]
+100005ae4: fd0013e0    	str	d0, [sp, #0x20]
+100005ae8: 6f00e400    	movi.2d	v0, #0000000000000000
+100005aec: ad000260    	stp	q0, q0, [x19]
+100005af0: ad010260    	stp	q0, q0, [x19, #0x20]
+100005af4: ad020260    	stp	q0, q0, [x19, #0x40]
+100005af8: b4000935    	cbz	x21, 0x100005c1c <generate_employee_dataset(unsigned long, int, MatchOrder)+0x1c8>
+100005afc: d342fd08    	lsr	x8, x8, #2
+100005b00: d29eb869    	mov	x9, #0xf5c3             ; =62915
+100005b04: f2ab8509    	movk	x9, #0x5c28, lsl #16
+100005b08: f2d851e9    	movk	x9, #0xc28f, lsl #32
+100005b0c: f2e51ea9    	movk	x9, #0x28f5, lsl #48
+100005b10: 9bc97d08    	umulh	x8, x8, x9
+100005b14: d342fd16    	lsr	x22, x8, #2
+100005b18: 91006274    	add	x20, x19, #0x18
+100005b1c: 7100045f    	cmp	w2, #0x1
+100005b20: 540003a1    	b.ne	0x100005b94 <generate_employee_dataset(unsigned long, int, MatchOrder)+0x140>
+100005b24: d2800017    	mov	x23, #0x0               ; =0
+100005b28: 9100c3f8    	add	x24, sp, #0x30
+100005b2c: 9100a3f9    	add	x25, sp, #0x28
+100005b30: f10002df    	cmp	x22, #0x0
+100005b34: 9a981320    	csel	x0, x25, x24, ne
+100005b38: 1a9f07fa    	cset	w26, ne
+100005b3c: 910006f7    	add	x23, x23, #0x1
+100005b40: b90003f7    	str	w23, [sp]
+100005b44: 9100e3e1    	add	x1, sp, #0x38
+100005b48: aa0003e2    	mov	x2, x0
+100005b4c: 940001f1    	bl	0x100006310 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)>
+100005b50: b90007e0    	str	w0, [sp, #0x4]
+100005b54: 910083e0    	add	x0, sp, #0x20
+100005b58: 9100e3e1    	add	x1, sp, #0x38
+100005b5c: 910083e2    	add	x2, sp, #0x20
+100005b60: 940001ec    	bl	0x100006310 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)>
+100005b64: 1e620000    	scvtf	d0, w0
+100005b68: fd0007e0    	str	d0, [sp, #0x8]
+100005b6c: 910003e1    	mov	x1, sp
+100005b70: aa1303e0    	mov	x0, x19
+100005b74: 94000342    	bl	0x10000687c <RowStore::insert(Employee const&)>
+100005b78: 910003e1    	mov	x1, sp
+100005b7c: aa1403e0    	mov	x0, x20
+100005b80: 94000393    	bl	0x1000069cc <ColumnStore::insert(Employee const&)>
+100005b84: cb1a02d6    	sub	x22, x22, x26
+100005b88: eb1702bf    	cmp	x21, x23
+100005b8c: 54fffd21    	b.ne	0x100005b30 <generate_employee_dataset(unsigned long, int, MatchOrder)+0xdc>
+100005b90: 14000023    	b	0x100005c1c <generate_employee_dataset(unsigned long, int, MatchOrder)+0x1c8>
+100005b94: d10006b5    	sub	x21, x21, #0x1
+100005b98: 52800037    	mov	w23, #0x1               ; =1
+100005b9c: 9100c3f8    	add	x24, sp, #0x30
+100005ba0: 9100a3f9    	add	x25, sp, #0x28
+100005ba4: a90157ff    	stp	xzr, x21, [sp, #0x10]
+100005ba8: 910043e0    	add	x0, sp, #0x10
+100005bac: 9100e3e1    	add	x1, sp, #0x38
+100005bb0: 910043e2    	add	x2, sp, #0x10
+100005bb4: 940000a2    	bl	0x100005e3c <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)>
+100005bb8: eb16001f    	cmp	x0, x22
+100005bbc: 9a983320    	csel	x0, x25, x24, lo
+100005bc0: 1a9f27fa    	cset	w26, lo
+100005bc4: b90003f7    	str	w23, [sp]
+100005bc8: 9100e3e1    	add	x1, sp, #0x38
+100005bcc: aa0003e2    	mov	x2, x0
+100005bd0: 940001d0    	bl	0x100006310 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)>
+100005bd4: b90007e0    	str	w0, [sp, #0x4]
+100005bd8: 910083e0    	add	x0, sp, #0x20
+100005bdc: 9100e3e1    	add	x1, sp, #0x38
+100005be0: 910083e2    	add	x2, sp, #0x20
+100005be4: 940001cb    	bl	0x100006310 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)>
+100005be8: 1e620000    	scvtf	d0, w0
+100005bec: fd0007e0    	str	d0, [sp, #0x8]
+100005bf0: 910003e1    	mov	x1, sp
+100005bf4: aa1303e0    	mov	x0, x19
+100005bf8: 94000321    	bl	0x10000687c <RowStore::insert(Employee const&)>
+100005bfc: 910003e1    	mov	x1, sp
+100005c00: aa1403e0    	mov	x0, x20
+100005c04: 94000372    	bl	0x1000069cc <ColumnStore::insert(Employee const&)>
+100005c08: cb1a02d6    	sub	x22, x22, x26
+100005c0c: d10006b5    	sub	x21, x21, #0x1
+100005c10: 110006f7    	add	w23, w23, #0x1
+100005c14: b10006bf    	cmn	x21, #0x1
+100005c18: 54fffc61    	b.ne	0x100005ba4 <generate_employee_dataset(unsigned long, int, MatchOrder)+0x150>
+100005c1c: 912803ff    	add	sp, sp, #0xa00
+100005c20: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+100005c24: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+100005c28: a94357f6    	ldp	x22, x21, [sp, #0x30]
+100005c2c: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+100005c30: a94167fa    	ldp	x26, x25, [sp, #0x10]
+100005c34: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+100005c38: d65f03c0    	ret
+100005c3c: 52800200    	mov	w0, #0x10               ; =16
+100005c40: 9400073c    	bl	0x100007930 <_memset+0x100007930>
+100005c44: aa0003f3    	mov	x19, x0
+100005c48: d0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005c4c: 91370c21    	add	x1, x1, #0xdc3
+100005c50: 9400006e    	bl	0x100005e08 <std::invalid_argument::invalid_argument[abi:ne180100](char const*)>
+100005c54: 14000007    	b	0x100005c70 <generate_employee_dataset(unsigned long, int, MatchOrder)+0x21c>
+100005c58: 52800200    	mov	w0, #0x10               ; =16
+100005c5c: 94000735    	bl	0x100007930 <_memset+0x100007930>
+100005c60: aa0003f3    	mov	x19, x0
+100005c64: d0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005c68: 9137c421    	add	x1, x1, #0xdf1
+100005c6c: 94000067    	bl	0x100005e08 <std::invalid_argument::invalid_argument[abi:ne180100](char const*)>
+100005c70: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100005c74: f9406c21    	ldr	x1, [x1, #0xd8]
+100005c78: f0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+100005c7c: f9401842    	ldr	x2, [x2, #0x30]
+100005c80: aa1303e0    	mov	x0, x19
+100005c84: 9400073a    	bl	0x10000796c <_memset+0x10000796c>
+100005c88: aa0003f4    	mov	x20, x0
+100005c8c: aa1303e0    	mov	x0, x19
+100005c90: 94000731    	bl	0x100007954 <_memset+0x100007954>
+100005c94: aa1403e0    	mov	x0, x20
+100005c98: 940006ea    	bl	0x100007840 <_memset+0x100007840>
+100005c9c: aa0003f4    	mov	x20, x0
+100005ca0: aa1303e0    	mov	x0, x19
+100005ca4: 9400072c    	bl	0x100007954 <_memset+0x100007954>
+100005ca8: aa1403e0    	mov	x0, x20
+100005cac: 940006e5    	bl	0x100007840 <_memset+0x100007840>
+100005cb0: aa0003f4    	mov	x20, x0
+100005cb4: aa1303e0    	mov	x0, x19
+100005cb8: 9400000d    	bl	0x100005cec <EmployeeDataset::~EmployeeDataset()>
+100005cbc: aa1403e0    	mov	x0, x20
+100005cc0: 940006e0    	bl	0x100007840 <_memset+0x100007840>
+100005cc4: aa0003f4    	mov	x20, x0
+100005cc8: aa1303e0    	mov	x0, x19
+100005ccc: 94000008    	bl	0x100005cec <EmployeeDataset::~EmployeeDataset()>
+100005cd0: aa1403e0    	mov	x0, x20
+100005cd4: 940006db    	bl	0x100007840 <_memset+0x100007840>
+100005cd8: aa0003f4    	mov	x20, x0
+100005cdc: aa1303e0    	mov	x0, x19
+100005ce0: 94000003    	bl	0x100005cec <EmployeeDataset::~EmployeeDataset()>
+100005ce4: aa1403e0    	mov	x0, x20
+100005ce8: 940006d6    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100005cec <EmployeeDataset::~EmployeeDataset()>:
+100005cec: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+100005cf0: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100005cf4: 910043fd    	add	x29, sp, #0x10
+100005cf8: aa0003f3    	mov	x19, x0
+100005cfc: f9402400    	ldr	x0, [x0, #0x48]
+100005d00: b4000060    	cbz	x0, 0x100005d0c <EmployeeDataset::~EmployeeDataset()+0x20>
+100005d04: f9002a60    	str	x0, [x19, #0x50]
+100005d08: 94000704    	bl	0x100007918 <_memset+0x100007918>
+100005d0c: f9401a60    	ldr	x0, [x19, #0x30]
+100005d10: b4000060    	cbz	x0, 0x100005d1c <EmployeeDataset::~EmployeeDataset()+0x30>
+100005d14: f9001e60    	str	x0, [x19, #0x38]
+100005d18: 94000700    	bl	0x100007918 <_memset+0x100007918>
+100005d1c: f9400e60    	ldr	x0, [x19, #0x18]
+100005d20: b4000060    	cbz	x0, 0x100005d2c <EmployeeDataset::~EmployeeDataset()+0x40>
+100005d24: f9001260    	str	x0, [x19, #0x20]
+100005d28: 940006fc    	bl	0x100007918 <_memset+0x100007918>
+100005d2c: f9400260    	ldr	x0, [x19]
+100005d30: b4000060    	cbz	x0, 0x100005d3c <EmployeeDataset::~EmployeeDataset()+0x50>
+100005d34: f9000660    	str	x0, [x19, #0x8]
+100005d38: 940006f8    	bl	0x100007918 <_memset+0x100007918>
+100005d3c: aa1303e0    	mov	x0, x19
+100005d40: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100005d44: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+100005d48: d65f03c0    	ret
+
+0000000100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>:
+100005d4c: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100005d50: 910003fd    	mov	x29, sp
+100005d54: d0000000    	adrp	x0, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005d58: 9136f000    	add	x0, x0, #0xdbc
+100005d5c: 94000001    	bl	0x100005d60 <std::__1::__throw_out_of_range[abi:ne180100](char const*)>
+
+0000000100005d60 <std::__1::__throw_out_of_range[abi:ne180100](char const*)>:
+100005d60: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+100005d64: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100005d68: 910043fd    	add	x29, sp, #0x10
+100005d6c: aa0003f4    	mov	x20, x0
+100005d70: 52800200    	mov	w0, #0x10               ; =16
+100005d74: 940006ef    	bl	0x100007930 <_memset+0x100007930>
+100005d78: aa0003f3    	mov	x19, x0
+100005d7c: aa1403e1    	mov	x1, x20
+100005d80: 9400000c    	bl	0x100005db0 <std::out_of_range::out_of_range[abi:ne180100](char const*)>
+100005d84: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100005d88: f9406821    	ldr	x1, [x1, #0xd0]
+100005d8c: f0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+100005d90: f9401442    	ldr	x2, [x2, #0x28]
+100005d94: aa1303e0    	mov	x0, x19
+100005d98: 940006f5    	bl	0x10000796c <_memset+0x10000796c>
+100005d9c: aa0003f4    	mov	x20, x0
+100005da0: aa1303e0    	mov	x0, x19
+100005da4: 940006ec    	bl	0x100007954 <_memset+0x100007954>
+100005da8: aa1403e0    	mov	x0, x20
+100005dac: 940006a5    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100005db0 <std::out_of_range::out_of_range[abi:ne180100](char const*)>:
+100005db0: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100005db4: 910003fd    	mov	x29, sp
+100005db8: 940006ab    	bl	0x100007864 <_memset+0x100007864>
+100005dbc: f0000008    	adrp	x8, 0x100008000 <_memset+0x100008000>
+100005dc0: f9407d08    	ldr	x8, [x8, #0xf8]
+100005dc4: 91004108    	add	x8, x8, #0x10
+100005dc8: f9000008    	str	x8, [x0]
+100005dcc: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+100005dd0: d65f03c0    	ret
+
+0000000100005dd4 <std::__1::__throw_bad_optional_access[abi:ne180100]()>:
+100005dd4: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100005dd8: 910003fd    	mov	x29, sp
+100005ddc: 52800100    	mov	w0, #0x8                ; =8
+100005de0: 940006d4    	bl	0x100007930 <_memset+0x100007930>
+100005de4: f0000008    	adrp	x8, 0x100008000 <_memset+0x100008000>
+100005de8: f9408508    	ldr	x8, [x8, #0x108]
+100005dec: 91004108    	add	x8, x8, #0x10
+100005df0: f9000008    	str	x8, [x0]
+100005df4: f0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100005df8: f9407021    	ldr	x1, [x1, #0xe0]
+100005dfc: f0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+100005e00: f9401c42    	ldr	x2, [x2, #0x38]
+100005e04: 940006da    	bl	0x10000796c <_memset+0x10000796c>
+
+0000000100005e08 <std::invalid_argument::invalid_argument[abi:ne180100](char const*)>:
+100005e08: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100005e0c: 910003fd    	mov	x29, sp
+100005e10: 94000695    	bl	0x100007864 <_memset+0x100007864>
+100005e14: f0000008    	adrp	x8, 0x100008000 <_memset+0x100008000>
+100005e18: f9408108    	ldr	x8, [x8, #0x100]
+100005e1c: 91004108    	add	x8, x8, #0x10
+100005e20: f9000008    	str	x8, [x0]
+100005e24: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+100005e28: d65f03c0    	ret
+
+0000000100005e2c <___clang_call_terminate>:
+100005e2c: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100005e30: 910003fd    	mov	x29, sp
+100005e34: 940006c2    	bl	0x10000793c <_memset+0x10000793c>
+100005e38: 940006b5    	bl	0x10000790c <_memset+0x10000790c>
+
+0000000100005e3c <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)>:
+100005e3c: d10183ff    	sub	sp, sp, #0x60
+100005e40: a9044ff4    	stp	x20, x19, [sp, #0x40]
+100005e44: a9057bfd    	stp	x29, x30, [sp, #0x50]
+100005e48: 910143fd    	add	x29, sp, #0x50
+100005e4c: a9400048    	ldp	x8, x0, [x2]
+100005e50: eb080008    	subs	x8, x0, x8
+100005e54: 54000960    	b.eq	0x100005f80 <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0x144>
+100005e58: 91000514    	add	x20, x8, #0x1
+100005e5c: b4000774    	cbz	x20, 0x100005f48 <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0x10c>
+100005e60: aa0203f3    	mov	x19, x2
+100005e64: dac01288    	clz	x8, x20
+100005e68: 9ac82289    	lsl	x9, x20, x8
+100005e6c: f240f93f    	tst	x9, #0x7fffffffffffffff
+100005e70: 528007e9    	mov	w9, #0x3f               ; =63
+100005e74: 9a890529    	cinc	x9, x9, ne
+100005e78: cb08012b    	sub	x11, x9, x8
+100005e7c: a9002fe1    	stp	x1, x11, [sp]
+100005e80: d345fd68    	lsr	x8, x11, #5
+100005e84: f240117f    	tst	x11, #0x1f
+100005e88: 9a880509    	cinc	x9, x8, ne
+100005e8c: 12001d6a    	and	w10, w11, #0xff
+100005e90: 12001d28    	and	w8, w9, #0xff
+100005e94: 1ac80948    	udiv	w8, w10, w8
+100005e98: a90127e8    	stp	x8, x9, [sp, #0x10]
+100005e9c: 9280000c    	mov	x12, #-0x1              ; =-1
+100005ea0: 9ac8218c    	lsl	x12, x12, x8
+100005ea4: 9260018c    	and	x12, x12, #0x100000000
+100005ea8: 7101011f    	cmp	w8, #0x40
+100005eac: 9a9f318c    	csel	x12, x12, xzr, lo
+100005eb0: f90017ec    	str	x12, [sp, #0x28]
+100005eb4: d260018d    	eor	x13, x12, #0x100000000
+100005eb8: 9ac9098c    	udiv	x12, x12, x9
+100005ebc: eb0c01bf    	cmp	x13, x12
+100005ec0: 54000169    	b.ls	0x100005eec <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0xb0>
+100005ec4: 91000529    	add	x9, x9, #0x1
+100005ec8: 12001d28    	and	w8, w9, #0xff
+100005ecc: 1ac80948    	udiv	w8, w10, w8
+100005ed0: a90127e8    	stp	x8, x9, [sp, #0x10]
+100005ed4: 7100fd1f    	cmp	w8, #0x3f
+100005ed8: 540005c8    	b.hi	0x100005f90 <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0x154>
+100005edc: 9280000b    	mov	x11, #-0x1              ; =-1
+100005ee0: 9ac8216b    	lsl	x11, x11, x8
+100005ee4: 9260016b    	and	x11, x11, #0x100000000
+100005ee8: f90017eb    	str	x11, [sp, #0x28]
+100005eec: 12001d2b    	and	w11, w9, #0xff
+100005ef0: 1acb094c    	udiv	w12, w10, w11
+100005ef4: 1b0ba98a    	msub	w10, w12, w11, w10
+100005ef8: cb0a0129    	sub	x9, x9, x10
+100005efc: f90013e9    	str	x9, [sp, #0x20]
+100005f00: f100fd1f    	cmp	x8, #0x3f
+100005f04: 540004e2    	b.hs	0x100005fa0 <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0x164>
+100005f08: 91000509    	add	x9, x8, #0x1
+100005f0c: 52b0000a    	mov	w10, #-0x80000000       ; =-2147483648
+100005f10: 9ac8254a    	lsr	x10, x10, x8
+100005f14: 9ac92149    	lsl	x9, x10, x9
+100005f18: f9001be9    	str	x9, [sp, #0x30]
+100005f1c: 4b0803e9    	neg	w9, w8
+100005f20: 1280000a    	mov	w10, #-0x1              ; =-1
+100005f24: 1ac92549    	lsr	w9, w10, w9
+100005f28: f100011f    	cmp	x8, #0x0
+100005f2c: 1a8903e9    	csel	w9, wzr, w9, eq
+100005f30: b9003be9    	str	w9, [sp, #0x38]
+100005f34: 2a2803e9    	mvn	w9, w8
+100005f38: 1ac92549    	lsr	w9, w10, w9
+100005f3c: f1007d1f    	cmp	x8, #0x1f
+100005f40: 5a9f3128    	csinv	w8, w9, wzr, lo
+100005f44: 1400001c    	b	0x100005fb4 <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0x178>
+100005f48: f90003e1    	str	x1, [sp]
+100005f4c: d0000008    	adrp	x8, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005f50: 3dc33100    	ldr	q0, [x8, #0xcc0]
+100005f54: 3c8083e0    	stur	q0, [sp, #0x8]
+100005f58: 52800048    	mov	w8, #0x2                ; =2
+100005f5c: 4e080d00    	dup.2d	v0, x8
+100005f60: 3c8183e0    	stur	q0, [sp, #0x18]
+100005f64: d0000008    	adrp	x8, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100005f68: 3dc33500    	ldr	q0, [x8, #0xcd0]
+100005f6c: 3c8283e0    	stur	q0, [sp, #0x28]
+100005f70: 6f07e7e0    	movi.2d	v0, #0xffffffffffffffff
+100005f74: fd001fe0    	str	d0, [sp, #0x38]
+100005f78: 910003e0    	mov	x0, sp
+100005f7c: 94000019    	bl	0x100005fe0 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)>
+100005f80: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+100005f84: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+100005f88: 910183ff    	add	sp, sp, #0x60
+100005f8c: d65f03c0    	ret
+100005f90: 1b09ad08    	msub	w8, w8, w9, w11
+100005f94: cb280128    	sub	x8, x9, w8, uxtb
+100005f98: a9027fe8    	stp	x8, xzr, [sp, #0x20]
+100005f9c: 52800808    	mov	w8, #0x40               ; =64
+100005fa0: f9001bff    	str	xzr, [sp, #0x30]
+100005fa4: 4b0803e9    	neg	w9, w8
+100005fa8: 12800008    	mov	w8, #-0x1               ; =-1
+100005fac: 1ac92509    	lsr	w9, w8, w9
+100005fb0: b9003be9    	str	w9, [sp, #0x38]
+100005fb4: b9003fe8    	str	w8, [sp, #0x3c]
+100005fb8: 910003e0    	mov	x0, sp
+100005fbc: 94000009    	bl	0x100005fe0 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)>
+100005fc0: eb14001f    	cmp	x0, x20
+100005fc4: 54ffffa2    	b.hs	0x100005fb8 <unsigned long std::__1::uniform_int_distribution<unsigned long>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<unsigned long>::param_type const&)+0x17c>
+100005fc8: f9400268    	ldr	x8, [x19]
+100005fcc: 8b000100    	add	x0, x8, x0
+100005fd0: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+100005fd4: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+100005fd8: 910183ff    	add	sp, sp, #0x60
+100005fdc: d65f03c0    	ret
+
+0000000100005fe0 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)>:
+100005fe0: 52bdf8c9    	mov	w9, #-0x103a0000        ; =-272236544
+100005fe4: 528ad00a    	mov	w10, #0x5680            ; =22144
+100005fe8: 72b3a58a    	movk	w10, #0x9d2c, lsl #16
+100005fec: 52961beb    	mov	w11, #0xb0df            ; =45279
+100005ff0: 72b3210b    	movk	w11, #0x9908, lsl #16
+100005ff4: f940100c    	ldr	x12, [x0, #0x20]
+100005ff8: b400068c    	cbz	x12, 0x1000060c8 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0xe8>
+100005ffc: f940000d    	ldr	x13, [x0]
+100006000: f940140e    	ldr	x14, [x0, #0x28]
+100006004: f9400810    	ldr	x16, [x0, #0x10]
+100006008: f944e1af    	ldr	x15, [x13, #0x9c0]
+10000600c: f101021f    	cmp	x16, #0x40
+100006010: 54000682    	b.hs	0x1000060e0 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x100>
+100006014: d2800008    	mov	x8, #0x0                ; =0
+100006018: d2800011    	mov	x17, #0x0               ; =0
+10000601c: d281a421    	mov	x1, #0xd21              ; =3361
+100006020: f2a41a41    	movk	x1, #0x20d2, lsl #16
+100006024: f2da41a1    	movk	x1, #0xd20d, lsl #32
+100006028: f2e1a401    	movk	x1, #0xd20, lsl #48
+10000602c: 52804e02    	mov	w2, #0x270              ; =624
+100006030: 910005e3    	add	x3, x15, #0x1
+100006034: d344fc64    	lsr	x4, x3, #4
+100006038: 9bc17c84    	umulh	x4, x4, x1
+10000603c: d341fc84    	lsr	x4, x4, #1
+100006040: d37ef5e5    	lsl	x5, x15, #2
+100006044: 910635e6    	add	x6, x15, #0x18d
+100006048: 9b028c8f    	msub	x15, x4, x2, x3
+10000604c: b86569a3    	ldr	w3, [x13, x5]
+100006050: 12010063    	and	w3, w3, #0x80000000
+100006054: b86f79a4    	ldr	w4, [x13, x15, lsl #2]
+100006058: 121f7487    	and	w7, w4, #0x7ffffffe
+10000605c: 2a0300e3    	orr	w3, w7, w3
+100006060: d344fcc7    	lsr	x7, x6, #4
+100006064: 9bc17ce7    	umulh	x7, x7, x1
+100006068: d341fce7    	lsr	x7, x7, #1
+10000606c: 9b0298e6    	msub	x6, x7, x2, x6
+100006070: b86679a6    	ldr	w6, [x13, x6, lsl #2]
+100006074: 4a4304c3    	eor	w3, w6, w3, lsr #1
+100006078: 13000084    	sbfx	w4, w4, #0, #1
+10000607c: 0a0b0084    	and	w4, w4, w11
+100006080: 4a040063    	eor	w3, w3, w4
+100006084: b82569a3    	str	w3, [x13, x5]
+100006088: 4a432c63    	eor	w3, w3, w3, lsr #11
+10000608c: 0a031d44    	and	w4, w10, w3, lsl #7
+100006090: 4a030083    	eor	w3, w4, w3
+100006094: 0a033d24    	and	w4, w9, w3, lsl #15
+100006098: 4a030083    	eor	w3, w4, w3
+10000609c: 4a434863    	eor	w3, w3, w3, lsr #18
+1000060a0: eb0301df    	cmp	x14, x3
+1000060a4: 54fffc69    	b.ls	0x100006030 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x50>
+1000060a8: 9ad02108    	lsl	x8, x8, x16
+1000060ac: b9403804    	ldr	w4, [x0, #0x38]
+1000060b0: 0a030083    	and	w3, w4, w3
+1000060b4: 8b030108    	add	x8, x8, x3
+1000060b8: 91000631    	add	x17, x17, #0x1
+1000060bc: eb0c023f    	cmp	x17, x12
+1000060c0: 54fffb81    	b.ne	0x100006030 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x50>
+1000060c4: 14000030    	b	0x100006184 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x1a4>
+1000060c8: d2800008    	mov	x8, #0x0                ; =0
+1000060cc: f9400c0e    	ldr	x14, [x0, #0x18]
+1000060d0: eb0e019f    	cmp	x12, x14
+1000060d4: 54000603    	b.lo	0x100006194 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x1b4>
+1000060d8: aa0803e0    	mov	x0, x8
+1000060dc: d65f03c0    	ret
+1000060e0: d2800008    	mov	x8, #0x0                ; =0
+1000060e4: d281a430    	mov	x16, #0xd21             ; =3361
+1000060e8: f2a41a50    	movk	x16, #0x20d2, lsl #16
+1000060ec: f2da41b0    	movk	x16, #0xd20d, lsl #32
+1000060f0: f2e1a410    	movk	x16, #0xd20, lsl #48
+1000060f4: 52804e11    	mov	w17, #0x270             ; =624
+1000060f8: 910005e1    	add	x1, x15, #0x1
+1000060fc: d344fc22    	lsr	x2, x1, #4
+100006100: 9bd07c42    	umulh	x2, x2, x16
+100006104: d341fc42    	lsr	x2, x2, #1
+100006108: d37ef5e3    	lsl	x3, x15, #2
+10000610c: 910635e4    	add	x4, x15, #0x18d
+100006110: 9b11844f    	msub	x15, x2, x17, x1
+100006114: b86369a1    	ldr	w1, [x13, x3]
+100006118: 12010021    	and	w1, w1, #0x80000000
+10000611c: b86f79a2    	ldr	w2, [x13, x15, lsl #2]
+100006120: 121f7445    	and	w5, w2, #0x7ffffffe
+100006124: 2a0100a1    	orr	w1, w5, w1
+100006128: d344fc85    	lsr	x5, x4, #4
+10000612c: 9bd07ca5    	umulh	x5, x5, x16
+100006130: d341fca5    	lsr	x5, x5, #1
+100006134: 9b1190a4    	msub	x4, x5, x17, x4
+100006138: b86479a4    	ldr	w4, [x13, x4, lsl #2]
+10000613c: 4a410481    	eor	w1, w4, w1, lsr #1
+100006140: 13000042    	sbfx	w2, w2, #0, #1
+100006144: 0a0b0042    	and	w2, w2, w11
+100006148: 4a020021    	eor	w1, w1, w2
+10000614c: b82369a1    	str	w1, [x13, x3]
+100006150: 4a412c21    	eor	w1, w1, w1, lsr #11
+100006154: 0a011d42    	and	w2, w10, w1, lsl #7
+100006158: 4a010041    	eor	w1, w2, w1
+10000615c: 0a013d22    	and	w2, w9, w1, lsl #15
+100006160: 4a010041    	eor	w1, w2, w1
+100006164: 4a414821    	eor	w1, w1, w1, lsr #18
+100006168: eb0101df    	cmp	x14, x1
+10000616c: 54fffc69    	b.ls	0x1000060f8 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x118>
+100006170: 91000508    	add	x8, x8, #0x1
+100006174: eb0c011f    	cmp	x8, x12
+100006178: 54fffc01    	b.ne	0x1000060f8 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x118>
+10000617c: b9403808    	ldr	w8, [x0, #0x38]
+100006180: 0a010108    	and	w8, w8, w1
+100006184: f904e1af    	str	x15, [x13, #0x9c0]
+100006188: f9400c0e    	ldr	x14, [x0, #0x18]
+10000618c: eb0e019f    	cmp	x12, x14
+100006190: 54fffa42    	b.hs	0x1000060d8 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0xf8>
+100006194: f940000d    	ldr	x13, [x0]
+100006198: f940180f    	ldr	x15, [x0, #0x30]
+10000619c: f9400811    	ldr	x17, [x0, #0x10]
+1000061a0: f944e1b0    	ldr	x16, [x13, #0x9c0]
+1000061a4: f100fe3f    	cmp	x17, #0x3f
+1000061a8: 540005e2    	b.hs	0x100006264 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x284>
+1000061ac: 91000631    	add	x17, x17, #0x1
+1000061b0: d281a421    	mov	x1, #0xd21              ; =3361
+1000061b4: f2a41a41    	movk	x1, #0x20d2, lsl #16
+1000061b8: f2da41a1    	movk	x1, #0xd20d, lsl #32
+1000061bc: f2e1a401    	movk	x1, #0xd20, lsl #48
+1000061c0: 52804e02    	mov	w2, #0x270              ; =624
+1000061c4: 91000603    	add	x3, x16, #0x1
+1000061c8: d344fc64    	lsr	x4, x3, #4
+1000061cc: 9bc17c84    	umulh	x4, x4, x1
+1000061d0: d341fc84    	lsr	x4, x4, #1
+1000061d4: d37ef605    	lsl	x5, x16, #2
+1000061d8: 91063606    	add	x6, x16, #0x18d
+1000061dc: 9b028c90    	msub	x16, x4, x2, x3
+1000061e0: b86569a3    	ldr	w3, [x13, x5]
+1000061e4: 12010063    	and	w3, w3, #0x80000000
+1000061e8: b87079a4    	ldr	w4, [x13, x16, lsl #2]
+1000061ec: 121f7487    	and	w7, w4, #0x7ffffffe
+1000061f0: 2a0300e3    	orr	w3, w7, w3
+1000061f4: d344fcc7    	lsr	x7, x6, #4
+1000061f8: 9bc17ce7    	umulh	x7, x7, x1
+1000061fc: d341fce7    	lsr	x7, x7, #1
+100006200: 9b0298e6    	msub	x6, x7, x2, x6
+100006204: b86679a6    	ldr	w6, [x13, x6, lsl #2]
+100006208: 4a4304c3    	eor	w3, w6, w3, lsr #1
+10000620c: 13000084    	sbfx	w4, w4, #0, #1
+100006210: 0a0b0084    	and	w4, w4, w11
+100006214: 4a040063    	eor	w3, w3, w4
+100006218: b82569a3    	str	w3, [x13, x5]
+10000621c: 4a432c63    	eor	w3, w3, w3, lsr #11
+100006220: 0a031d44    	and	w4, w10, w3, lsl #7
+100006224: 4a030083    	eor	w3, w4, w3
+100006228: 0a033d24    	and	w4, w9, w3, lsl #15
+10000622c: 4a030083    	eor	w3, w4, w3
+100006230: 4a434863    	eor	w3, w3, w3, lsr #18
+100006234: eb0301ff    	cmp	x15, x3
+100006238: 54fffc69    	b.ls	0x1000061c4 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x1e4>
+10000623c: 9ad12108    	lsl	x8, x8, x17
+100006240: b9403c04    	ldr	w4, [x0, #0x3c]
+100006244: 0a030083    	and	w3, w4, w3
+100006248: 8b030108    	add	x8, x8, x3
+10000624c: 9100058c    	add	x12, x12, #0x1
+100006250: eb0e019f    	cmp	x12, x14
+100006254: 54fffb81    	b.ne	0x1000061c4 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x1e4>
+100006258: f904e1b0    	str	x16, [x13, #0x9c0]
+10000625c: aa0803e0    	mov	x0, x8
+100006260: d65f03c0    	ret
+100006264: d281a428    	mov	x8, #0xd21              ; =3361
+100006268: f2a41a48    	movk	x8, #0x20d2, lsl #16
+10000626c: f2da41a8    	movk	x8, #0xd20d, lsl #32
+100006270: f2e1a408    	movk	x8, #0xd20, lsl #48
+100006274: 52804e11    	mov	w17, #0x270             ; =624
+100006278: 91000601    	add	x1, x16, #0x1
+10000627c: d344fc22    	lsr	x2, x1, #4
+100006280: 9bc87c42    	umulh	x2, x2, x8
+100006284: d341fc42    	lsr	x2, x2, #1
+100006288: d37ef603    	lsl	x3, x16, #2
+10000628c: 91063604    	add	x4, x16, #0x18d
+100006290: 9b118450    	msub	x16, x2, x17, x1
+100006294: b86369a1    	ldr	w1, [x13, x3]
+100006298: 12010021    	and	w1, w1, #0x80000000
+10000629c: b87079a2    	ldr	w2, [x13, x16, lsl #2]
+1000062a0: 121f7445    	and	w5, w2, #0x7ffffffe
+1000062a4: 2a0100a1    	orr	w1, w5, w1
+1000062a8: d344fc85    	lsr	x5, x4, #4
+1000062ac: 9bc87ca5    	umulh	x5, x5, x8
+1000062b0: d341fca5    	lsr	x5, x5, #1
+1000062b4: 9b1190a4    	msub	x4, x5, x17, x4
+1000062b8: b86479a4    	ldr	w4, [x13, x4, lsl #2]
+1000062bc: 4a410481    	eor	w1, w4, w1, lsr #1
+1000062c0: 13000042    	sbfx	w2, w2, #0, #1
+1000062c4: 0a0b0042    	and	w2, w2, w11
+1000062c8: 4a020021    	eor	w1, w1, w2
+1000062cc: b82369a1    	str	w1, [x13, x3]
+1000062d0: 4a412c21    	eor	w1, w1, w1, lsr #11
+1000062d4: 0a011d42    	and	w2, w10, w1, lsl #7
+1000062d8: 4a010041    	eor	w1, w2, w1
+1000062dc: 0a013d22    	and	w2, w9, w1, lsl #15
+1000062e0: 4a010041    	eor	w1, w2, w1
+1000062e4: 4a414821    	eor	w1, w1, w1, lsr #18
+1000062e8: eb0101ff    	cmp	x15, x1
+1000062ec: 54fffc69    	b.ls	0x100006278 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x298>
+1000062f0: 9100058c    	add	x12, x12, #0x1
+1000062f4: eb0e019f    	cmp	x12, x14
+1000062f8: 54fffc01    	b.ne	0x100006278 <std::__1::__independent_bits_engine<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>, unsigned long>::__eval(std::__1::integral_constant<bool, true>)+0x298>
+1000062fc: b9403c08    	ldr	w8, [x0, #0x3c]
+100006300: 0a010108    	and	w8, w8, w1
+100006304: f904e1b0    	str	x16, [x13, #0x9c0]
+100006308: aa0803e0    	mov	x0, x8
+10000630c: d65f03c0    	ret
+
+0000000100006310 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)>:
+100006310: 29400048    	ldp	w8, w0, [x2]
+100006314: 6b08000b    	subs	w11, w0, w8
+100006318: 54000820    	b.eq	0x10000641c <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)+0x10c>
+10000631c: 52bdf8c8    	mov	w8, #-0x103a0000        ; =-272236544
+100006320: 528ad009    	mov	w9, #0x5680             ; =22144
+100006324: 72b3a589    	movk	w9, #0x9d2c, lsl #16
+100006328: 52961bea    	mov	w10, #0xb0df            ; =45279
+10000632c: 72b3210a    	movk	w10, #0x9908, lsl #16
+100006330: 1100056b    	add	w11, w11, #0x1
+100006334: 3400076b    	cbz	w11, 0x100006420 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)+0x110>
+100006338: 5ac0116c    	clz	w12, w11
+10000633c: 1acc216d    	lsl	w13, w11, w12
+100006340: 720079bf    	tst	w13, #0x7fffffff
+100006344: 528003ed    	mov	w13, #0x1f              ; =31
+100006348: 9a8d05ad    	cinc	x13, x13, ne
+10000634c: cb0c01ac    	sub	x12, x13, x12
+100006350: d345fd8d    	lsr	x13, x12, #5
+100006354: f240119f    	tst	x12, #0x1f
+100006358: 9a8d05ad    	cinc	x13, x13, ne
+10000635c: eb0c01bf    	cmp	x13, x12
+100006360: 12001d8c    	and	w12, w12, #0xff
+100006364: 12001dad    	and	w13, w13, #0xff
+100006368: 1acd098c    	udiv	w12, w12, w13
+10000636c: 4b0c03ec    	neg	w12, w12
+100006370: 1280000d    	mov	w13, #-0x1              ; =-1
+100006374: 1acc25ac    	lsr	w12, w13, w12
+100006378: 1a8c83ec    	csel	w12, wzr, w12, hi
+10000637c: f944e02f    	ldr	x15, [x1, #0x9c0]
+100006380: d281a42d    	mov	x13, #0xd21             ; =3361
+100006384: f2a41a4d    	movk	x13, #0x20d2, lsl #16
+100006388: f2da41ad    	movk	x13, #0xd20d, lsl #32
+10000638c: f2e1a40d    	movk	x13, #0xd20, lsl #48
+100006390: 52804e0e    	mov	w14, #0x270             ; =624
+100006394: 910005f0    	add	x16, x15, #0x1
+100006398: d344fe11    	lsr	x17, x16, #4
+10000639c: 9bcd7e31    	umulh	x17, x17, x13
+1000063a0: d341fe31    	lsr	x17, x17, #1
+1000063a4: d37ef5e0    	lsl	x0, x15, #2
+1000063a8: 910635e3    	add	x3, x15, #0x18d
+1000063ac: 9b0ec22f    	msub	x15, x17, x14, x16
+1000063b0: b8606830    	ldr	w16, [x1, x0]
+1000063b4: 12010210    	and	w16, w16, #0x80000000
+1000063b8: b86f7831    	ldr	w17, [x1, x15, lsl #2]
+1000063bc: 121f7624    	and	w4, w17, #0x7ffffffe
+1000063c0: 2a100090    	orr	w16, w4, w16
+1000063c4: d344fc64    	lsr	x4, x3, #4
+1000063c8: 9bcd7c84    	umulh	x4, x4, x13
+1000063cc: d341fc84    	lsr	x4, x4, #1
+1000063d0: 9b0e8c83    	msub	x3, x4, x14, x3
+1000063d4: b8637823    	ldr	w3, [x1, x3, lsl #2]
+1000063d8: 4a500470    	eor	w16, w3, w16, lsr #1
+1000063dc: 13000231    	sbfx	w17, w17, #0, #1
+1000063e0: 0a0a0231    	and	w17, w17, w10
+1000063e4: 4a110210    	eor	w16, w16, w17
+1000063e8: b8206830    	str	w16, [x1, x0]
+1000063ec: 4a502e10    	eor	w16, w16, w16, lsr #11
+1000063f0: 0a101d31    	and	w17, w9, w16, lsl #7
+1000063f4: 4a100230    	eor	w16, w17, w16
+1000063f8: 0a103d11    	and	w17, w8, w16, lsl #15
+1000063fc: 4a100230    	eor	w16, w17, w16
+100006400: 4a504a10    	eor	w16, w16, w16, lsr #18
+100006404: 0a0c0210    	and	w16, w16, w12
+100006408: 6b0b021f    	cmp	w16, w11
+10000640c: 54fffc42    	b.hs	0x100006394 <int std::__1::uniform_int_distribution<int>::operator()<std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>>(std::__1::mersenne_twister_engine<unsigned int, 32ul, 624ul, 397ul, 31ul, 2567483615u, 11ul, 4294967295u, 7ul, 2636928640u, 15ul, 4022730752u, 18ul, 1812433253u>&, std::__1::uniform_int_distribution<int>::param_type const&)+0x84>
+100006410: f904e02f    	str	x15, [x1, #0x9c0]
+100006414: b9400048    	ldr	w8, [x2]
+100006418: 0b100100    	add	w0, w8, w16
+10000641c: d65f03c0    	ret
+100006420: f944e02b    	ldr	x11, [x1, #0x9c0]
+100006424: 9100056c    	add	x12, x11, #0x1
+100006428: d344fd8d    	lsr	x13, x12, #4
+10000642c: d281a42e    	mov	x14, #0xd21             ; =3361
+100006430: f2a41a4e    	movk	x14, #0x20d2, lsl #16
+100006434: f2da41ae    	movk	x14, #0xd20d, lsl #32
+100006438: f2e1a40e    	movk	x14, #0xd20, lsl #48
+10000643c: 9bce7dad    	umulh	x13, x13, x14
+100006440: d341fdad    	lsr	x13, x13, #1
+100006444: 52804e0f    	mov	w15, #0x270             ; =624
+100006448: 9b0fb1ac    	msub	x12, x13, x15, x12
+10000644c: d37ef56d    	lsl	x13, x11, #2
+100006450: b86d6830    	ldr	w16, [x1, x13]
+100006454: 12010210    	and	w16, w16, #0x80000000
+100006458: b86c7831    	ldr	w17, [x1, x12, lsl #2]
+10000645c: 121f7620    	and	w0, w17, #0x7ffffffe
+100006460: 2a100010    	orr	w16, w0, w16
+100006464: 9106356b    	add	x11, x11, #0x18d
+100006468: d344fd60    	lsr	x0, x11, #4
+10000646c: 9bce7c0e    	umulh	x14, x0, x14
+100006470: d341fdce    	lsr	x14, x14, #1
+100006474: 9b0fadcb    	msub	x11, x14, x15, x11
+100006478: b86b782b    	ldr	w11, [x1, x11, lsl #2]
+10000647c: 4a50056b    	eor	w11, w11, w16, lsr #1
+100006480: 1300022e    	sbfx	w14, w17, #0, #1
+100006484: 0a0a01ca    	and	w10, w14, w10
+100006488: 4a0a016a    	eor	w10, w11, w10
+10000648c: b82d682a    	str	w10, [x1, x13]
+100006490: 4a4a2d4a    	eor	w10, w10, w10, lsr #11
+100006494: f904e02c    	str	x12, [x1, #0x9c0]
+100006498: 0a0a1d29    	and	w9, w9, w10, lsl #7
+10000649c: 4a0a0129    	eor	w9, w9, w10
+1000064a0: 0a093d08    	and	w8, w8, w9, lsl #15
+1000064a4: 4a090108    	eor	w8, w8, w9
+1000064a8: 4a484900    	eor	w0, w8, w8, lsr #18
+1000064ac: d65f03c0    	ret
+
+00000001000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>:
+1000064b0: d101c3ff    	sub	sp, sp, #0x70
+1000064b4: a90267fa    	stp	x26, x25, [sp, #0x20]
+1000064b8: a9035ff8    	stp	x24, x23, [sp, #0x30]
+1000064bc: a90457f6    	stp	x22, x21, [sp, #0x40]
+1000064c0: a9054ff4    	stp	x20, x19, [sp, #0x50]
+1000064c4: a9067bfd    	stp	x29, x30, [sp, #0x60]
+1000064c8: 910183fd    	add	x29, sp, #0x60
+1000064cc: aa0203f5    	mov	x21, x2
+1000064d0: aa0103f4    	mov	x20, x1
+1000064d4: aa0003f3    	mov	x19, x0
+1000064d8: 910023e0    	add	x0, sp, #0x8
+1000064dc: aa1303e1    	mov	x1, x19
+1000064e0: 940004ed    	bl	0x100007894 <_memset+0x100007894>
+1000064e4: 394023e8    	ldrb	w8, [sp, #0x8]
+1000064e8: 34000548    	cbz	w8, 0x100006590 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0xe0>
+1000064ec: f9400268    	ldr	x8, [x19]
+1000064f0: f85e8108    	ldur	x8, [x8, #-0x18]
+1000064f4: 8b080276    	add	x22, x19, x8
+1000064f8: f94016d7    	ldr	x23, [x22, #0x28]
+1000064fc: b9400ad9    	ldr	w25, [x22, #0x8]
+100006500: b94092d8    	ldr	w24, [x22, #0x90]
+100006504: 3100071f    	cmn	w24, #0x1
+100006508: 54000201    	b.ne	0x100006548 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0x98>
+10000650c: 910063e8    	add	x8, sp, #0x18
+100006510: aa1603e0    	mov	x0, x22
+100006514: 940004d1    	bl	0x100007858 <_memset+0x100007858>
+100006518: d0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+10000651c: f9404821    	ldr	x1, [x1, #0x90]
+100006520: 910063e0    	add	x0, sp, #0x18
+100006524: 940004ca    	bl	0x10000784c <_memset+0x10000784c>
+100006528: f9400008    	ldr	x8, [x0]
+10000652c: f9401d08    	ldr	x8, [x8, #0x38]
+100006530: 52800401    	mov	w1, #0x20               ; =32
+100006534: d63f0100    	blr	x8
+100006538: aa0003f8    	mov	x24, x0
+10000653c: 910063e0    	add	x0, sp, #0x18
+100006540: 940004ea    	bl	0x1000078e8 <_memset+0x1000078e8>
+100006544: b90092d8    	str	w24, [x22, #0x90]
+100006548: 52801608    	mov	w8, #0xb0               ; =176
+10000654c: 0a080328    	and	w8, w25, w8
+100006550: 8b150283    	add	x3, x20, x21
+100006554: 7100811f    	cmp	w8, #0x20
+100006558: 9a940062    	csel	x2, x3, x20, eq
+10000655c: 13001f05    	sxtb	w5, w24
+100006560: aa1703e0    	mov	x0, x23
+100006564: aa1403e1    	mov	x1, x20
+100006568: aa1603e4    	mov	x4, x22
+10000656c: 9400002a    	bl	0x100006614 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)>
+100006570: b5000100    	cbnz	x0, 0x100006590 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0xe0>
+100006574: f9400268    	ldr	x8, [x19]
+100006578: f85e8108    	ldur	x8, [x8, #-0x18]
+10000657c: 8b080260    	add	x0, x19, x8
+100006580: b9402008    	ldr	w8, [x0, #0x20]
+100006584: 528000a9    	mov	w9, #0x5                ; =5
+100006588: 2a090101    	orr	w1, w8, w9
+10000658c: 940004dd    	bl	0x100007900 <_memset+0x100007900>
+100006590: 910023e0    	add	x0, sp, #0x8
+100006594: 940004c3    	bl	0x1000078a0 <_memset+0x1000078a0>
+100006598: aa1303e0    	mov	x0, x19
+10000659c: a9467bfd    	ldp	x29, x30, [sp, #0x60]
+1000065a0: a9454ff4    	ldp	x20, x19, [sp, #0x50]
+1000065a4: a94457f6    	ldp	x22, x21, [sp, #0x40]
+1000065a8: a9435ff8    	ldp	x24, x23, [sp, #0x30]
+1000065ac: a94267fa    	ldp	x26, x25, [sp, #0x20]
+1000065b0: 9101c3ff    	add	sp, sp, #0x70
+1000065b4: d65f03c0    	ret
+1000065b8: 14000005    	b	0x1000065cc <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0x11c>
+1000065bc: aa0003f4    	mov	x20, x0
+1000065c0: 910063e0    	add	x0, sp, #0x18
+1000065c4: 940004c9    	bl	0x1000078e8 <_memset+0x1000078e8>
+1000065c8: 14000002    	b	0x1000065d0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0x120>
+1000065cc: aa0003f4    	mov	x20, x0
+1000065d0: 910023e0    	add	x0, sp, #0x8
+1000065d4: 940004b3    	bl	0x1000078a0 <_memset+0x1000078a0>
+1000065d8: 14000002    	b	0x1000065e0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0x130>
+1000065dc: aa0003f4    	mov	x20, x0
+1000065e0: aa1403e0    	mov	x0, x20
+1000065e4: 940004d6    	bl	0x10000793c <_memset+0x10000793c>
+1000065e8: f9400268    	ldr	x8, [x19]
+1000065ec: f85e8108    	ldur	x8, [x8, #-0x18]
+1000065f0: 8b080260    	add	x0, x19, x8
+1000065f4: 940004c0    	bl	0x1000078f4 <_memset+0x1000078f4>
+1000065f8: 940004d4    	bl	0x100007948 <_memset+0x100007948>
+1000065fc: 17ffffe7    	b	0x100006598 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0xe8>
+100006600: aa0003f3    	mov	x19, x0
+100006604: 940004d1    	bl	0x100007948 <_memset+0x100007948>
+100006608: aa1303e0    	mov	x0, x19
+10000660c: 9400048d    	bl	0x100007840 <_memset+0x100007840>
+100006610: 97fffe07    	bl	0x100005e2c <___clang_call_terminate>
+
+0000000100006614 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)>:
+100006614: d101c3ff    	sub	sp, sp, #0x70
+100006618: a90267fa    	stp	x26, x25, [sp, #0x20]
+10000661c: a9035ff8    	stp	x24, x23, [sp, #0x30]
+100006620: a90457f6    	stp	x22, x21, [sp, #0x40]
+100006624: a9054ff4    	stp	x20, x19, [sp, #0x50]
+100006628: a9067bfd    	stp	x29, x30, [sp, #0x60]
+10000662c: 910183fd    	add	x29, sp, #0x60
+100006630: aa0003f3    	mov	x19, x0
+100006634: b4000a00    	cbz	x0, 0x100006774 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x160>
+100006638: aa0503f8    	mov	x24, x5
+10000663c: aa0403f4    	mov	x20, x4
+100006640: aa0303f6    	mov	x22, x3
+100006644: aa0203f5    	mov	x21, x2
+100006648: f9400c88    	ldr	x8, [x4, #0x18]
+10000664c: cb010069    	sub	x9, x3, x1
+100006650: eb090108    	subs	x8, x8, x9
+100006654: 9a9fc117    	csel	x23, x8, xzr, gt
+100006658: cb010059    	sub	x25, x2, x1
+10000665c: f100073f    	cmp	x25, #0x1
+100006660: 5400010b    	b.lt	0x100006680 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x6c>
+100006664: f9400268    	ldr	x8, [x19]
+100006668: f9403108    	ldr	x8, [x8, #0x60]
+10000666c: aa1303e0    	mov	x0, x19
+100006670: aa1903e2    	mov	x2, x25
+100006674: d63f0100    	blr	x8
+100006678: eb19001f    	cmp	x0, x25
+10000667c: 540007a1    	b.ne	0x100006770 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x15c>
+100006680: f10006ff    	cmp	x23, #0x1
+100006684: 540005cb    	b.lt	0x10000673c <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x128>
+100006688: b27defe8    	mov	x8, #0x7ffffffffffffff8 ; =9223372036854775800
+10000668c: eb0802ff    	cmp	x23, x8
+100006690: 54000822    	b.hs	0x100006794 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x180>
+100006694: f1005eff    	cmp	x23, #0x17
+100006698: 54000082    	b.hs	0x1000066a8 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x94>
+10000669c: 39007ff7    	strb	w23, [sp, #0x1f]
+1000066a0: 910023f9    	add	x25, sp, #0x8
+1000066a4: 1400000d    	b	0x1000066d8 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0xc4>
+1000066a8: 927df2e8    	and	x8, x23, #0xfffffffffffffff8
+1000066ac: 91002108    	add	x8, x8, #0x8
+1000066b0: b2400ae9    	orr	x9, x23, #0x7
+1000066b4: f1005d3f    	cmp	x9, #0x17
+1000066b8: 9a890108    	csel	x8, x8, x9, eq
+1000066bc: 9100051a    	add	x26, x8, #0x1
+1000066c0: aa1a03e0    	mov	x0, x26
+1000066c4: 94000498    	bl	0x100007924 <_memset+0x100007924>
+1000066c8: aa0003f9    	mov	x25, x0
+1000066cc: b2410348    	orr	x8, x26, #0x8000000000000000
+1000066d0: a90123f7    	stp	x23, x8, [sp, #0x10]
+1000066d4: f90007e0    	str	x0, [sp, #0x8]
+1000066d8: aa1903e0    	mov	x0, x25
+1000066dc: aa1803e1    	mov	x1, x24
+1000066e0: aa1703e2    	mov	x2, x23
+1000066e4: 940004a8    	bl	0x100007984 <_memset+0x100007984>
+1000066e8: 38376b3f    	strb	wzr, [x25, x23]
+1000066ec: 39c07fe8    	ldrsb	w8, [sp, #0x1f]
+1000066f0: f94007e9    	ldr	x9, [sp, #0x8]
+1000066f4: 7100011f    	cmp	w8, #0x0
+1000066f8: 910023e8    	add	x8, sp, #0x8
+1000066fc: 9a88b121    	csel	x1, x9, x8, lt
+100006700: f9400268    	ldr	x8, [x19]
+100006704: f9403108    	ldr	x8, [x8, #0x60]
+100006708: aa1303e0    	mov	x0, x19
+10000670c: aa1703e2    	mov	x2, x23
+100006710: d63f0100    	blr	x8
+100006714: aa0003f8    	mov	x24, x0
+100006718: 39c07fe8    	ldrsb	w8, [sp, #0x1f]
+10000671c: 37f80088    	tbnz	w8, #0x1f, 0x10000672c <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x118>
+100006720: eb17031f    	cmp	x24, x23
+100006724: 54000261    	b.ne	0x100006770 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x15c>
+100006728: 14000005    	b	0x10000673c <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x128>
+10000672c: f94007e0    	ldr	x0, [sp, #0x8]
+100006730: 9400047a    	bl	0x100007918 <_memset+0x100007918>
+100006734: eb17031f    	cmp	x24, x23
+100006738: 540001c1    	b.ne	0x100006770 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x15c>
+10000673c: cb1502d6    	sub	x22, x22, x21
+100006740: f10006df    	cmp	x22, #0x1
+100006744: 5400012b    	b.lt	0x100006768 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x154>
+100006748: f9400268    	ldr	x8, [x19]
+10000674c: f9403108    	ldr	x8, [x8, #0x60]
+100006750: aa1303e0    	mov	x0, x19
+100006754: aa1503e1    	mov	x1, x21
+100006758: aa1603e2    	mov	x2, x22
+10000675c: d63f0100    	blr	x8
+100006760: eb16001f    	cmp	x0, x22
+100006764: 54000061    	b.ne	0x100006770 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x15c>
+100006768: f9000e9f    	str	xzr, [x20, #0x18]
+10000676c: 14000002    	b	0x100006774 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x160>
+100006770: d2800013    	mov	x19, #0x0               ; =0
+100006774: aa1303e0    	mov	x0, x19
+100006778: a9467bfd    	ldp	x29, x30, [sp, #0x60]
+10000677c: a9454ff4    	ldp	x20, x19, [sp, #0x50]
+100006780: a94457f6    	ldp	x22, x21, [sp, #0x40]
+100006784: a9435ff8    	ldp	x24, x23, [sp, #0x30]
+100006788: a94267fa    	ldp	x26, x25, [sp, #0x20]
+10000678c: 9101c3ff    	add	sp, sp, #0x70
+100006790: d65f03c0    	ret
+100006794: 910023e0    	add	x0, sp, #0x8
+100006798: 94000008    	bl	0x1000067b8 <std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::__throw_length_error[abi:ne180100]() const>
+10000679c: aa0003f3    	mov	x19, x0
+1000067a0: 39c07fe8    	ldrsb	w8, [sp, #0x1f]
+1000067a4: 36f80068    	tbz	w8, #0x1f, 0x1000067b0 <std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x19c>
+1000067a8: f94007e0    	ldr	x0, [sp, #0x8]
+1000067ac: 9400045b    	bl	0x100007918 <_memset+0x100007918>
+1000067b0: aa1303e0    	mov	x0, x19
+1000067b4: 94000423    	bl	0x100007840 <_memset+0x100007840>
+
+00000001000067b8 <std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::__throw_length_error[abi:ne180100]() const>:
+1000067b8: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+1000067bc: 910003fd    	mov	x29, sp
+1000067c0: b0000000    	adrp	x0, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000067c4: 91387400    	add	x0, x0, #0xe1d
+1000067c8: 94000001    	bl	0x1000067cc <std::__1::__throw_length_error[abi:ne180100](char const*)>
+
+00000001000067cc <std::__1::__throw_length_error[abi:ne180100](char const*)>:
+1000067cc: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+1000067d0: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1000067d4: 910043fd    	add	x29, sp, #0x10
+1000067d8: aa0003f4    	mov	x20, x0
+1000067dc: 52800200    	mov	w0, #0x10               ; =16
+1000067e0: 94000454    	bl	0x100007930 <_memset+0x100007930>
+1000067e4: aa0003f3    	mov	x19, x0
+1000067e8: aa1403e1    	mov	x1, x20
+1000067ec: 9400000c    	bl	0x10000681c <std::length_error::length_error[abi:ne180100](char const*)>
+1000067f0: d0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+1000067f4: f9406421    	ldr	x1, [x1, #0xc8]
+1000067f8: d0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+1000067fc: f9401042    	ldr	x2, [x2, #0x20]
+100006800: aa1303e0    	mov	x0, x19
+100006804: 9400045a    	bl	0x10000796c <_memset+0x10000796c>
+100006808: aa0003f4    	mov	x20, x0
+10000680c: aa1303e0    	mov	x0, x19
+100006810: 94000451    	bl	0x100007954 <_memset+0x100007954>
+100006814: aa1403e0    	mov	x0, x20
+100006818: 9400040a    	bl	0x100007840 <_memset+0x100007840>
+
+000000010000681c <std::length_error::length_error[abi:ne180100](char const*)>:
+10000681c: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100006820: 910003fd    	mov	x29, sp
+100006824: 94000410    	bl	0x100007864 <_memset+0x100007864>
+100006828: d0000008    	adrp	x8, 0x100008000 <_memset+0x100008000>
+10000682c: f9407908    	ldr	x8, [x8, #0xf0]
+100006830: 91004108    	add	x8, x8, #0x10
+100006834: f9000008    	str	x8, [x0]
+100006838: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+10000683c: d65f03c0    	ret
+
+0000000100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>:
+100006840: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100006844: 910003fd    	mov	x29, sp
+100006848: 52800100    	mov	w0, #0x8                ; =8
+10000684c: 94000439    	bl	0x100007930 <_memset+0x100007930>
+100006850: 94000408    	bl	0x100007870 <_memset+0x100007870>
+100006854: d0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+100006858: f9407421    	ldr	x1, [x1, #0xe8]
+10000685c: d0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+100006860: f9402442    	ldr	x2, [x2, #0x48]
+100006864: 94000442    	bl	0x10000796c <_memset+0x10000796c>
+
+0000000100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>:
+100006868: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+10000686c: 910003fd    	mov	x29, sp
+100006870: b0000000    	adrp	x0, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100006874: 9136f000    	add	x0, x0, #0xdbc
+100006878: 97ffffd5    	bl	0x1000067cc <std::__1::__throw_length_error[abi:ne180100](char const*)>
+
+000000010000687c <RowStore::insert(Employee const&)>:
+10000687c: a9bc5ff8    	stp	x24, x23, [sp, #-0x40]!
+100006880: a90157f6    	stp	x22, x21, [sp, #0x10]
+100006884: a9024ff4    	stp	x20, x19, [sp, #0x20]
+100006888: a9037bfd    	stp	x29, x30, [sp, #0x30]
+10000688c: 9100c3fd    	add	x29, sp, #0x30
+100006890: aa0103f5    	mov	x21, x1
+100006894: aa0003f3    	mov	x19, x0
+100006898: a940a014    	ldp	x20, x8, [x0, #0x8]
+10000689c: eb08029f    	cmp	x20, x8
+1000068a0: 54000142    	b.hs	0x1000068c8 <RowStore::insert(Employee const&)+0x4c>
+1000068a4: 3dc002a0    	ldr	q0, [x21]
+1000068a8: 3d800280    	str	q0, [x20]
+1000068ac: 91004295    	add	x21, x20, #0x10
+1000068b0: f9000675    	str	x21, [x19, #0x8]
+1000068b4: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+1000068b8: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+1000068bc: a94157f6    	ldp	x22, x21, [sp, #0x10]
+1000068c0: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+1000068c4: d65f03c0    	ret
+1000068c8: f9400276    	ldr	x22, [x19]
+1000068cc: cb160289    	sub	x9, x20, x22
+1000068d0: 9344fd37    	asr	x23, x9, #4
+1000068d4: 910006e9    	add	x9, x23, #0x1
+1000068d8: d37cfd2a    	lsr	x10, x9, #60
+1000068dc: b500054a    	cbnz	x10, 0x100006984 <RowStore::insert(Employee const&)+0x108>
+1000068e0: b27cebea    	mov	x10, #0x7ffffffffffffff0 ; =9223372036854775792
+1000068e4: cb160108    	sub	x8, x8, x22
+1000068e8: 9343fd0b    	asr	x11, x8, #3
+1000068ec: eb09017f    	cmp	x11, x9
+1000068f0: 9a898169    	csel	x9, x11, x9, hi
+1000068f4: eb0a011f    	cmp	x8, x10
+1000068f8: 92fe0008    	mov	x8, #0xfffffffffffffff  ; =1152921504606846975
+1000068fc: 9a883138    	csel	x24, x9, x8, lo
+100006900: b40000d8    	cbz	x24, 0x100006918 <RowStore::insert(Employee const&)+0x9c>
+100006904: d37cff08    	lsr	x8, x24, #60
+100006908: b5000428    	cbnz	x8, 0x10000698c <RowStore::insert(Employee const&)+0x110>
+10000690c: d37cef00    	lsl	x0, x24, #4
+100006910: 94000405    	bl	0x100007924 <_memset+0x100007924>
+100006914: 14000002    	b	0x10000691c <RowStore::insert(Employee const&)+0xa0>
+100006918: d2800000    	mov	x0, #0x0                ; =0
+10000691c: 8b171009    	add	x9, x0, x23, lsl #4
+100006920: 8b181008    	add	x8, x0, x24, lsl #4
+100006924: 3dc002a0    	ldr	q0, [x21]
+100006928: 3d800120    	str	q0, [x9]
+10000692c: 91004135    	add	x21, x9, #0x10
+100006930: eb16029f    	cmp	x20, x22
+100006934: 54000120    	b.eq	0x100006958 <RowStore::insert(Employee const&)+0xdc>
+100006938: 3cdf0280    	ldur	q0, [x20, #-0x10]
+10000693c: d100428a    	sub	x10, x20, #0x10
+100006940: 3c9f0120    	stur	q0, [x9, #-0x10]
+100006944: d1004129    	sub	x9, x9, #0x10
+100006948: aa0a03f4    	mov	x20, x10
+10000694c: eb16015f    	cmp	x10, x22
+100006950: 54ffff41    	b.ne	0x100006938 <RowStore::insert(Employee const&)+0xbc>
+100006954: f9400274    	ldr	x20, [x19]
+100006958: a9005669    	stp	x9, x21, [x19]
+10000695c: f9000a68    	str	x8, [x19, #0x10]
+100006960: b4fffa94    	cbz	x20, 0x1000068b0 <RowStore::insert(Employee const&)+0x34>
+100006964: aa1403e0    	mov	x0, x20
+100006968: 940003ec    	bl	0x100007918 <_memset+0x100007918>
+10000696c: f9000675    	str	x21, [x19, #0x8]
+100006970: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+100006974: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+100006978: a94157f6    	ldp	x22, x21, [sp, #0x10]
+10000697c: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+100006980: d65f03c0    	ret
+100006984: aa1303e0    	mov	x0, x19
+100006988: 97ffffb8    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+10000698c: 97ffffad    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+
+0000000100006990 <RowStore::get(unsigned long) const>:
+100006990: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100006994: 910003fd    	mov	x29, sp
+100006998: a9402408    	ldp	x8, x9, [x0]
+10000699c: cb080129    	sub	x9, x9, x8
+1000069a0: eb89103f    	cmp	x1, x9, asr #4
+1000069a4: 540000a2    	b.hs	0x1000069b8 <RowStore::get(unsigned long) const+0x28>
+1000069a8: 8b011108    	add	x8, x8, x1, lsl #4
+1000069ac: a9400500    	ldp	x0, x1, [x8]
+1000069b0: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+1000069b4: d65f03c0    	ret
+1000069b8: 97fffce5    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+
+00000001000069bc <RowStore::size() const>:
+1000069bc: a9402009    	ldp	x9, x8, [x0]
+1000069c0: cb090108    	sub	x8, x8, x9
+1000069c4: 9344fd00    	asr	x0, x8, #4
+1000069c8: d65f03c0    	ret
+
+00000001000069cc <ColumnStore::insert(Employee const&)>:
+1000069cc: a9bb67fa    	stp	x26, x25, [sp, #-0x50]!
+1000069d0: a9015ff8    	stp	x24, x23, [sp, #0x10]
+1000069d4: a90257f6    	stp	x22, x21, [sp, #0x20]
+1000069d8: a9034ff4    	stp	x20, x19, [sp, #0x30]
+1000069dc: a9047bfd    	stp	x29, x30, [sp, #0x40]
+1000069e0: 910103fd    	add	x29, sp, #0x40
+1000069e4: aa0103f5    	mov	x21, x1
+1000069e8: aa0003f3    	mov	x19, x0
+1000069ec: a9406416    	ldp	x22, x25, [x0]
+1000069f0: aa1903f7    	mov	x23, x25
+1000069f4: cb16033a    	sub	x26, x25, x22
+1000069f8: 9342ff54    	asr	x20, x26, #2
+1000069fc: f9400808    	ldr	x8, [x0, #0x10]
+100006a00: eb08033f    	cmp	x25, x8
+100006a04: 540000a2    	b.hs	0x100006a18 <ColumnStore::insert(Employee const&)+0x4c>
+100006a08: b94002a8    	ldr	w8, [x21]
+100006a0c: b80046e8    	str	w8, [x23], #0x4
+100006a10: aa1703f8    	mov	x24, x23
+100006a14: 14000040    	b	0x100006b14 <ColumnStore::insert(Employee const&)+0x148>
+100006a18: 91000689    	add	x9, x20, #0x1
+100006a1c: d37efd2a    	lsr	x10, x9, #62
+100006a20: aa1303e0    	mov	x0, x19
+100006a24: b5001aea    	cbnz	x10, 0x100006d80 <ColumnStore::insert(Employee const&)+0x3b4>
+100006a28: b27ef3ea    	mov	x10, #0x7ffffffffffffffc ; =9223372036854775804
+100006a2c: cb160108    	sub	x8, x8, x22
+100006a30: 9341fd0b    	asr	x11, x8, #1
+100006a34: eb09017f    	cmp	x11, x9
+100006a38: 9a898169    	csel	x9, x11, x9, hi
+100006a3c: eb0a011f    	cmp	x8, x10
+100006a40: 92f80008    	mov	x8, #0x3fffffffffffffff ; =4611686018427387903
+100006a44: 9a883138    	csel	x24, x9, x8, lo
+100006a48: b40000d8    	cbz	x24, 0x100006a60 <ColumnStore::insert(Employee const&)+0x94>
+100006a4c: d37eff08    	lsr	x8, x24, #62
+100006a50: b50019c8    	cbnz	x8, 0x100006d88 <ColumnStore::insert(Employee const&)+0x3bc>
+100006a54: d37ef700    	lsl	x0, x24, #2
+100006a58: 940003b3    	bl	0x100007924 <_memset+0x100007924>
+100006a5c: 14000002    	b	0x100006a64 <ColumnStore::insert(Employee const&)+0x98>
+100006a60: d2800000    	mov	x0, #0x0                ; =0
+100006a64: 8b140809    	add	x9, x0, x20, lsl #2
+100006a68: 8b180808    	add	x8, x0, x24, lsl #2
+100006a6c: b94002aa    	ldr	w10, [x21]
+100006a70: aa0903f8    	mov	x24, x9
+100006a74: b800470a    	str	w10, [x24], #0x4
+100006a78: eb16032a    	subs	x10, x25, x22
+100006a7c: 54000420    	b.eq	0x100006b00 <ColumnStore::insert(Employee const&)+0x134>
+100006a80: d100114a    	sub	x10, x10, #0x4
+100006a84: f100f15f    	cmp	x10, #0x3c
+100006a88: 54000343    	b.lo	0x100006af0 <ColumnStore::insert(Employee const&)+0x124>
+100006a8c: 927ef74b    	and	x11, x26, #0xfffffffffffffffc
+100006a90: cb00032c    	sub	x12, x25, x0
+100006a94: cb0b018b    	sub	x11, x12, x11
+100006a98: f101017f    	cmp	x11, #0x40
+100006a9c: 540002a3    	b.lo	0x100006af0 <ColumnStore::insert(Employee const&)+0x124>
+100006aa0: d342fd4a    	lsr	x10, x10, #2
+100006aa4: 9100054a    	add	x10, x10, #0x1
+100006aa8: 927ce94b    	and	x11, x10, #0x7ffffffffffffff0
+100006aac: d37ef56c    	lsl	x12, x11, #2
+100006ab0: cb0c0337    	sub	x23, x25, x12
+100006ab4: cb0c0129    	sub	x9, x9, x12
+100006ab8: d100832c    	sub	x12, x25, #0x20
+100006abc: 8b14080d    	add	x13, x0, x20, lsl #2
+100006ac0: d10081ad    	sub	x13, x13, #0x20
+100006ac4: aa0b03ee    	mov	x14, x11
+100006ac8: ad400181    	ldp	q1, q0, [x12]
+100006acc: ad7f0983    	ldp	q3, q2, [x12, #-0x20]
+100006ad0: ad0001a1    	stp	q1, q0, [x13]
+100006ad4: ad3f09a3    	stp	q3, q2, [x13, #-0x20]
+100006ad8: d101018c    	sub	x12, x12, #0x40
+100006adc: d10101ad    	sub	x13, x13, #0x40
+100006ae0: d10041ce    	sub	x14, x14, #0x10
+100006ae4: b5ffff2e    	cbnz	x14, 0x100006ac8 <ColumnStore::insert(Employee const&)+0xfc>
+100006ae8: eb0b015f    	cmp	x10, x11
+100006aec: 540000a0    	b.eq	0x100006b00 <ColumnStore::insert(Employee const&)+0x134>
+100006af0: b85fceea    	ldr	w10, [x23, #-0x4]!
+100006af4: b81fcd2a    	str	w10, [x9, #-0x4]!
+100006af8: eb1602ff    	cmp	x23, x22
+100006afc: 54ffffa1    	b.ne	0x100006af0 <ColumnStore::insert(Employee const&)+0x124>
+100006b00: a9006269    	stp	x9, x24, [x19]
+100006b04: f9000a68    	str	x8, [x19, #0x10]
+100006b08: b4000076    	cbz	x22, 0x100006b14 <ColumnStore::insert(Employee const&)+0x148>
+100006b0c: aa1603e0    	mov	x0, x22
+100006b10: 94000382    	bl	0x100007918 <_memset+0x100007918>
+100006b14: f9000678    	str	x24, [x19, #0x8]
+100006b18: a9422277    	ldp	x23, x8, [x19, #0x20]
+100006b1c: eb0802ff    	cmp	x23, x8
+100006b20: 540000a2    	b.hs	0x100006b34 <ColumnStore::insert(Employee const&)+0x168>
+100006b24: b94006a8    	ldr	w8, [x21, #0x4]
+100006b28: b80046e8    	str	w8, [x23], #0x4
+100006b2c: aa1703f8    	mov	x24, x23
+100006b30: 14000043    	b	0x100006c3c <ColumnStore::insert(Employee const&)+0x270>
+100006b34: 91006260    	add	x0, x19, #0x18
+100006b38: f9400016    	ldr	x22, [x0]
+100006b3c: cb1602fa    	sub	x26, x23, x22
+100006b40: 9342ff59    	asr	x25, x26, #2
+100006b44: 91000729    	add	x9, x25, #0x1
+100006b48: d37efd2a    	lsr	x10, x9, #62
+100006b4c: b50011aa    	cbnz	x10, 0x100006d80 <ColumnStore::insert(Employee const&)+0x3b4>
+100006b50: b27ef3ea    	mov	x10, #0x7ffffffffffffffc ; =9223372036854775804
+100006b54: cb160108    	sub	x8, x8, x22
+100006b58: 9341fd0b    	asr	x11, x8, #1
+100006b5c: eb09017f    	cmp	x11, x9
+100006b60: 9a898169    	csel	x9, x11, x9, hi
+100006b64: eb0a011f    	cmp	x8, x10
+100006b68: 92f80008    	mov	x8, #0x3fffffffffffffff ; =4611686018427387903
+100006b6c: 9a883138    	csel	x24, x9, x8, lo
+100006b70: b40000d8    	cbz	x24, 0x100006b88 <ColumnStore::insert(Employee const&)+0x1bc>
+100006b74: d37eff08    	lsr	x8, x24, #62
+100006b78: b5001088    	cbnz	x8, 0x100006d88 <ColumnStore::insert(Employee const&)+0x3bc>
+100006b7c: d37ef700    	lsl	x0, x24, #2
+100006b80: 94000369    	bl	0x100007924 <_memset+0x100007924>
+100006b84: 14000002    	b	0x100006b8c <ColumnStore::insert(Employee const&)+0x1c0>
+100006b88: d2800000    	mov	x0, #0x0                ; =0
+100006b8c: 8b190809    	add	x9, x0, x25, lsl #2
+100006b90: 8b180808    	add	x8, x0, x24, lsl #2
+100006b94: b94006aa    	ldr	w10, [x21, #0x4]
+100006b98: aa0903f8    	mov	x24, x9
+100006b9c: b800470a    	str	w10, [x24], #0x4
+100006ba0: eb1602ea    	subs	x10, x23, x22
+100006ba4: 54000420    	b.eq	0x100006c28 <ColumnStore::insert(Employee const&)+0x25c>
+100006ba8: d100114a    	sub	x10, x10, #0x4
+100006bac: f100f15f    	cmp	x10, #0x3c
+100006bb0: 54000343    	b.lo	0x100006c18 <ColumnStore::insert(Employee const&)+0x24c>
+100006bb4: cb0002eb    	sub	x11, x23, x0
+100006bb8: cb1a016b    	sub	x11, x11, x26
+100006bbc: f101017f    	cmp	x11, #0x40
+100006bc0: 540002c3    	b.lo	0x100006c18 <ColumnStore::insert(Employee const&)+0x24c>
+100006bc4: d342fd4a    	lsr	x10, x10, #2
+100006bc8: 9100054a    	add	x10, x10, #0x1
+100006bcc: 927ce94b    	and	x11, x10, #0x7ffffffffffffff0
+100006bd0: d37ef56d    	lsl	x13, x11, #2
+100006bd4: cb0d02ec    	sub	x12, x23, x13
+100006bd8: cb0d0129    	sub	x9, x9, x13
+100006bdc: d10082ed    	sub	x13, x23, #0x20
+100006be0: 8b19080e    	add	x14, x0, x25, lsl #2
+100006be4: d10081ce    	sub	x14, x14, #0x20
+100006be8: aa0b03ef    	mov	x15, x11
+100006bec: ad4001a1    	ldp	q1, q0, [x13]
+100006bf0: ad7f09a3    	ldp	q3, q2, [x13, #-0x20]
+100006bf4: ad0001c1    	stp	q1, q0, [x14]
+100006bf8: ad3f09c3    	stp	q3, q2, [x14, #-0x20]
+100006bfc: d10101ad    	sub	x13, x13, #0x40
+100006c00: d10101ce    	sub	x14, x14, #0x40
+100006c04: d10041ef    	sub	x15, x15, #0x10
+100006c08: b5ffff2f    	cbnz	x15, 0x100006bec <ColumnStore::insert(Employee const&)+0x220>
+100006c0c: aa0c03f7    	mov	x23, x12
+100006c10: eb0b015f    	cmp	x10, x11
+100006c14: 540000a0    	b.eq	0x100006c28 <ColumnStore::insert(Employee const&)+0x25c>
+100006c18: b85fceea    	ldr	w10, [x23, #-0x4]!
+100006c1c: b81fcd2a    	str	w10, [x9, #-0x4]!
+100006c20: eb1602ff    	cmp	x23, x22
+100006c24: 54ffffa1    	b.ne	0x100006c18 <ColumnStore::insert(Employee const&)+0x24c>
+100006c28: a901e269    	stp	x9, x24, [x19, #0x18]
+100006c2c: f9001668    	str	x8, [x19, #0x28]
+100006c30: b4000076    	cbz	x22, 0x100006c3c <ColumnStore::insert(Employee const&)+0x270>
+100006c34: aa1603e0    	mov	x0, x22
+100006c38: 94000338    	bl	0x100007918 <_memset+0x100007918>
+100006c3c: f9001278    	str	x24, [x19, #0x20]
+100006c40: a943a277    	ldp	x23, x8, [x19, #0x38]
+100006c44: eb0802ff    	cmp	x23, x8
+100006c48: 540000a2    	b.hs	0x100006c5c <ColumnStore::insert(Employee const&)+0x290>
+100006c4c: fd4006a0    	ldr	d0, [x21, #0x8]
+100006c50: fc0086e0    	str	d0, [x23], #0x8
+100006c54: aa1703f4    	mov	x20, x23
+100006c58: 14000043    	b	0x100006d64 <ColumnStore::insert(Employee const&)+0x398>
+100006c5c: 9100c260    	add	x0, x19, #0x30
+100006c60: f9400016    	ldr	x22, [x0]
+100006c64: cb1602f9    	sub	x25, x23, x22
+100006c68: 9343ff38    	asr	x24, x25, #3
+100006c6c: 91000709    	add	x9, x24, #0x1
+100006c70: d37dfd2a    	lsr	x10, x9, #61
+100006c74: b50008ea    	cbnz	x10, 0x100006d90 <ColumnStore::insert(Employee const&)+0x3c4>
+100006c78: b27defea    	mov	x10, #0x7ffffffffffffff8 ; =9223372036854775800
+100006c7c: cb160108    	sub	x8, x8, x22
+100006c80: 9342fd0b    	asr	x11, x8, #2
+100006c84: eb09017f    	cmp	x11, x9
+100006c88: 9a898169    	csel	x9, x11, x9, hi
+100006c8c: eb0a011f    	cmp	x8, x10
+100006c90: 92fc0008    	mov	x8, #0x1fffffffffffffff ; =2305843009213693951
+100006c94: 9a88313a    	csel	x26, x9, x8, lo
+100006c98: b40000da    	cbz	x26, 0x100006cb0 <ColumnStore::insert(Employee const&)+0x2e4>
+100006c9c: d37dff48    	lsr	x8, x26, #61
+100006ca0: b5000748    	cbnz	x8, 0x100006d88 <ColumnStore::insert(Employee const&)+0x3bc>
+100006ca4: d37df340    	lsl	x0, x26, #3
+100006ca8: 9400031f    	bl	0x100007924 <_memset+0x100007924>
+100006cac: 14000002    	b	0x100006cb4 <ColumnStore::insert(Employee const&)+0x2e8>
+100006cb0: d2800000    	mov	x0, #0x0                ; =0
+100006cb4: 8b180c09    	add	x9, x0, x24, lsl #3
+100006cb8: 8b1a0c08    	add	x8, x0, x26, lsl #3
+100006cbc: fd4006a0    	ldr	d0, [x21, #0x8]
+100006cc0: aa0903f4    	mov	x20, x9
+100006cc4: fc008680    	str	d0, [x20], #0x8
+100006cc8: eb1602ea    	subs	x10, x23, x22
+100006ccc: 54000420    	b.eq	0x100006d50 <ColumnStore::insert(Employee const&)+0x384>
+100006cd0: d100214a    	sub	x10, x10, #0x8
+100006cd4: f101615f    	cmp	x10, #0x58
+100006cd8: 54000343    	b.lo	0x100006d40 <ColumnStore::insert(Employee const&)+0x374>
+100006cdc: cb0002eb    	sub	x11, x23, x0
+100006ce0: cb19016b    	sub	x11, x11, x25
+100006ce4: f101017f    	cmp	x11, #0x40
+100006ce8: 540002c3    	b.lo	0x100006d40 <ColumnStore::insert(Employee const&)+0x374>
+100006cec: d343fd4a    	lsr	x10, x10, #3
+100006cf0: 9100054a    	add	x10, x10, #0x1
+100006cf4: 927de94b    	and	x11, x10, #0x3ffffffffffffff8
+100006cf8: d37df16d    	lsl	x13, x11, #3
+100006cfc: cb0d02ec    	sub	x12, x23, x13
+100006d00: cb0d0129    	sub	x9, x9, x13
+100006d04: d10082ed    	sub	x13, x23, #0x20
+100006d08: 8b180c0e    	add	x14, x0, x24, lsl #3
+100006d0c: d10081ce    	sub	x14, x14, #0x20
+100006d10: aa0b03ef    	mov	x15, x11
+100006d14: ad4001a1    	ldp	q1, q0, [x13]
+100006d18: ad7f09a3    	ldp	q3, q2, [x13, #-0x20]
+100006d1c: ad0001c1    	stp	q1, q0, [x14]
+100006d20: ad3f09c3    	stp	q3, q2, [x14, #-0x20]
+100006d24: d10101ad    	sub	x13, x13, #0x40
+100006d28: d10101ce    	sub	x14, x14, #0x40
+100006d2c: d10021ef    	sub	x15, x15, #0x8
+100006d30: b5ffff2f    	cbnz	x15, 0x100006d14 <ColumnStore::insert(Employee const&)+0x348>
+100006d34: aa0c03f7    	mov	x23, x12
+100006d38: eb0b015f    	cmp	x10, x11
+100006d3c: 540000a0    	b.eq	0x100006d50 <ColumnStore::insert(Employee const&)+0x384>
+100006d40: fc5f8ee0    	ldr	d0, [x23, #-0x8]!
+100006d44: fc1f8d20    	str	d0, [x9, #-0x8]!
+100006d48: eb1602ff    	cmp	x23, x22
+100006d4c: 54ffffa1    	b.ne	0x100006d40 <ColumnStore::insert(Employee const&)+0x374>
+100006d50: a9035269    	stp	x9, x20, [x19, #0x30]
+100006d54: f9002268    	str	x8, [x19, #0x40]
+100006d58: b4000076    	cbz	x22, 0x100006d64 <ColumnStore::insert(Employee const&)+0x398>
+100006d5c: aa1603e0    	mov	x0, x22
+100006d60: 940002ee    	bl	0x100007918 <_memset+0x100007918>
+100006d64: f9001e74    	str	x20, [x19, #0x38]
+100006d68: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+100006d6c: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+100006d70: a94257f6    	ldp	x22, x21, [sp, #0x20]
+100006d74: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+100006d78: a8c567fa    	ldp	x26, x25, [sp], #0x50
+100006d7c: d65f03c0    	ret
+100006d80: 97fffeba    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+100006d84: 14000010    	b	0x100006dc4 <ColumnStore::insert(Employee const&)+0x3f8>
+100006d88: 97fffeae    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+100006d8c: 1400000e    	b	0x100006dc4 <ColumnStore::insert(Employee const&)+0x3f8>
+100006d90: 97fffeb6    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+100006d94: 1400000c    	b	0x100006dc4 <ColumnStore::insert(Employee const&)+0x3f8>
+100006d98: 940002e9    	bl	0x10000793c <_memset+0x10000793c>
+100006d9c: a9402269    	ldp	x9, x8, [x19]
+100006da0: cb090109    	sub	x9, x8, x9
+100006da4: eb890a9f    	cmp	x20, x9, asr #2
+100006da8: 54000062    	b.hs	0x100006db4 <ColumnStore::insert(Employee const&)+0x3e8>
+100006dac: d1001108    	sub	x8, x8, #0x4
+100006db0: f9000668    	str	x8, [x19, #0x8]
+100006db4: aa1303e0    	mov	x0, x19
+100006db8: aa1403e1    	mov	x1, x20
+100006dbc: 94000294    	bl	0x10000780c <ColumnStore::insert(Employee const&) (.cold.1)>
+100006dc0: 940002e8    	bl	0x100007960 <_memset+0x100007960>
+100006dc4: d4200020    	brk	#0x1
+100006dc8: aa0003f3    	mov	x19, x0
+100006dcc: 940002df    	bl	0x100007948 <_memset+0x100007948>
+100006dd0: aa1303e0    	mov	x0, x19
+100006dd4: 9400029b    	bl	0x100007840 <_memset+0x100007840>
+100006dd8: 97fffc15    	bl	0x100005e2c <___clang_call_terminate>
+
+0000000100006ddc <ColumnStore::get(unsigned long) const>:
+100006ddc: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100006de0: 910003fd    	mov	x29, sp
+100006de4: a9402009    	ldp	x9, x8, [x0]
+100006de8: cb090108    	sub	x8, x8, x9
+100006dec: eb88083f    	cmp	x1, x8, asr #2
+100006df0: 54000222    	b.hs	0x100006e34 <ColumnStore::get(unsigned long) const+0x58>
+100006df4: aa0003e8    	mov	x8, x0
+100006df8: a9c1ad0a    	ldp	x10, x11, [x8, #0x18]!
+100006dfc: cb0a016b    	sub	x11, x11, x10
+100006e00: eb8b083f    	cmp	x1, x11, asr #2
+100006e04: 540001a2    	b.hs	0x100006e38 <ColumnStore::get(unsigned long) const+0x5c>
+100006e08: a9c32c08    	ldp	x8, x11, [x0, #0x30]!
+100006e0c: cb08016b    	sub	x11, x11, x8
+100006e10: eb8b0c3f    	cmp	x1, x11, asr #3
+100006e14: 54000162    	b.hs	0x100006e40 <ColumnStore::get(unsigned long) const+0x64>
+100006e18: b8617929    	ldr	w9, [x9, x1, lsl #2]
+100006e1c: f8617908    	ldr	x8, [x8, x1, lsl #3]
+100006e20: b861794a    	ldr	w10, [x10, x1, lsl #2]
+100006e24: aa0a8120    	orr	x0, x9, x10, lsl #32
+100006e28: aa0803e1    	mov	x1, x8
+100006e2c: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+100006e30: d65f03c0    	ret
+100006e34: 97fffbc6    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+100006e38: aa0803e0    	mov	x0, x8
+100006e3c: 97fffbc4    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+100006e40: 97fffbc3    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+
+0000000100006e44 <ColumnStore::size() const>:
+100006e44: a9402009    	ldp	x9, x8, [x0]
+100006e48: cb090108    	sub	x8, x8, x9
+100006e4c: 9342fd00    	asr	x0, x8, #2
+100006e50: d65f03c0    	ret
+
+0000000100006e54 <ColumnStore::diagnostic() const>:
+100006e54: d10203ff    	sub	sp, sp, #0x80
+100006e58: a9026ffc    	stp	x28, x27, [sp, #0x20]
+100006e5c: a90367fa    	stp	x26, x25, [sp, #0x30]
+100006e60: a9045ff8    	stp	x24, x23, [sp, #0x40]
+100006e64: a90557f6    	stp	x22, x21, [sp, #0x50]
+100006e68: a9064ff4    	stp	x20, x19, [sp, #0x60]
+100006e6c: a9077bfd    	stp	x29, x30, [sp, #0x70]
+100006e70: 9101c3fd    	add	x29, sp, #0x70
+100006e74: a9402009    	ldp	x9, x8, [x0]
+100006e78: eb09011f    	cmp	x8, x9
+100006e7c: 540010a0    	b.eq	0x100007090 <ColumnStore::diagnostic() const+0x23c>
+100006e80: aa0003f3    	mov	x19, x0
+100006e84: d2800018    	mov	x24, #0x0               ; =0
+100006e88: d280001b    	mov	x27, #0x0               ; =0
+100006e8c: d2800016    	mov	x22, #0x0               ; =0
+100006e90: 91006009    	add	x9, x0, #0x18
+100006e94: 9100c008    	add	x8, x0, #0x30
+100006e98: a900a7e8    	stp	x8, x9, [sp, #0x8]
+100006e9c: d0000017    	adrp	x23, 0x100008000 <_memset+0x100008000>
+100006ea0: f94046f7    	ldr	x23, [x23, #0x88]
+100006ea4: b0000019    	adrp	x25, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100006ea8: 9138df39    	add	x25, x25, #0xe37
+100006eac: d000001a    	adrp	x26, 0x100008000 <_memset+0x100008000>
+100006eb0: f9404b5a    	ldr	x26, [x26, #0x90]
+100006eb4: b000001c    	adrp	x28, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100006eb8: 9139579c    	add	x28, x28, #0xe55
+100006ebc: aa1703e0    	mov	x0, x23
+100006ec0: b0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100006ec4: 9138a821    	add	x1, x1, #0xe2a
+100006ec8: 52800182    	mov	w2, #0xc                ; =12
+100006ecc: 97fffd79    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100006ed0: aa1603e1    	mov	x1, x22
+100006ed4: 9400027c    	bl	0x1000078c4 <_memset+0x1000078c4>
+100006ed8: aa1903e1    	mov	x1, x25
+100006edc: 528001e2    	mov	w2, #0xf                ; =15
+100006ee0: 97fffd74    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100006ee4: a9402668    	ldp	x8, x9, [x19]
+100006ee8: cb080129    	sub	x9, x9, x8
+100006eec: eb890adf    	cmp	x22, x9, asr #2
+100006ef0: 54000e02    	b.hs	0x1000070b0 <ColumnStore::diagnostic() const+0x25c>
+100006ef4: 8b1b0101    	add	x1, x8, x27
+100006ef8: 9400026d    	bl	0x1000078ac <_memset+0x1000078ac>
+100006efc: aa0003f4    	mov	x20, x0
+100006f00: f9400008    	ldr	x8, [x0]
+100006f04: f85e8108    	ldur	x8, [x8, #-0x18]
+100006f08: 8b080000    	add	x0, x0, x8
+100006f0c: 910063e8    	add	x8, sp, #0x18
+100006f10: 94000252    	bl	0x100007858 <_memset+0x100007858>
+100006f14: 910063e0    	add	x0, sp, #0x18
+100006f18: aa1a03e1    	mov	x1, x26
+100006f1c: 9400024c    	bl	0x10000784c <_memset+0x10000784c>
+100006f20: f9400008    	ldr	x8, [x0]
+100006f24: f9401d08    	ldr	x8, [x8, #0x38]
+100006f28: 52800141    	mov	w1, #0xa                ; =10
+100006f2c: d63f0100    	blr	x8
+100006f30: aa0003f5    	mov	x21, x0
+100006f34: 910063e0    	add	x0, sp, #0x18
+100006f38: 9400026c    	bl	0x1000078e8 <_memset+0x1000078e8>
+100006f3c: aa1403e0    	mov	x0, x20
+100006f40: aa1503e1    	mov	x1, x21
+100006f44: 9400024e    	bl	0x10000787c <_memset+0x10000787c>
+100006f48: aa1403e0    	mov	x0, x20
+100006f4c: 9400024f    	bl	0x100007888 <_memset+0x100007888>
+100006f50: aa1703e0    	mov	x0, x23
+100006f54: b0000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+100006f58: 91391c21    	add	x1, x1, #0xe47
+100006f5c: 528001a2    	mov	w2, #0xd                ; =13
+100006f60: 97fffd54    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100006f64: aa1603e1    	mov	x1, x22
+100006f68: 94000257    	bl	0x1000078c4 <_memset+0x1000078c4>
+100006f6c: aa1903e1    	mov	x1, x25
+100006f70: 528001e2    	mov	w2, #0xf                ; =15
+100006f74: 97fffd4f    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100006f78: a941a668    	ldp	x8, x9, [x19, #0x18]
+100006f7c: cb080129    	sub	x9, x9, x8
+100006f80: eb890adf    	cmp	x22, x9, asr #2
+100006f84: 540009a2    	b.hs	0x1000070b8 <ColumnStore::diagnostic() const+0x264>
+100006f88: 8b1b0101    	add	x1, x8, x27
+100006f8c: 94000248    	bl	0x1000078ac <_memset+0x1000078ac>
+100006f90: aa0003f4    	mov	x20, x0
+100006f94: f9400008    	ldr	x8, [x0]
+100006f98: f85e8108    	ldur	x8, [x8, #-0x18]
+100006f9c: 8b080000    	add	x0, x0, x8
+100006fa0: 910063e8    	add	x8, sp, #0x18
+100006fa4: 9400022d    	bl	0x100007858 <_memset+0x100007858>
+100006fa8: 910063e0    	add	x0, sp, #0x18
+100006fac: aa1a03e1    	mov	x1, x26
+100006fb0: 94000227    	bl	0x10000784c <_memset+0x10000784c>
+100006fb4: f9400008    	ldr	x8, [x0]
+100006fb8: f9401d08    	ldr	x8, [x8, #0x38]
+100006fbc: 52800141    	mov	w1, #0xa                ; =10
+100006fc0: d63f0100    	blr	x8
+100006fc4: aa0003f5    	mov	x21, x0
+100006fc8: 910063e0    	add	x0, sp, #0x18
+100006fcc: 94000247    	bl	0x1000078e8 <_memset+0x1000078e8>
+100006fd0: aa1403e0    	mov	x0, x20
+100006fd4: aa1503e1    	mov	x1, x21
+100006fd8: 94000229    	bl	0x10000787c <_memset+0x10000787c>
+100006fdc: aa1403e0    	mov	x0, x20
+100006fe0: 9400022a    	bl	0x100007888 <_memset+0x100007888>
+100006fe4: aa1703e0    	mov	x0, x23
+100006fe8: aa1c03e1    	mov	x1, x28
+100006fec: 52800202    	mov	w2, #0x10               ; =16
+100006ff0: 97fffd30    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100006ff4: aa1603e1    	mov	x1, x22
+100006ff8: 94000233    	bl	0x1000078c4 <_memset+0x1000078c4>
+100006ffc: aa1903e1    	mov	x1, x25
+100007000: 528001e2    	mov	w2, #0xf                ; =15
+100007004: 97fffd2b    	bl	0x1000064b0 <std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:ne180100]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)>
+100007008: a9432668    	ldp	x8, x9, [x19, #0x30]
+10000700c: cb080129    	sub	x9, x9, x8
+100007010: eb890edf    	cmp	x22, x9, asr #3
+100007014: 54000562    	b.hs	0x1000070c0 <ColumnStore::diagnostic() const+0x26c>
+100007018: 8b180101    	add	x1, x8, x24
+10000701c: 94000224    	bl	0x1000078ac <_memset+0x1000078ac>
+100007020: aa0003f4    	mov	x20, x0
+100007024: f9400008    	ldr	x8, [x0]
+100007028: f85e8108    	ldur	x8, [x8, #-0x18]
+10000702c: 8b080000    	add	x0, x0, x8
+100007030: 910063e8    	add	x8, sp, #0x18
+100007034: 94000209    	bl	0x100007858 <_memset+0x100007858>
+100007038: 910063e0    	add	x0, sp, #0x18
+10000703c: aa1a03e1    	mov	x1, x26
+100007040: 94000203    	bl	0x10000784c <_memset+0x10000784c>
+100007044: f9400008    	ldr	x8, [x0]
+100007048: f9401d08    	ldr	x8, [x8, #0x38]
+10000704c: 52800141    	mov	w1, #0xa                ; =10
+100007050: d63f0100    	blr	x8
+100007054: aa0003f5    	mov	x21, x0
+100007058: 910063e0    	add	x0, sp, #0x18
+10000705c: 94000223    	bl	0x1000078e8 <_memset+0x1000078e8>
+100007060: aa1403e0    	mov	x0, x20
+100007064: aa1503e1    	mov	x1, x21
+100007068: 94000205    	bl	0x10000787c <_memset+0x10000787c>
+10000706c: aa1403e0    	mov	x0, x20
+100007070: 94000206    	bl	0x100007888 <_memset+0x100007888>
+100007074: 910006d6    	add	x22, x22, #0x1
+100007078: a9402269    	ldp	x9, x8, [x19]
+10000707c: cb090108    	sub	x8, x8, x9
+100007080: 9100137b    	add	x27, x27, #0x4
+100007084: 91002318    	add	x24, x24, #0x8
+100007088: eb880adf    	cmp	x22, x8, asr #2
+10000708c: 54fff181    	b.ne	0x100006ebc <ColumnStore::diagnostic() const+0x68>
+100007090: a9477bfd    	ldp	x29, x30, [sp, #0x70]
+100007094: a9464ff4    	ldp	x20, x19, [sp, #0x60]
+100007098: a94557f6    	ldp	x22, x21, [sp, #0x50]
+10000709c: a9445ff8    	ldp	x24, x23, [sp, #0x40]
+1000070a0: a94367fa    	ldp	x26, x25, [sp, #0x30]
+1000070a4: a9426ffc    	ldp	x28, x27, [sp, #0x20]
+1000070a8: 910203ff    	add	sp, sp, #0x80
+1000070ac: d65f03c0    	ret
+1000070b0: aa1303e0    	mov	x0, x19
+1000070b4: 97fffb26    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+1000070b8: f9400be0    	ldr	x0, [sp, #0x10]
+1000070bc: 97fffb24    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+1000070c0: f94007e0    	ldr	x0, [sp, #0x8]
+1000070c4: 97fffb22    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+1000070c8: aa0003f3    	mov	x19, x0
+1000070cc: 910063e0    	add	x0, sp, #0x18
+1000070d0: 94000206    	bl	0x1000078e8 <_memset+0x1000078e8>
+1000070d4: aa1303e0    	mov	x0, x19
+1000070d8: 940001da    	bl	0x100007840 <_memset+0x100007840>
+1000070dc: aa0003f3    	mov	x19, x0
+1000070e0: 910063e0    	add	x0, sp, #0x18
+1000070e4: 94000201    	bl	0x1000078e8 <_memset+0x1000078e8>
+1000070e8: aa1303e0    	mov	x0, x19
+1000070ec: 940001d5    	bl	0x100007840 <_memset+0x100007840>
+1000070f0: aa0003f3    	mov	x19, x0
+1000070f4: 910063e0    	add	x0, sp, #0x18
+1000070f8: 940001fc    	bl	0x1000078e8 <_memset+0x1000078e8>
+1000070fc: aa1303e0    	mov	x0, x19
+100007100: 940001d0    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100007104 <ColumnStore::get_id(unsigned long) const>:
+100007104: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100007108: 910003fd    	mov	x29, sp
+10000710c: a9402408    	ldp	x8, x9, [x0]
+100007110: cb080129    	sub	x9, x9, x8
+100007114: eb89083f    	cmp	x1, x9, asr #2
+100007118: 54000082    	b.hs	0x100007128 <ColumnStore::get_id(unsigned long) const+0x24>
+10000711c: b8617900    	ldr	w0, [x8, x1, lsl #2]
+100007120: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+100007124: d65f03c0    	ret
+100007128: 97fffb09    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+
+000000010000712c <ColumnStore::get_age(unsigned long) const>:
+10000712c: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100007130: 910003fd    	mov	x29, sp
+100007134: a9c1a408    	ldp	x8, x9, [x0, #0x18]!
+100007138: cb080129    	sub	x9, x9, x8
+10000713c: eb89083f    	cmp	x1, x9, asr #2
+100007140: 54000082    	b.hs	0x100007150 <ColumnStore::get_age(unsigned long) const+0x24>
+100007144: b8617900    	ldr	w0, [x8, x1, lsl #2]
+100007148: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+10000714c: d65f03c0    	ret
+100007150: 97fffaff    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+
+0000000100007154 <ColumnStore::get_salary(unsigned long) const>:
+100007154: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100007158: 910003fd    	mov	x29, sp
+10000715c: a9c32408    	ldp	x8, x9, [x0, #0x30]!
+100007160: cb080129    	sub	x9, x9, x8
+100007164: eb890c3f    	cmp	x1, x9, asr #3
+100007168: 54000082    	b.hs	0x100007178 <ColumnStore::get_salary(unsigned long) const+0x24>
+10000716c: fc617900    	ldr	d0, [x8, x1, lsl #3]
+100007170: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+100007174: d65f03c0    	ret
+100007178: 97fffaf5    	bl	0x100005d4c <std::__1::vector<int, std::__1::allocator<int>>::__throw_out_of_range[abi:ne180100]() const>
+
+000000010000717c <ColumnStore::get_ages_span() const>:
+10000717c: a941a408    	ldp	x8, x9, [x0, #0x18]
+100007180: cb080129    	sub	x9, x9, x8
+100007184: 9342fd21    	asr	x1, x9, #2
+100007188: aa0803e0    	mov	x0, x8
+10000718c: d65f03c0    	ret
+
+0000000100007190 <ColumnStore::get_salaries_span() const>:
+100007190: a9432408    	ldp	x8, x9, [x0, #0x30]
+100007194: cb080129    	sub	x9, x9, x8
+100007198: 9343fd21    	asr	x1, x9, #3
+10000719c: aa0803e0    	mov	x0, x8
+1000071a0: d65f03c0    	ret
+
+00000001000071a4 <average_salary_row(RowStore const&)>:
+1000071a4: 6dbc23e9    	stp	d9, d8, [sp, #-0x40]!
+1000071a8: a90157f6    	stp	x22, x21, [sp, #0x10]
+1000071ac: a9024ff4    	stp	x20, x19, [sp, #0x20]
+1000071b0: a9037bfd    	stp	x29, x30, [sp, #0x30]
+1000071b4: 9100c3fd    	add	x29, sp, #0x30
+1000071b8: aa0003f3    	mov	x19, x0
+1000071bc: 97fffe00    	bl	0x1000069bc <RowStore::size() const>
+1000071c0: b40003c0    	cbz	x0, 0x100007238 <average_salary_row(RowStore const&)+0x94>
+1000071c4: d2800015    	mov	x21, #0x0               ; =0
+1000071c8: d2800014    	mov	x20, #0x0               ; =0
+1000071cc: 2f00e408    	movi	d8, #0000000000000000
+1000071d0: d2f00016    	mov	x22, #-0x8000000000000000 ; =-9223372036854775808
+1000071d4: aa1303e0    	mov	x0, x19
+1000071d8: aa1403e1    	mov	x1, x20
+1000071dc: 97fffded    	bl	0x100006990 <RowStore::get(unsigned long) const>
+1000071e0: d360fc08    	lsr	x8, x0, #32
+1000071e4: 9e670020    	fmov	d0, x1
+1000071e8: 7100791f    	cmp	w8, #0x1e
+1000071ec: 9a95d6b5    	cinc	x21, x21, gt
+1000071f0: 9e6702c1    	fmov	d1, x22
+1000071f4: 1e61cc00    	fcsel	d0, d0, d1, gt
+1000071f8: 1e602908    	fadd	d8, d8, d0
+1000071fc: 91000694    	add	x20, x20, #0x1
+100007200: aa1303e0    	mov	x0, x19
+100007204: 97fffdee    	bl	0x1000069bc <RowStore::size() const>
+100007208: eb00029f    	cmp	x20, x0
+10000720c: 54fffe41    	b.ne	0x1000071d4 <average_salary_row(RowStore const&)+0x30>
+100007210: b4000215    	cbz	x21, 0x100007250 <average_salary_row(RowStore const&)+0xac>
+100007214: 9e6302a0    	ucvtf	d0, x21
+100007218: 1e601900    	fdiv	d0, d8, d0
+10000721c: 9e660000    	fmov	x0, d0
+100007220: 52800021    	mov	w1, #0x1                ; =1
+100007224: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+100007228: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+10000722c: a94157f6    	ldp	x22, x21, [sp, #0x10]
+100007230: 6cc423e9    	ldp	d9, d8, [sp], #0x40
+100007234: d65f03c0    	ret
+100007238: d2800001    	mov	x1, #0x0                ; =0
+10000723c: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+100007240: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+100007244: a94157f6    	ldp	x22, x21, [sp, #0x10]
+100007248: 6cc423e9    	ldp	d9, d8, [sp], #0x40
+10000724c: d65f03c0    	ret
+100007250: d2800000    	mov	x0, #0x0                ; =0
+100007254: d2800001    	mov	x1, #0x0                ; =0
+100007258: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+10000725c: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+100007260: a94157f6    	ldp	x22, x21, [sp, #0x10]
+100007264: 6cc423e9    	ldp	d9, d8, [sp], #0x40
+100007268: d65f03c0    	ret
+
+000000010000726c <average_salary_col(ColumnStore const&)>:
+10000726c: 6dbb23e9    	stp	d9, d8, [sp, #-0x50]!
+100007270: a9015ff8    	stp	x24, x23, [sp, #0x10]
+100007274: a90257f6    	stp	x22, x21, [sp, #0x20]
+100007278: a9034ff4    	stp	x20, x19, [sp, #0x30]
+10000727c: a9047bfd    	stp	x29, x30, [sp, #0x40]
+100007280: 910103fd    	add	x29, sp, #0x40
+100007284: aa0003f3    	mov	x19, x0
+100007288: 97ffffbd    	bl	0x10000717c <ColumnStore::get_ages_span() const>
+10000728c: aa0003f4    	mov	x20, x0
+100007290: aa1303e0    	mov	x0, x19
+100007294: 97ffffbf    	bl	0x100007190 <ColumnStore::get_salaries_span() const>
+100007298: aa0003f5    	mov	x21, x0
+10000729c: aa1303e0    	mov	x0, x19
+1000072a0: 97fffee9    	bl	0x100006e44 <ColumnStore::size() const>
+1000072a4: b40003a0    	cbz	x0, 0x100007318 <average_salary_col(ColumnStore const&)+0xac>
+1000072a8: d2800017    	mov	x23, #0x0               ; =0
+1000072ac: d2800016    	mov	x22, #0x0               ; =0
+1000072b0: 2f00e408    	movi	d8, #0000000000000000
+1000072b4: 14000006    	b	0x1000072cc <average_salary_col(ColumnStore const&)+0x60>
+1000072b8: 910006f7    	add	x23, x23, #0x1
+1000072bc: aa1303e0    	mov	x0, x19
+1000072c0: 97fffee1    	bl	0x100006e44 <ColumnStore::size() const>
+1000072c4: eb0002ff    	cmp	x23, x0
+1000072c8: 54000100    	b.eq	0x1000072e8 <average_salary_col(ColumnStore const&)+0x7c>
+1000072cc: b8777a88    	ldr	w8, [x20, x23, lsl #2]
+1000072d0: 71007d1f    	cmp	w8, #0x1f
+1000072d4: 54ffff2b    	b.lt	0x1000072b8 <average_salary_col(ColumnStore const&)+0x4c>
+1000072d8: fc777aa0    	ldr	d0, [x21, x23, lsl #3]
+1000072dc: 1e602908    	fadd	d8, d8, d0
+1000072e0: 910006d6    	add	x22, x22, #0x1
+1000072e4: 17fffff5    	b	0x1000072b8 <average_salary_col(ColumnStore const&)+0x4c>
+1000072e8: b4000176    	cbz	x22, 0x100007314 <average_salary_col(ColumnStore const&)+0xa8>
+1000072ec: 9e6302c0    	ucvtf	d0, x22
+1000072f0: 1e601900    	fdiv	d0, d8, d0
+1000072f4: 9e660000    	fmov	x0, d0
+1000072f8: 52800021    	mov	w1, #0x1                ; =1
+1000072fc: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+100007300: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+100007304: a94257f6    	ldp	x22, x21, [sp, #0x20]
+100007308: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+10000730c: 6cc523e9    	ldp	d9, d8, [sp], #0x50
+100007310: d65f03c0    	ret
+100007314: d2800000    	mov	x0, #0x0                ; =0
+100007318: d2800001    	mov	x1, #0x0                ; =0
+10000731c: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+100007320: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+100007324: a94257f6    	ldp	x22, x21, [sp, #0x20]
+100007328: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+10000732c: 6cc523e9    	ldp	d9, d8, [sp], #0x50
+100007330: d65f03c0    	ret
+
+0000000100007334 <average_salary_col_branchless(ColumnStore const&)>:
+100007334: 6dbb23e9    	stp	d9, d8, [sp, #-0x50]!
+100007338: a9015ff8    	stp	x24, x23, [sp, #0x10]
+10000733c: a90257f6    	stp	x22, x21, [sp, #0x20]
+100007340: a9034ff4    	stp	x20, x19, [sp, #0x30]
+100007344: a9047bfd    	stp	x29, x30, [sp, #0x40]
+100007348: 910103fd    	add	x29, sp, #0x40
+10000734c: aa0003f3    	mov	x19, x0
+100007350: 97ffff8b    	bl	0x10000717c <ColumnStore::get_ages_span() const>
+100007354: aa0003f4    	mov	x20, x0
+100007358: aa1303e0    	mov	x0, x19
+10000735c: 97ffff8d    	bl	0x100007190 <ColumnStore::get_salaries_span() const>
+100007360: aa0003f5    	mov	x21, x0
+100007364: aa1303e0    	mov	x0, x19
+100007368: 97fffeb7    	bl	0x100006e44 <ColumnStore::size() const>
+10000736c: b40003e0    	cbz	x0, 0x1000073e8 <average_salary_col_branchless(ColumnStore const&)+0xb4>
+100007370: d2800017    	mov	x23, #0x0               ; =0
+100007374: d2800016    	mov	x22, #0x0               ; =0
+100007378: 2f00e408    	movi	d8, #0000000000000000
+10000737c: 14000009    	b	0x1000073a0 <average_salary_col_branchless(ColumnStore const&)+0x6c>
+100007380: 7100791f    	cmp	w8, #0x1e
+100007384: 9a96d6d6    	cinc	x22, x22, gt
+100007388: 1e602908    	fadd	d8, d8, d0
+10000738c: 910006f7    	add	x23, x23, #0x1
+100007390: aa1303e0    	mov	x0, x19
+100007394: 97fffeac    	bl	0x100006e44 <ColumnStore::size() const>
+100007398: eb0002ff    	cmp	x23, x0
+10000739c: 540000e0    	b.eq	0x1000073b8 <average_salary_col_branchless(ColumnStore const&)+0x84>
+1000073a0: b8777a88    	ldr	w8, [x20, x23, lsl #2]
+1000073a4: 2f00e400    	movi	d0, #0000000000000000
+1000073a8: 71007d1f    	cmp	w8, #0x1f
+1000073ac: 54fffeab    	b.lt	0x100007380 <average_salary_col_branchless(ColumnStore const&)+0x4c>
+1000073b0: fc777aa0    	ldr	d0, [x21, x23, lsl #3]
+1000073b4: 17fffff3    	b	0x100007380 <average_salary_col_branchless(ColumnStore const&)+0x4c>
+1000073b8: b4000176    	cbz	x22, 0x1000073e4 <average_salary_col_branchless(ColumnStore const&)+0xb0>
+1000073bc: 9e6302c0    	ucvtf	d0, x22
+1000073c0: 1e601900    	fdiv	d0, d8, d0
+1000073c4: 9e660000    	fmov	x0, d0
+1000073c8: 52800021    	mov	w1, #0x1                ; =1
+1000073cc: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+1000073d0: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+1000073d4: a94257f6    	ldp	x22, x21, [sp, #0x20]
+1000073d8: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+1000073dc: 6cc523e9    	ldp	d9, d8, [sp], #0x50
+1000073e0: d65f03c0    	ret
+1000073e4: d2800000    	mov	x0, #0x0                ; =0
+1000073e8: d2800001    	mov	x1, #0x0                ; =0
+1000073ec: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+1000073f0: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+1000073f4: a94257f6    	ldp	x22, x21, [sp, #0x20]
+1000073f8: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+1000073fc: 6cc523e9    	ldp	d9, d8, [sp], #0x50
+100007400: d65f03c0    	ret
+
+0000000100007404 <execute_pipeline(ColumnStore const&, unsigned long)>:
+100007404: d10203ff    	sub	sp, sp, #0x80
+100007408: a90557f6    	stp	x22, x21, [sp, #0x50]
+10000740c: a9064ff4    	stp	x20, x19, [sp, #0x60]
+100007410: a9077bfd    	stp	x29, x30, [sp, #0x70]
+100007414: 9101c3fd    	add	x29, sp, #0x70
+100007418: b4000641    	cbz	x1, 0x1000074e0 <execute_pipeline(ColumnStore const&, unsigned long)+0xdc>
+10000741c: aa0103f3    	mov	x19, x1
+100007420: aa0003f4    	mov	x20, x0
+100007424: d2800015    	mov	x21, #0x0               ; =0
+100007428: f90023ff    	str	xzr, [sp, #0x40]
+10000742c: 6f00e400    	movi.2d	v0, #0000000000000000
+100007430: ad0103e0    	stp	q0, q0, [sp, #0x20]
+100007434: 3d8007e0    	str	q0, [sp, #0x10]
+100007438: a9007fff    	stp	xzr, xzr, [sp]
+10000743c: aa1403e0    	mov	x0, x20
+100007440: 97fffe81    	bl	0x100006e44 <ColumnStore::size() const>
+100007444: eb0002bf    	cmp	x21, x0
+100007448: 540001e2    	b.hs	0x100007484 <execute_pipeline(ColumnStore const&, unsigned long)+0x80>
+10000744c: 910043e0    	add	x0, sp, #0x10
+100007450: aa1403e1    	mov	x1, x20
+100007454: aa1503e2    	mov	x2, x21
+100007458: aa1303e3    	mov	x3, x19
+10000745c: 94000039    	bl	0x100007540 <column_store_batch(Batch&, ColumnStore const&, unsigned long, unsigned long)>
+100007460: f9400ff6    	ldr	x22, [sp, #0x18]
+100007464: 910043e0    	add	x0, sp, #0x10
+100007468: 9400006c    	bl	0x100007618 <populate_indices(Batch&)>
+10000746c: 8b1502d5    	add	x21, x22, x21
+100007470: 910043e0    	add	x0, sp, #0x10
+100007474: 910023e1    	add	x1, sp, #0x8
+100007478: 910003e2    	mov	x2, sp
+10000747c: 940000d4    	bl	0x1000077cc <vectorized_aggregate(Batch const&, double&, unsigned long&)>
+100007480: 17ffffef    	b	0x10000743c <execute_pipeline(ColumnStore const&, unsigned long)+0x38>
+100007484: f94003e8    	ldr	x8, [sp]
+100007488: b4000228    	cbz	x8, 0x1000074cc <execute_pipeline(ColumnStore const&, unsigned long)+0xc8>
+10000748c: fd4007e0    	ldr	d0, [sp, #0x8]
+100007490: 9e630101    	ucvtf	d1, x8
+100007494: 1e611800    	fdiv	d0, d0, d1
+100007498: 9e660013    	fmov	x19, d0
+10000749c: 52800034    	mov	w20, #0x1               ; =1
+1000074a0: f9401be0    	ldr	x0, [sp, #0x30]
+1000074a4: b4000060    	cbz	x0, 0x1000074b0 <execute_pipeline(ColumnStore const&, unsigned long)+0xac>
+1000074a8: f9001fe0    	str	x0, [sp, #0x38]
+1000074ac: 9400011b    	bl	0x100007918 <_memset+0x100007918>
+1000074b0: aa1303e0    	mov	x0, x19
+1000074b4: aa1403e1    	mov	x1, x20
+1000074b8: a9477bfd    	ldp	x29, x30, [sp, #0x70]
+1000074bc: a9464ff4    	ldp	x20, x19, [sp, #0x60]
+1000074c0: a94557f6    	ldp	x22, x21, [sp, #0x50]
+1000074c4: 910203ff    	add	sp, sp, #0x80
+1000074c8: d65f03c0    	ret
+1000074cc: d2800013    	mov	x19, #0x0               ; =0
+1000074d0: d2800014    	mov	x20, #0x0               ; =0
+1000074d4: f9401be0    	ldr	x0, [sp, #0x30]
+1000074d8: b5fffe80    	cbnz	x0, 0x1000074a8 <execute_pipeline(ColumnStore const&, unsigned long)+0xa4>
+1000074dc: 17fffff5    	b	0x1000074b0 <execute_pipeline(ColumnStore const&, unsigned long)+0xac>
+1000074e0: 52800200    	mov	w0, #0x10               ; =16
+1000074e4: 94000113    	bl	0x100007930 <_memset+0x100007930>
+1000074e8: aa0003f4    	mov	x20, x0
+1000074ec: 90000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000074f0: 91399821    	add	x1, x1, #0xe66
+1000074f4: 97fffa45    	bl	0x100005e08 <std::invalid_argument::invalid_argument[abi:ne180100](char const*)>
+1000074f8: b0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+1000074fc: f9406c21    	ldr	x1, [x1, #0xd8]
+100007500: b0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+100007504: f9401842    	ldr	x2, [x2, #0x30]
+100007508: aa1403e0    	mov	x0, x20
+10000750c: 94000118    	bl	0x10000796c <_memset+0x10000796c>
+100007510: aa0003f3    	mov	x19, x0
+100007514: aa1403e0    	mov	x0, x20
+100007518: 9400010f    	bl	0x100007954 <_memset+0x100007954>
+10000751c: aa1303e0    	mov	x0, x19
+100007520: 940000c8    	bl	0x100007840 <_memset+0x100007840>
+100007524: aa0003f3    	mov	x19, x0
+100007528: f9401be0    	ldr	x0, [sp, #0x30]
+10000752c: b4000060    	cbz	x0, 0x100007538 <execute_pipeline(ColumnStore const&, unsigned long)+0x134>
+100007530: f9001fe0    	str	x0, [sp, #0x38]
+100007534: 940000f9    	bl	0x100007918 <_memset+0x100007918>
+100007538: aa1303e0    	mov	x0, x19
+10000753c: 940000c1    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100007540 <column_store_batch(Batch&, ColumnStore const&, unsigned long, unsigned long)>:
+100007540: a9bc5ff8    	stp	x24, x23, [sp, #-0x40]!
+100007544: a90157f6    	stp	x22, x21, [sp, #0x10]
+100007548: a9024ff4    	stp	x20, x19, [sp, #0x20]
+10000754c: a9037bfd    	stp	x29, x30, [sp, #0x30]
+100007550: 9100c3fd    	add	x29, sp, #0x30
+100007554: aa0303f5    	mov	x21, x3
+100007558: aa0203f4    	mov	x20, x2
+10000755c: aa0103f7    	mov	x23, x1
+100007560: aa0003f3    	mov	x19, x0
+100007564: aa0103e0    	mov	x0, x1
+100007568: 97ffff05    	bl	0x10000717c <ColumnStore::get_ages_span() const>
+10000756c: aa0003f6    	mov	x22, x0
+100007570: aa0103f8    	mov	x24, x1
+100007574: aa1703e0    	mov	x0, x23
+100007578: 97ffff06    	bl	0x100007190 <ColumnStore::get_salaries_span() const>
+10000757c: eb140308    	subs	x8, x24, x20
+100007580: 540002a3    	b.lo	0x1000075d4 <column_store_batch(Batch&, ColumnStore const&, unsigned long, unsigned long)+0x94>
+100007584: f9401269    	ldr	x9, [x19, #0x20]
+100007588: f9001669    	str	x9, [x19, #0x28]
+10000758c: eb15011f    	cmp	x8, x21
+100007590: 9a953109    	csel	x9, x8, x21, lo
+100007594: b100053f    	cmn	x9, #0x1
+100007598: 9a890108    	csel	x8, x8, x9, eq
+10000759c: 8b140ac9    	add	x9, x22, x20, lsl #2
+1000075a0: a9002269    	stp	x9, x8, [x19]
+1000075a4: cb140028    	sub	x8, x1, x20
+1000075a8: eb15011f    	cmp	x8, x21
+1000075ac: 9a953109    	csel	x9, x8, x21, lo
+1000075b0: b100053f    	cmn	x9, #0x1
+1000075b4: 9a890108    	csel	x8, x8, x9, eq
+1000075b8: 8b140c09    	add	x9, x0, x20, lsl #3
+1000075bc: a9012269    	stp	x9, x8, [x19, #0x10]
+1000075c0: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+1000075c4: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+1000075c8: a94157f6    	ldp	x22, x21, [sp, #0x10]
+1000075cc: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+1000075d0: d65f03c0    	ret
+1000075d4: 52800200    	mov	w0, #0x10               ; =16
+1000075d8: 940000d6    	bl	0x100007930 <_memset+0x100007930>
+1000075dc: aa0003f3    	mov	x19, x0
+1000075e0: 90000001    	adrp	x1, 0x100007000 <ColumnStore::diagnostic() const+0x1ac>
+1000075e4: 9139f421    	add	x1, x1, #0xe7d
+1000075e8: 97fff9f2    	bl	0x100005db0 <std::out_of_range::out_of_range[abi:ne180100](char const*)>
+1000075ec: b0000001    	adrp	x1, 0x100008000 <_memset+0x100008000>
+1000075f0: f9406821    	ldr	x1, [x1, #0xd0]
+1000075f4: b0000002    	adrp	x2, 0x100008000 <_memset+0x100008000>
+1000075f8: f9401442    	ldr	x2, [x2, #0x28]
+1000075fc: aa1303e0    	mov	x0, x19
+100007600: 940000db    	bl	0x10000796c <_memset+0x10000796c>
+100007604: aa0003f4    	mov	x20, x0
+100007608: aa1303e0    	mov	x0, x19
+10000760c: 940000d2    	bl	0x100007954 <_memset+0x100007954>
+100007610: aa1403e0    	mov	x0, x20
+100007614: 9400008b    	bl	0x100007840 <_memset+0x100007840>
+
+0000000100007618 <populate_indices(Batch&)>:
+100007618: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+10000761c: a90167fa    	stp	x26, x25, [sp, #0x10]
+100007620: a9025ff8    	stp	x24, x23, [sp, #0x20]
+100007624: a90357f6    	stp	x22, x21, [sp, #0x30]
+100007628: a9044ff4    	stp	x20, x19, [sp, #0x40]
+10000762c: a9057bfd    	stp	x29, x30, [sp, #0x50]
+100007630: 910143fd    	add	x29, sp, #0x50
+100007634: f9400408    	ldr	x8, [x0, #0x8]
+100007638: b4000b68    	cbz	x8, 0x1000077a4 <populate_indices(Batch&)+0x18c>
+10000763c: aa0003f3    	mov	x19, x0
+100007640: d2800016    	mov	x22, #0x0               ; =0
+100007644: 91008014    	add	x20, x0, #0x20
+100007648: 92fc0018    	mov	x24, #0x1fffffffffffffff ; =2305843009213693951
+10000764c: 14000008    	b	0x10000766c <populate_indices(Batch&)+0x54>
+100007650: f8008776    	str	x22, [x27], #0x8
+100007654: aa1b03fa    	mov	x26, x27
+100007658: f900167a    	str	x26, [x19, #0x28]
+10000765c: f9400668    	ldr	x8, [x19, #0x8]
+100007660: 910006d6    	add	x22, x22, #0x1
+100007664: eb0802df    	cmp	x22, x8
+100007668: 540009e0    	b.eq	0x1000077a4 <populate_indices(Batch&)+0x18c>
+10000766c: f9400269    	ldr	x9, [x19]
+100007670: b8767929    	ldr	w9, [x9, x22, lsl #2]
+100007674: 71007d3f    	cmp	w9, #0x1f
+100007678: 54ffff4b    	b.lt	0x100007660 <populate_indices(Batch&)+0x48>
+10000767c: a942a27b    	ldp	x27, x8, [x19, #0x28]
+100007680: eb08037f    	cmp	x27, x8
+100007684: 54fffe63    	b.lo	0x100007650 <populate_indices(Batch&)+0x38>
+100007688: f9400295    	ldr	x21, [x20]
+10000768c: cb150377    	sub	x23, x27, x21
+100007690: 9343fefc    	asr	x28, x23, #3
+100007694: 91000789    	add	x9, x28, #0x1
+100007698: d37dfd2a    	lsr	x10, x9, #61
+10000769c: b500092a    	cbnz	x10, 0x1000077c0 <populate_indices(Batch&)+0x1a8>
+1000076a0: cb150108    	sub	x8, x8, x21
+1000076a4: 9342fd0a    	asr	x10, x8, #2
+1000076a8: eb09015f    	cmp	x10, x9
+1000076ac: 9a898149    	csel	x9, x10, x9, hi
+1000076b0: b27defea    	mov	x10, #0x7ffffffffffffff8 ; =9223372036854775800
+1000076b4: eb0a011f    	cmp	x8, x10
+1000076b8: 9a983139    	csel	x25, x9, x24, lo
+1000076bc: b4000179    	cbz	x25, 0x1000076e8 <populate_indices(Batch&)+0xd0>
+1000076c0: d37dff28    	lsr	x8, x25, #61
+1000076c4: b5000828    	cbnz	x8, 0x1000077c8 <populate_indices(Batch&)+0x1b0>
+1000076c8: d37df320    	lsl	x0, x25, #3
+1000076cc: 94000096    	bl	0x100007924 <_memset+0x100007924>
+1000076d0: 8b1c0c08    	add	x8, x0, x28, lsl #3
+1000076d4: aa0803fa    	mov	x26, x8
+1000076d8: f8008756    	str	x22, [x26], #0x8
+1000076dc: eb15037f    	cmp	x27, x21
+1000076e0: 54000101    	b.ne	0x100007700 <populate_indices(Batch&)+0xe8>
+1000076e4: 14000029    	b	0x100007788 <populate_indices(Batch&)+0x170>
+1000076e8: d2800000    	mov	x0, #0x0                ; =0
+1000076ec: 8b1c0c08    	add	x8, x0, x28, lsl #3
+1000076f0: aa0803fa    	mov	x26, x8
+1000076f4: f8008756    	str	x22, [x26], #0x8
+1000076f8: eb15037f    	cmp	x27, x21
+1000076fc: 54000460    	b.eq	0x100007788 <populate_indices(Batch&)+0x170>
+100007700: d100236a    	sub	x10, x27, #0x8
+100007704: cb150149    	sub	x9, x10, x21
+100007708: f101613f    	cmp	x9, #0x58
+10000770c: 54000363    	b.lo	0x100007778 <populate_indices(Batch&)+0x160>
+100007710: 8b17000b    	add	x11, x0, x23
+100007714: cb0b014a    	sub	x10, x10, x11
+100007718: 9100214a    	add	x10, x10, #0x8
+10000771c: f101015f    	cmp	x10, #0x40
+100007720: 540002c3    	b.lo	0x100007778 <populate_indices(Batch&)+0x160>
+100007724: d343fd29    	lsr	x9, x9, #3
+100007728: 91000529    	add	x9, x9, #0x1
+10000772c: 927de92a    	and	x10, x9, #0x3ffffffffffffff8
+100007730: d37df14c    	lsl	x12, x10, #3
+100007734: cb0c036b    	sub	x11, x27, x12
+100007738: cb0c0108    	sub	x8, x8, x12
+10000773c: d100836c    	sub	x12, x27, #0x20
+100007740: 8b1c0c0d    	add	x13, x0, x28, lsl #3
+100007744: d10081ad    	sub	x13, x13, #0x20
+100007748: aa0a03ee    	mov	x14, x10
+10000774c: ad400181    	ldp	q1, q0, [x12]
+100007750: ad7f0983    	ldp	q3, q2, [x12, #-0x20]
+100007754: ad0001a1    	stp	q1, q0, [x13]
+100007758: ad3f09a3    	stp	q3, q2, [x13, #-0x20]
+10000775c: d101018c    	sub	x12, x12, #0x40
+100007760: d10101ad    	sub	x13, x13, #0x40
+100007764: d10021ce    	sub	x14, x14, #0x8
+100007768: b5ffff2e    	cbnz	x14, 0x10000774c <populate_indices(Batch&)+0x134>
+10000776c: aa0b03fb    	mov	x27, x11
+100007770: eb0a013f    	cmp	x9, x10
+100007774: 540000a0    	b.eq	0x100007788 <populate_indices(Batch&)+0x170>
+100007778: f85f8f69    	ldr	x9, [x27, #-0x8]!
+10000777c: f81f8d09    	str	x9, [x8, #-0x8]!
+100007780: eb15037f    	cmp	x27, x21
+100007784: 54ffffa1    	b.ne	0x100007778 <populate_indices(Batch&)+0x160>
+100007788: 8b190c09    	add	x9, x0, x25, lsl #3
+10000778c: a9026a68    	stp	x8, x26, [x19, #0x20]
+100007790: f9001a69    	str	x9, [x19, #0x30]
+100007794: b4fff635    	cbz	x21, 0x100007658 <populate_indices(Batch&)+0x40>
+100007798: aa1503e0    	mov	x0, x21
+10000779c: 9400005f    	bl	0x100007918 <_memset+0x100007918>
+1000077a0: 17ffffae    	b	0x100007658 <populate_indices(Batch&)+0x40>
+1000077a4: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+1000077a8: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+1000077ac: a94357f6    	ldp	x22, x21, [sp, #0x30]
+1000077b0: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+1000077b4: a94167fa    	ldp	x26, x25, [sp, #0x10]
+1000077b8: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+1000077bc: d65f03c0    	ret
+1000077c0: aa1403e0    	mov	x0, x20
+1000077c4: 97fffc29    	bl	0x100006868 <std::__1::vector<unsigned long, std::__1::allocator<unsigned long>>::__throw_length_error[abi:ne180100]() const>
+1000077c8: 97fffc1e    	bl	0x100006840 <std::__throw_bad_array_new_length[abi:ne180100]()>
+
+00000001000077cc <vectorized_aggregate(Batch const&, double&, unsigned long&)>:
+1000077cc: a9422408    	ldp	x8, x9, [x0, #0x20]
+1000077d0: eb09011f    	cmp	x8, x9
+1000077d4: 540001a0    	b.eq	0x100007808 <vectorized_aggregate(Batch const&, double&, unsigned long&)+0x3c>
+1000077d8: f940004b    	ldr	x11, [x2]
+1000077dc: fd400020    	ldr	d0, [x1]
+1000077e0: f940080a    	ldr	x10, [x0, #0x10]
+1000077e4: 9100056b    	add	x11, x11, #0x1
+1000077e8: f840850c    	ldr	x12, [x8], #0x8
+1000077ec: fc6c7941    	ldr	d1, [x10, x12, lsl #3]
+1000077f0: 1e602820    	fadd	d0, d1, d0
+1000077f4: fd000020    	str	d0, [x1]
+1000077f8: f900004b    	str	x11, [x2]
+1000077fc: 9100056b    	add	x11, x11, #0x1
+100007800: eb09011f    	cmp	x8, x9
+100007804: 54ffff21    	b.ne	0x1000077e8 <vectorized_aggregate(Batch const&, double&, unsigned long&)+0x1c>
+100007808: d65f03c0    	ret
+
+000000010000780c <ColumnStore::insert(Employee const&) (.cold.1)>:
+10000780c: a941a009    	ldp	x9, x8, [x0, #0x18]
+100007810: cb090109    	sub	x9, x8, x9
+100007814: eb89083f    	cmp	x1, x9, asr #2
+100007818: 54000062    	b.hs	0x100007824 <ColumnStore::insert(Employee const&) (.cold.1)+0x18>
+10000781c: d1001108    	sub	x8, x8, #0x4
+100007820: f9001008    	str	x8, [x0, #0x20]
+100007824: a9432009    	ldp	x9, x8, [x0, #0x30]
+100007828: cb090109    	sub	x9, x8, x9
+10000782c: eb890c3f    	cmp	x1, x9, asr #3
+100007830: 54000062    	b.hs	0x10000783c <ColumnStore::insert(Employee const&) (.cold.1)+0x30>
+100007834: d1002108    	sub	x8, x8, #0x8
+100007838: f9001c08    	str	x8, [x0, #0x38]
+10000783c: d65f03c0    	ret
+
+Disassembly of section __TEXT,__stubs:
+
+0000000100007840 <__stubs>:
+100007840: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007844: f9400210    	ldr	x16, [x16]
+100007848: d61f0200    	br	x16
+10000784c: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007850: f9400610    	ldr	x16, [x16, #0x8]
+100007854: d61f0200    	br	x16
+100007858: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+10000785c: f9400a10    	ldr	x16, [x16, #0x10]
+100007860: d61f0200    	br	x16
+100007864: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007868: f9400e10    	ldr	x16, [x16, #0x18]
+10000786c: d61f0200    	br	x16
+100007870: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007874: f9402210    	ldr	x16, [x16, #0x40]
+100007878: d61f0200    	br	x16
+10000787c: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007880: f9402a10    	ldr	x16, [x16, #0x50]
+100007884: d61f0200    	br	x16
+100007888: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+10000788c: f9402e10    	ldr	x16, [x16, #0x58]
+100007890: d61f0200    	br	x16
+100007894: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007898: f9403210    	ldr	x16, [x16, #0x60]
+10000789c: d61f0200    	br	x16
+1000078a0: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078a4: f9403610    	ldr	x16, [x16, #0x68]
+1000078a8: d61f0200    	br	x16
+1000078ac: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078b0: f9403a10    	ldr	x16, [x16, #0x70]
+1000078b4: d61f0200    	br	x16
+1000078b8: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078bc: f9403e10    	ldr	x16, [x16, #0x78]
+1000078c0: d61f0200    	br	x16
+1000078c4: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078c8: f9404210    	ldr	x16, [x16, #0x80]
+1000078cc: d61f0200    	br	x16
+1000078d0: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078d4: f9404e10    	ldr	x16, [x16, #0x98]
+1000078d8: d61f0200    	br	x16
+1000078dc: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078e0: f9405210    	ldr	x16, [x16, #0xa0]
+1000078e4: d61f0200    	br	x16
+1000078e8: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078ec: f9405610    	ldr	x16, [x16, #0xa8]
+1000078f0: d61f0200    	br	x16
+1000078f4: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+1000078f8: f9405a10    	ldr	x16, [x16, #0xb0]
+1000078fc: d61f0200    	br	x16
+100007900: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007904: f9405e10    	ldr	x16, [x16, #0xb8]
+100007908: d61f0200    	br	x16
+10000790c: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007910: f9406210    	ldr	x16, [x16, #0xc0]
+100007914: d61f0200    	br	x16
+100007918: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+10000791c: f9408a10    	ldr	x16, [x16, #0x110]
+100007920: d61f0200    	br	x16
+100007924: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007928: f9408e10    	ldr	x16, [x16, #0x118]
+10000792c: d61f0200    	br	x16
+100007930: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007934: f9409210    	ldr	x16, [x16, #0x120]
+100007938: d61f0200    	br	x16
+10000793c: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007940: f9409610    	ldr	x16, [x16, #0x128]
+100007944: d61f0200    	br	x16
+100007948: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+10000794c: f9409a10    	ldr	x16, [x16, #0x130]
+100007950: d61f0200    	br	x16
+100007954: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007958: f9409e10    	ldr	x16, [x16, #0x138]
+10000795c: d61f0200    	br	x16
+100007960: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007964: f940a210    	ldr	x16, [x16, #0x140]
+100007968: d61f0200    	br	x16
+10000796c: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007970: f940a610    	ldr	x16, [x16, #0x148]
+100007974: d61f0200    	br	x16
+100007978: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+10000797c: f940ae10    	ldr	x16, [x16, #0x158]
+100007980: d61f0200    	br	x16
+100007984: b0000010    	adrp	x16, 0x100008000 <_memset+0x100008000>
+100007988: f940b210    	ldr	x16, [x16, #0x160]
+10000798c: d61f0200    	br	x16
