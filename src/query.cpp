@@ -1,5 +1,7 @@
 #include "query.hpp"
 
+#include <stdexcept>
+
 std::optional<double> average_salary_row(const RowStore& row_store)
 {
     double total_salaries{};
